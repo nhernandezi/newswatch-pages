@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing 2026-11-29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1117; color: #e0e0e0; padding: 16px; line-height: 1.5;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.3em; margin-bottom: 4px; color: #fff; }
+  .subtitle { font-size: 0.85em; color: #888; margin-bottom: 20px; }
+  h2 {
+    font-size: 1.05em; color: #7eb8ff; margin: 20px 0 8px 0;
+    padding-bottom: 4px; border-bottom: 1px solid #222;
+  }
+  .card {
+    background: #1a1d27; border-radius: 8px; padding: 12px; margin-bottom: 10px;
+    border-left: 3px solid #333;
+  }
+  .card:hover { border-left-color: #7eb8ff; }
+  .card-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card-header a {
+    color: #c0d0ff; text-decoration: none; font-weight: 600; font-size: 0.95em;
+    flex: 1;
+  }
+  .card-header a:hover { text-decoration: underline; }
+  .index { color: #555; font-size: 0.8em; font-weight: bold; min-width: 24px; }
+  .score {
+    background: #2a2d3a; color: #9ca3af; font-size: 0.75em; padding: 2px 6px;
+    border-radius: 4px; white-space: nowrap;
+  }
+  .meta { font-size: 0.8em; color: #777; margin-top: 4px; }
+  .tag {
+    display: inline-block; font-size: 0.7em; padding: 1px 6px; border-radius: 3px;
+    margin-left: 4px; font-weight: 600;
+  }
+  .tag.focus { background: #1e3a2f; color: #6ee7a0; }
+  .tag.competitor { background: #3a2a1e; color: #f0a060; }
+  .summary {
+    font-size: 0.92em; color: #e5e7eb; margin-top: 8px; line-height: 1.45;
+  }
+  .relevance {
+    font-size: 0.84em; color: #8ab4f8; margin-top: 5px; line-height: 1.4;
+  }
+  .label {
+    display: inline-block; font-size: 0.72em; text-transform: uppercase;
+    letter-spacing: .04em; color: #9ca3af; margin-right: 6px; font-weight: 700;
+  }
+  .fb-yes { color: #6ee7a0; margin-left: 6px; font-weight: bold; }
+  .fb-no { color: #f06060; margin-left: 6px; font-weight: bold; }
+  .llm-yes { color: #ffd700; margin-left: 4px; font-size: 0.85em; }
+  .llm-no { color: #666; margin-left: 4px; font-size: 0.85em; }
+  .fb-buttons { display: flex; gap: 6px; margin-top: 6px; }
+  .fb-btn {
+    border: 1px solid #333; background: #2a2d3a; color: #ccc; border-radius: 6px;
+    padding: 4px 10px; font-size: 0.85em; cursor: pointer; transition: all 0.15s;
+    min-width: 36px; text-align: center;
+  }
+  .fb-btn:active { transform: scale(0.95); }
+  .fb-btn-ok.active { border-color: #6ee7a0; background: #1e3a2f; color: #6ee7a0; }
+  .fb-btn-no.active { border-color: #f06060; background: #3a1e1e; color: #f06060; }
+  .stats {
+    margin-top: 24px; padding: 12px; background: #1a1d27; border-radius: 8px;
+    font-size: 0.82em; color: #888;
+  }
+  .feedback-panel {
+    margin-top: 12px; padding: 16px; background: #1a2332; border: 1px solid #2a4060;
+    border-radius: 8px; position: sticky; bottom: 12px;
+  }
+  .fb-summary { font-size: 0.82em; color: #aaa; margin-bottom: 8px; }
+  .fb-text {
+    width: 100%; min-height: 88px; resize: vertical; margin-bottom: 8px;
+    border-radius: 8px; border: 1px solid #35507a; background: #0f1724; color: #dbeafe;
+    padding: 10px; font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .fb-copy-btn {
+    width: 100%; padding: 12px; border: none; border-radius: 8px;
+    background: #2563eb; color: #fff; font-size: 1em; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .fb-copy-btn:hover { background: #1d4ed8; }
+  .fb-copy-btn:active { transform: scale(0.98); }
+  .fb-copy-btn.copied { background: #16a34a; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Briefing diario</h1>
+<p class="subtitle">Cobertura: 2026-11-29 &middot; generado 30/11/2026 08:43</p>
+<h2>IA</h2>
+<div class="card" data-idx="1">
+  <div class="card-header">
+    <span class="index">#1</span>
+    <a href="https://ecosistemastartup.com/agentes-de-ia-el-routing-que-recorta-costos-de-tokens/" target="_blank">Agentes de IA: el routing que recorta costos de tokens - El Ecosistema Startup</a>
+    <span class="score">32.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Ecosistema Startup </div>
+  <p class="summary"><span class="label">Resumen</span> El routing de agentes entre modelos según el tipo de tarea puede reducir significativamente el consumo de tokens y los costes operativos. La mayor parte del gasto procede de los tokens de entrada, especialmente en tareas complejas de programación.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aborda un reto estructural de la adopción empresarial de agentes: controlar costes, arquitectura y eficiencia en producción.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(1,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(1,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="2">
+  <div class="card-header">
+    <span class="index">#2</span>
+    <a href="https://latinus.us/mundo/2026/11/29/modelos-de-ia-fallan-en-consultas-complejas-sobre-cambio-climatico-alerta-informe-de-unesco-183767.html" target="_blank">Modelos de IA fallan en consultas complejas sobre cambio climático, alerta la Unesco - LatinUS</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">LatinUS </div>
+  <p class="summary"><span class="label">Resumen</span> Un estudio de la Unesco y UCL concluye que 33 modelos de IA muestran fallos en consultas complejas sobre cambio climático, sesgos lingüísticos y tendencia a la adulación. Los resultados cuestionan su fiabilidad en dominios sensibles y multilingües.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta evidencia relevante sobre limitaciones estructurales, seguridad y confianza en sistemas de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(2,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(2,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="3">
+  <div class="card-header">
+    <span class="index">#3</span>
+    <a href="https://felloai.com/es/ia-china-mejores-modelos/" target="_blank">IA china: los mejores modelos de 2026, comparados - Fello AI</a>
+    <span class="score">30.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Fello AI </div>
+  <p class="summary"><span class="label">Resumen</span> Comparativa de modelos chinos de IA de 2026, con atención a rendimiento, apertura de pesos y coste de ejecución. Destaca nuevos modelos de Moonshot, Alibaba, DeepSeek, Z.ai y Xiaomi.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta contexto sobre la competencia internacional y la evolución de modelos abiertos, aunque el formato de ranking limita su profundidad estratégica.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(3,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(3,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="4">
+  <div class="card-header">
+    <span class="index">#4</span>
+    <a href="https://www.neoteo.com/es/meta-muse-llego-al-reino-unido-el-24-de-noviembre-bajo-la-supervision-de-la-cma" target="_blank">Meta Muse en Reino Unido: fecha y revisión de la CMA - NeoTeo</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">NeoTeo </div>
+  <p class="summary"><span class="label">Resumen</span> Meta lanzó su agente Muse en Reino Unido tras dialogar con la CMA y modificar algunas condiciones de acceso, permisos y compras. La autoridad británica mantiene abierta la revisión sobre su funcionamiento y presentación.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Combina un lanzamiento relevante de IA de Meta con supervisión regulatoria sobre agentes y permisos, factores que pueden influir en la adopción y el modelo operativo de estas...</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(4,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(4,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="5">
+  <div class="card-header">
+    <span class="index">#5</span>
+    <a href="https://occidente.co/secciones/tecnologia/open-source-ai-ciencia-avances/" target="_blank">Open source AI para ciencia: avances clave - Diario Occidente</a>
+    <span class="score">26.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Diario Occidente </div>
+  <p class="summary"><span class="label">Resumen</span> Investigadores y empresas presentaron modelos, datos y herramientas abiertas para aplicaciones científicas en neurología, química y matemáticas. Meta amplió el objetivo de datos desidentificados de su Digital Brain Project de 15.000 a 25.000 horas.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Refleja avances relevantes en ecosistemas abiertos, disponibilidad de datos y aplicación de IA a la investigación científica.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(5,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(5,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="6">
+  <div class="card-header">
+    <span class="index">#6</span>
+    <a href="https://www.infobae.com/tecno/2026/11/29/meta-reemplazara-el-centro-de-cuentas-por-una-cuenta-unica-para-facebook-instagram-y-threads/" target="_blank">Meta reemplazará el Centro de cuentas por una cuenta única para Facebook, Instagram y Threads - Infobae</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Infobae </div>
+  <p class="summary"><span class="label">Resumen</span> Meta está sustituyendo el Centro de cuentas por una Meta Account única para Facebook, Instagram, Threads, Meta AI y dispositivos como Quest y sus gafas inteligentes. La migración será gradual y automática.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La unificación de identidad y acceso refuerza la integración de Meta AI en el ecosistema de la compañía y puede afectar a su adopción y gobernanza de datos.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(6,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(6,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="7">
+  <div class="card-header">
+    <span class="index">#7</span>
+    <a href="https://prensamercosur.org/2026/11/29/meta-cuenta-unica-facebook-instagram-y-threads-se-fusionan-y-no-se-puede-rechazar/" target="_blank">Meta cuenta única: Facebook, Instagram y Threads se fusionan y no se puede rechazar - Prensa Mercosur</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Prensa Mercosur </div>
+  <p class="summary"><span class="label">Resumen</span> Meta estaría implantando una cuenta única para Facebook, Instagram, Threads, Meta AI y dispositivos como Quest y Ray-Ban Meta, con migración automática y gradual.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es un movimiento estratégico relevante de integración de plataforma que puede reforzar la adopción y el control del ecosistema de IA de Meta.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(7,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(7,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="8">
+  <div class="card-header">
+    <span class="index">#8</span>
+    <a href="https://www.infobae.com/estados-unidos/2026/11/29/demandan-a-google-porque-chatbots-imitaron-a-un-actor-infantil-y-segun-su-madre-desataron-una-campana-de-acoso/" target="_blank">Demandan a Google porque chatbots imitaron a un actor infantil y, según su madre, desataron una campaña de acoso - Infobae</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Infobae </div>
+  <p class="summary"><span class="label">Resumen</span> Una demanda en Florida acusa a chatbots de Character.AI de imitar a un menor y contribuir a una campaña de acoso contra su familia, implicando también a Google.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El caso incrementa los riesgos legales, de seguridad infantil y de regulación para las plataformas de IA conversacional.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(8,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(8,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — compañías</h2>
+<div class="card" data-idx="9">
+  <div class="card-header">
+    <span class="index">#9</span>
+    <a href="https://www.tikr.com/es/blog/dan-loeb-tripled-his-ares-management-stake-to-135-million-last-quarter-shares-have-gained-17-since-sept-30" target="_blank">Dan Loeb Tripled His Ares Management Stake to $135 Million Last Quarter. Shares Have Gained 17% Since Sept. 30 - TIKR.com</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> Third Point de Dan Loeb multiplicó por más de tres su participación en Ares Management hasta unos 135 millones de dólares, mientras Ares captó más de 31.000 millones en el tercer trimestre.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El aumento de la participación de un inversor relevante y la fuerte captación aportan señales materiales sobre la tesis, los flujos y la posición competitiva de Ares.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(9,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(9,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="10">
+  <div class="card-header">
+    <span class="index">#10</span>
+    <a href="https://tecnologiageek.com/euro-office-alternativa-microsoft-office/" target="_blank">Euro-Office, la alternativa europea a Microsoft Office - Tecnología Geek</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Tecnología Geek </div>
+  <p class="summary"><span class="label">Resumen</span> Nextcloud ha lanzado una aplicación de escritorio estable para Euro-Office, una suite europea compatible con formatos de Microsoft Office y con colaboración en tiempo real. Refuerza una alternativa soberana y multiplataforma, aunque su escala competitiva aún no está demostrada.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Puede aumentar la presión competitiva sobre Microsoft en productividad empresarial y favorecer soluciones europeas de software.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(10,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(10,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="11">
+  <div class="card-header">
+    <span class="index">#11</span>
+    <a href="https://revistasumma.com/microsoft-atribuye-la-caida-a-un-fallo-tecnico-y-anuncia-una-recuperacion-generalizada/" target="_blank">Microsoft atribuye la caída a un fallo técnico y anuncia una recuperación generalizada - Revista SUMMA</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Revista SUMMA </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft atribuyó una caída global de sus servicios a un fallo durante una ampliación de capacidad de red y comunicó una recuperación progresiva. La incidencia no se relacionó con un ataque de ciberseguridad.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Una interrupción global evidencia riesgos de fiabilidad y resiliencia en servicios críticos, con posibles efectos sobre confianza de clientes, costes y reputación.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(11,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(11,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="12">
+  <div class="card-header">
+    <span class="index">#12</span>
+    <a href="https://autotest.com.ar/noticias/byd-atto-2-dm-i-212-cv-90-km-sin-nafta-y-2-000-euros-menos-que-el-toyota-c-hr/" target="_blank">BYD Atto 2 DM-i: 212 CV, 90 km sin nafta y 2.000 euros menos que el Toyota C-HR - Auto Test</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Auto Test </div>
+  <p class="summary"><span class="label">Resumen</span> BYD lanza en Europa el Atto 2 DM-i con más potencia y autonomía eléctrica declarada que un Toyota C-HR equivalente, además de un precio inferior. La propuesta intensifica la competencia en los SUV compactos electrificados.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Puede presionar el posicionamiento, precios y cuota de Toyota en un segmento estratégico del automóvil.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(12,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(12,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — ETFs e índices</h2>
+<div class="card" data-idx="13">
+  <div class="card-header">
+    <span class="index">#13</span>
+    <a href="https://www.merca2.es/2026/11/29/fondos-rotacion-cartera-tecnologia-2536754/" target="_blank">Los fondos de inversión recortan su peso en tecnología tras el rally y rotan hacia renta variable europea - Merca2.es</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Merca2.es </div>
+  <p class="summary"><span class="label">Resumen</span> La noticia apunta a una reducción de la exposición de fondos a tecnología tras el rally y a una rotación hacia renta variable europea.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Los cambios agregados de asignación pueden influir en flujos, valoración y comportamiento relativo de los índices tecnológicos y europeos, aunque faltan datos concretos.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(13,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(13,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — temáticas</h2>
+<div class="card" data-idx="14">
+  <div class="card-header">
+    <span class="index">#14</span>
+    <a href="https://www.elnuevodia.com/english/news/story/we-are-in-the-final-stage-josue-colon-says-natural-gas-deliveries-to-san-juan-could-resume-soon/" target="_blank">“We are in the final stage”: Josué Colón says natural gas deliveries to San Juan could resume soon - El Nuevo Día</a>
+    <span class="score">14.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Nuevo Día </div>
+  <p class="summary"><span class="label">Resumen</span> Puerto Rico se encuentra en la fase final de las negociaciones para reanudar las entregas de gas natural licuado a San Juan. El acuerdo podría afectar el suministro energético, los precios y la operativa de los proveedores.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la temática energética por su posible impacto en seguridad de suministro, costes y actividad de empresas vinculadas al gas natural.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(14,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(14,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="stats">
+  <p>58 noticias procesadas (61 brutas)</p>
+  <p>Selección editorial: 14 items en 4 secciones</p>
+  <p>Fetch: 58 intentados · 49 verificados · 9 excluidos por no verificación</p>
+  <p>Duplicados filtrados: 4 por storyline, 0 cross-topic</p>
+  <p>Radar: 12 items en seguimiento</p>
+  <p>Fuentes con fallo: 2</p>
+</div>
+<div class="radar-card"><h2>📡 Radar / pendientes</h2><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/37654/sber-lanza-gigachat-4-708000-millones-parametros-licencia-mit" target="_blank">Sber lanza GigaChat 4, un modelo de 708.000 millones de parámetros con licencia MIT - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es relevante para la evolución competitiva y la democratización de modelos fundacionales de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xNE9JNFBiaW9Qdkg2ZkVZMFVOdmwtSVl4c0lkTENmeU1YRUwxa0RPYWVSbmthWlB5Q3ZPN1drejZlSXZNTkxhaEdDT3g2RGVldTJYMVpRUQ?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank">Japón entrena su propio modelo para no depender de nadie - Tecnología Geek</a></div><div class="meta">Tecnología Geek</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La soberanía tecnológica puede afectar a la competencia global, aunque la noticia carece de datos suficientes para valorar su impacto.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/37702/gemini-se-mejora-solo-deepmind" target="_blank">¿Gemini se mejora solo? DeepMind lo confirma solo en parte - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La automatización de la investigación y optimización de modelos puede tener impacto estructural en la carrera de IA, aunque el titular es ambiguo.</p></div><div class="card radar"><div class="card-header"><a href="https://es.investing.com/news/stock-market-news/que-estrategias-funcionaron-mejor-y-peor-en-el-tercer-trimestre-de-2026-3945787" target="_blank">¿Qué estrategias funcionaron mejor y peor en el tercer trimestre de 2026? - Investing.com España</a></div><div class="meta">Investing.com España</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Sin resultados, flujos ni implicaciones para índices o ETFs, no ofrece información accionable para la cartera.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUtNd29KbTFldzNsUkt6Zzkzb2JwdmFKNFdRU2Iwd281dHB3QURNbGxPWVNPNEZZU1RVMnhlVVV4NTdybDdVWGJ2cVQ0cGdpU1Nqb2FOcHU0dDhZcU4weFlWbWRLejUxMWRmRUhoRlkycXVzRUd2ODJnaTJZdmJWYy1qZWZQeWM?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank">Fine-tuning de Gemma 4, la guía de Google parte de 7 GB de VRAM - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es un tutorial técnico superficial sin impacto estructural ni información relevante sobre la evolución general de la IA.</p></div><div class="card radar"><div class="card-header"><a href="https://www.espn.co.uk/" target="_blank">Microsoft Excel World Championship Finals (29/11/26) - Stream en vivo - ESPN Deportes</a></div><div class="meta">ESPN Deportes</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es un evento promocional sin impacto material en los resultados, la estrategia o la valoración de Microsoft.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/37708/cirg-21-criptografos-rumores-ia" target="_blank">21 criptógrafos lanzan el CIRG en plena ola de rumores sobre la IA - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> El contenido es demasiado superficial y especulativo para evaluar cambios relevantes en IA, seguridad o adopción tecnológica.</p></div><div class="card radar"><div class="card-header"><a href="https://es.finance.yahoo.com/quote/MSFT270219C00315000/seasonality/" target="_blank">Gráfico de rentabilidades estacionales de MSFT Feb 2027 315.000 call (MSFT270219C00315000) - Yahoo</a></div><div class="meta">Yahoo</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una ficha especulativa de cotización y opciones sin información corporativa o fundamental relevante para la cartera.</p></div><div class="card radar"><div class="card-header"><a href="https://es.finance.yahoo.com/quote/MSFT261218C00780000/seasonality/" target="_blank">Gráfico de rentabilidades estacionales de MSFT Dec 2026 780.000 call (MSFT261218C00780000) - Yahoo</a></div><div class="meta">Yahoo</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una ficha de cotización y análisis técnico especulativo, sin información nueva sobre la compañía ni su tesis de inversión.</p></div><div class="card radar"><div class="card-header"><a href="https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/" target="_blank">LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</a></div><div class="meta">MarkTechPost</div><p class="relevance"><span class="label">Estado</span> low source quality</p><p class="summary"><span class="label">Señal</span> La reducción de costes y la ejecución local pueden favorecer la adopción empresarial de IA documental y ampliar el uso de modelos pequeños.</p></div><div class="card radar"><div class="card-header"><a href="https://www.diariobitcoin.com/estados-unidos/la-fed-advierte-sobre-el-entusiasmo-por-la-superinteligencia-y-pone-a-microsoft-bajo-presion/" target="_blank">La Fed advierte sobre el entusiasmo por la superinteligencia y pone a Microsoft bajo presión - DiarioBitcoin</a></div><div class="meta">DiarioBitcoin</div><p class="relevance"><span class="label">Estado</span> low source quality</p><p class="summary"><span class="label">Señal</span> La advertencia afecta a las valoraciones, el riesgo de inversión y la tesis de Microsoft y otros valores tecnológicos vinculados a la IA.</p></div><div class="card radar"><div class="card-header"><a href="https://es-us.finanzas.yahoo.com/quote/MSFT/" target="_blank">Precio de las acciones, noticias, cotización e historial de Microsoft Corporation (MSFT) - Yahoo Finanzas</a></div><div class="meta">Yahoo Finanzas</div><p class="relevance"><span class="label">Estado</span> low source quality</p><p class="summary"><span class="label">Señal</span> Ruido genérico de mercado cripto; no aporta cambio material de tesis ni señal clara para valoración.</p></div></div>
+<div class="feedback-panel" id="fbPanel" style="display:none">
+  <div class="fb-summary" id="fbSummary"></div>
+  <textarea id="fbText" class="fb-text" readonly placeholder="Aquí aparecerá el feedback listo para pegar en Telegram"></textarea>
+  <button class="fb-copy-btn" onclick="copyAllFb()" id="fbCopyBtn">Copiar feedback para Telegram</button>
+</div>
+</div>
+<script>
+var fbDate = document.querySelector('.subtitle').textContent.match(/\d{4}-\d{2}-\d{2}/);
+fbDate = fbDate ? fbDate[0] : '';
+var fbState = {};
+
+function toggleFb(idx, val) {
+  var card = document.querySelector('[data-idx="'+idx+'"]');
+  var okBtn = card.querySelector('.fb-btn-ok');
+  var noBtn = card.querySelector('.fb-btn-no');
+  if (fbState[idx] === val) {
+    delete fbState[idx];
+    okBtn.classList.remove('active');
+    noBtn.classList.remove('active');
+  } else {
+    fbState[idx] = val;
+    okBtn.classList.toggle('active', val === 'ok');
+    noBtn.classList.toggle('active', val === 'no');
+  }
+  updatePanel();
+}
+
+function updatePanel() {
+  var panel = document.getElementById('fbPanel');
+  var summary = document.getElementById('fbSummary');
+  var fbText = document.getElementById('fbText');
+  var keys = Object.keys(fbState);
+  if (keys.length === 0) {
+    panel.style.display = 'none';
+    if (fbText) fbText.value = '';
+    return;
+  }
+  panel.style.display = 'block';
+  var okList = [], noList = [];
+  keys.forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  okList.sort(function(a,b) { return Number(a) - Number(b); });
+  noList.sort(function(a,b) { return Number(a) - Number(b); });
+  var parts = [];
+  if (okList.length) parts.push(okList.length + ' relevantes');
+  if (noList.length) parts.push(noList.length + ' no relevantes');
+  summary.textContent = parts.join(', ') + ' marcadas';
+  if (fbText) fbText.value = buildFbMessage();
+}
+
+function buildFbMessage() {
+  var okList = [], noList = [];
+  Object.keys(fbState).forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  var lines = ['nw feedback ' + fbDate];
+  if (okList.length) lines.push('ok ' + okList.join(' '));
+  if (noList.length) lines.push('no ' + noList.join(' '));
+  return lines.join('\n');
+}
+
+function copyAllFb() {
+  var text = buildFbMessage();
+  var btn = document.getElementById('fbCopyBtn');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      showCopied(btn);
+    }).catch(function() {
+      fallbackCopy(btn, text);
+    });
+  } else {
+    fallbackCopy(btn, text);
+  }
+}
+
+function fallbackCopy(btn, text) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); showCopied(btn); }
+  catch(e) { alert(text); }
+  document.body.removeChild(ta);
+}
+
+function showCopied(btn) {
+  btn.textContent = '\u2713 Copiado - pega en Telegram';
+  btn.classList.add('copied');
+  setTimeout(function() {
+    btn.textContent = 'Copiar feedback para Telegram';
+    btn.classList.remove('copied');
+  }, 2500);
+}
+</script>
+</body></html>
