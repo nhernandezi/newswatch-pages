@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing 2026-12-08</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1117; color: #e0e0e0; padding: 16px; line-height: 1.5;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.3em; margin-bottom: 4px; color: #fff; }
+  .subtitle { font-size: 0.85em; color: #888; margin-bottom: 20px; }
+  h2 {
+    font-size: 1.05em; color: #7eb8ff; margin: 20px 0 8px 0;
+    padding-bottom: 4px; border-bottom: 1px solid #222;
+  }
+  .card {
+    background: #1a1d27; border-radius: 8px; padding: 12px; margin-bottom: 10px;
+    border-left: 3px solid #333;
+  }
+  .card:hover { border-left-color: #7eb8ff; }
+  .card-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card-header a {
+    color: #c0d0ff; text-decoration: none; font-weight: 600; font-size: 0.95em;
+    flex: 1;
+  }
+  .card-header a:hover { text-decoration: underline; }
+  .index { color: #555; font-size: 0.8em; font-weight: bold; min-width: 24px; }
+  .score {
+    background: #2a2d3a; color: #9ca3af; font-size: 0.75em; padding: 2px 6px;
+    border-radius: 4px; white-space: nowrap;
+  }
+  .meta { font-size: 0.8em; color: #777; margin-top: 4px; }
+  .tag {
+    display: inline-block; font-size: 0.7em; padding: 1px 6px; border-radius: 3px;
+    margin-left: 4px; font-weight: 600;
+  }
+  .tag.focus { background: #1e3a2f; color: #6ee7a0; }
+  .tag.competitor { background: #3a2a1e; color: #f0a060; }
+  .summary {
+    font-size: 0.92em; color: #e5e7eb; margin-top: 8px; line-height: 1.45;
+  }
+  .relevance {
+    font-size: 0.84em; color: #8ab4f8; margin-top: 5px; line-height: 1.4;
+  }
+  .label {
+    display: inline-block; font-size: 0.72em; text-transform: uppercase;
+    letter-spacing: .04em; color: #9ca3af; margin-right: 6px; font-weight: 700;
+  }
+  .fb-yes { color: #6ee7a0; margin-left: 6px; font-weight: bold; }
+  .fb-no { color: #f06060; margin-left: 6px; font-weight: bold; }
+  .llm-yes { color: #ffd700; margin-left: 4px; font-size: 0.85em; }
+  .llm-no { color: #666; margin-left: 4px; font-size: 0.85em; }
+  .fb-buttons { display: flex; gap: 6px; margin-top: 6px; }
+  .fb-btn {
+    border: 1px solid #333; background: #2a2d3a; color: #ccc; border-radius: 6px;
+    padding: 4px 10px; font-size: 0.85em; cursor: pointer; transition: all 0.15s;
+    min-width: 36px; text-align: center;
+  }
+  .fb-btn:active { transform: scale(0.95); }
+  .fb-btn-ok.active { border-color: #6ee7a0; background: #1e3a2f; color: #6ee7a0; }
+  .fb-btn-no.active { border-color: #f06060; background: #3a1e1e; color: #f06060; }
+  .stats {
+    margin-top: 24px; padding: 12px; background: #1a1d27; border-radius: 8px;
+    font-size: 0.82em; color: #888;
+  }
+  .feedback-panel {
+    margin-top: 12px; padding: 16px; background: #1a2332; border: 1px solid #2a4060;
+    border-radius: 8px; position: sticky; bottom: 12px;
+  }
+  .fb-summary { font-size: 0.82em; color: #aaa; margin-bottom: 8px; }
+  .fb-text {
+    width: 100%; min-height: 88px; resize: vertical; margin-bottom: 8px;
+    border-radius: 8px; border: 1px solid #35507a; background: #0f1724; color: #dbeafe;
+    padding: 10px; font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .fb-copy-btn {
+    width: 100%; padding: 12px; border: none; border-radius: 8px;
+    background: #2563eb; color: #fff; font-size: 1em; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .fb-copy-btn:hover { background: #1d4ed8; }
+  .fb-copy-btn:active { transform: scale(0.98); }
+  .fb-copy-btn.copied { background: #16a34a; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Briefing diario</h1>
+<p class="subtitle">Cobertura: 2026-12-08 &middot; generado 09/12/2026 09:09</p>
+<h2>Ecommerce B2B</h2>
+<div class="card" data-idx="1">
+  <div class="card-header">
+    <span class="index">#1</span>
+    <a href="https://www.digitalcommerce360.com/2026/12/07/ikea-expands-stores-roles-in-fulfillment-with-made4net-software-rollout/" target="_blank">Ikea expands stores’ roles in fulfillment with Made4net software rollout</a>
+    <span class="score">34.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Digital Commerce 360 </div>
+  <p class="summary"><span class="label">Resumen</span> Ikea está desplegando el software de Made4net en sus tiendas para convertirlas en centros de preparación de pedidos, con operaciones omnicanal activas en 25 establecimientos de 10 países.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es una iniciativa relevante de digitalización, visibilidad de inventario y fulfillment omnicanal que puede elevar el estándar competitivo del ecommerce minorista.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(1,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(1,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="2">
+  <div class="card-header">
+    <span class="index">#2</span>
+    <a href="https://www.digitalcommerce360.com/2026/12/08/small-u-s-sellers-hire-as-holiday-orders-grow-on-temu/" target="_blank">Small U.S. Sellers Hire as Holiday Orders Grow on Temu</a>
+    <span class="score">25.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Digital Commerce 360 </div>
+  <p class="summary"><span class="label">Resumen</span> Pequeños vendedores estadounidenses de Temu están ampliando equipos de almacén, empaquetado y atención al cliente ante el aumento de pedidos navideños. El crecimiento también presiona las capacidades de inventario y fulfillment.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta señales sobre demanda, escalabilidad operativa y presión competitiva de Temu en el comercio electrónico, aunque procede de contenido patrocinado.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(2,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(2,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="3">
+  <div class="card-header">
+    <span class="index">#3</span>
+    <a href="https://www.digitalcommerce360.com/2026/12/08/survey-shows-what-online-shoppers-value-in-personalization-and-customer-service/" target="_blank">Survey shows what online shoppers value in personalization and customer service</a>
+    <span class="score">21.74</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Digital Commerce 360 </div>
+  <p class="summary"><span class="label">Resumen</span> Una encuesta muestra que los compradores online priorizan el ahorro de tiempo y la rapidez, también en personalización, atención al cliente y checkout. La IA resulta atractiva cuando mejora claramente la eficiencia o el coste.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta señales sobre expectativas de experiencia digital y adopción de IA aplicables a plataformas de ecommerce, aunque no se centra específicamente en B2B.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(3,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(3,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>IA</h2>
+<div class="card" data-idx="4">
+  <div class="card-header">
+    <span class="index">#4</span>
+    <a href="https://openai.com/index/millennium-expands-openai-access/" target="_blank">Millennium expands access to OpenAI models and expertise</a>
+    <span class="score">37.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">OpenAI News </div>
+  <p class="summary"><span class="label">Resumen</span> Millennium amplía durante varios años su acceso a ChatGPT, Codex y expertos de OpenAI para investigación, análisis y otros flujos de trabajo financieros.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Muestra una adopción empresarial relevante de la IA generativa en una firma financiera sofisticada y puede acelerar su uso en tareas de conocimiento.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(4,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(4,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="5">
+  <div class="card-header">
+    <span class="index">#5</span>
+    <a href="https://openai.com/index/vulnerability-response-with-ai/" target="_blank">Scaling a coordinated response to critical vulnerabilities</a>
+    <span class="score">34.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">OpenAI News </div>
+  <p class="summary"><span class="label">Resumen</span> OpenAI describe la coordinación entre investigadores, desarrolladores y proveedores de seguridad para acelerar la respuesta ante vulnerabilidades críticas, apoyándose en Codex.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aborda un uso estructural de la IA en ciberseguridad y la necesidad de coordinar respuestas ante riesgos que afectan a gran parte del software de Internet.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(5,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(5,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="6">
+  <div class="card-header">
+    <span class="index">#6</span>
+    <a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/" target="_blank">Perplexity builds and secures AI search with Codex and Daybreak</a>
+    <span class="score">33.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">OpenAI News </div>
+  <p class="summary"><span class="label">Resumen</span> Perplexity utiliza modelos de OpenAI y Codex para desarrollar su plataforma agéntica Computer, orientada a completar tareas complejas de conocimiento y programación.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Refleja la integración de modelos avanzados en productos de búsqueda y trabajo autónomo, reforzando la competencia por las plataformas de agentes empresariales.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(6,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(6,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="7">
+  <div class="card-header">
+    <span class="index">#7</span>
+    <a href="https://www.unite.ai/es/meta-releases-muse-ember-1-1-with-lower-prices-and-higher-agent-scores/" target="_blank">Meta lanza Muse Ember 1.1 con precios más bajos y mejores puntuaciones en tareas de agentes - Unite.AI</a>
+    <span class="score">36.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Unite.AI </div>
+  <p class="summary"><span class="label">Resumen</span> Meta presenta Muse Ember 1.1 con una reducción del 30% en el precio de los tokens y mejoras comunicadas en tareas agénticas, programación y multimodalidad.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La combinación de menores costes y mejor rendimiento puede acelerar la adopción de agentes y aumentar la presión competitiva y de precios en modelos de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(7,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(7,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="8">
+  <div class="card-header">
+    <span class="index">#8</span>
+    <a href="https://www.unite.ai/es/anthropic-adds-individual-agent-credentials-to-claude-in-beta/" target="_blank">Anthropic añade credenciales individuales para agentes a Claude en fase beta - Unite.AI</a>
+    <span class="score">35.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Unite.AI </div>
+  <p class="summary"><span class="label">Resumen</span> Anthropic prueba credenciales temporales y limitadas para agentes de IA mediante WAG, con atribución y revocación individualizadas.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La gestión segura de identidades y permisos es un elemento estructural para desplegar agentes de IA en entornos empresariales, aunque el estándar aún es preliminar.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(8,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(8,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="9">
+  <div class="card-header">
+    <span class="index">#9</span>
+    <a href="https://www.tikr.com/es/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents" target="_blank">“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents - TIKR.com</a>
+    <span class="score">35.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> Apple estaría estudiando una tienda de aplicaciones para agentes de IA para proteger su negocio de distribución y servicios ante posibles cambios en el uso del iPhone.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La evolución hacia agentes puede alterar el control de Apple sobre la distribución de aplicaciones y presionar su modelo de plataforma, aunque la iniciativa no está confirmada.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(9,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(9,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="10">
+  <div class="card-header">
+    <span class="index">#10</span>
+    <a href="https://blog.google/intl/es-419/actualizaciones-de-producto/informacion/nano-banana-3-gemini-app/" target="_blank">Presentamos Nano Banana 3 y una experiencia de imagen totalmente nueva en Gemini. - blog.google</a>
+    <span class="score">34.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">blog.google </div>
+  <p class="summary"><span class="label">Resumen</span> Google presenta Nano Banana 3 y una nueva experiencia de generación y edición de imágenes dentro de Gemini, con mejoras de precisión, galería y personalización.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Supone una actualización relevante de capacidades multimodales y refuerza la competencia entre plataformas de IA generativa.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(10,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(10,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — compañías</h2>
+<div class="card" data-idx="11">
+  <div class="card-header">
+    <span class="index">#11</span>
+    <a href="https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html" target="_blank">Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon - EL PAÍS</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">EL PAÍS </div>
+  <p class="summary"><span class="label">Resumen</span> Bruselas ha designado Microsoft Azure y AWS como guardianes de acceso bajo la Ley de Mercados Digitales, imponiéndoles exigencias para preservar la competencia.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La designación puede modificar condiciones comerciales, interoperabilidad y costes operativos de dos negocios estratégicos de compañías en cartera.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(11,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(11,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="12">
+  <div class="card-header">
+    <span class="index">#12</span>
+    <a href="https://www.vietnam.vn/es/byd-ruc-rich-san-xuat-xe-ban-tai-tai-thai-lan-lieu-co-xuat-sang-viet-nam" target="_blank">BYD se está preparando para fabricar camionetas pickup en Tailandia; ¿se exportarán también a Vietnam? - Vietnam.vn</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Vietnam.vn </div>
+  <p class="summary"><span class="label">Resumen</span> BYD planea producir una camioneta pickup en su fábrica de Tailandia, potencialmente para abastecer otros mercados del sudeste asiático como Vietnam.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La expansión productiva y de gama de BYD puede afectar a su crecimiento internacional, posición competitiva, costes y penetración regional.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(12,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(12,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="13">
+  <div class="card-header">
+    <span class="index">#13</span>
+    <a href="https://es.qz.com/microsoft-congress-ai-safety-law-halt-model-releases-120826" target="_blank">Microsoft insta al Congreso a promulgar una ley de seguridad de IA para detener el lanzamiento de modelos. - Quartz</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Quartz </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft pide una ley que permita al Gobierno estadounidense detener el lanzamiento de modelos de IA demasiado peligrosos. Propone límites legales, evaluaciones gubernamentales, controles para proveedores cloud y protocolos de respuesta ante incidentes.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es una propuesta corporativa concreta que puede modificar la regulación, los costes de cumplimiento y la estrategia competitiva de Microsoft en IA y cloud.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(13,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(13,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="14">
+  <div class="card-header">
+    <span class="index">#14</span>
+    <a href="https://www.tikr.com/es/blog/roblox-soars-7-as-ai-game-builder-hits-the-us-creation-should-live-in-the-3d-world" target="_blank">Investigación bursátil y herramientas de análisis para inversores - TIKR - TIKR.com</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> Roblox subió un 7% tras ampliar en Estados Unidos su herramienta Build, capaz de convertir instrucciones de texto en juegos, aumentando la presión competitiva sobre Unity.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La adopción de herramientas de creación con IA puede afectar al crecimiento, la monetización y la posición competitiva de Roblox y Unity.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(14,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(14,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="15">
+  <div class="card-header">
+    <span class="index">#15</span>
+    <a href="https://www.tikr.com/es/blog/stifels-550-target-says-applovins-selloff-went-too-far-a-short-seller-disagrees" target="_blank">Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees - TIKR.com</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> Stifel inició la cobertura de AppLovin con recomendación de compra y objetivo de 550 dólares, mientras Culper Research cuestionó la calidad de sus clientes de comercio electrónico.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La acusación de un vendedor en corto introduce un riesgo material para la credibilidad de las métricas y la tesis de inversión de AppLovin.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(15,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(15,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="16">
+  <div class="card-header">
+    <span class="index">#16</span>
+    <a href="https://ecosistemastartup.com/openai-microsoft-y-nvidia-contexto-portable-entre-agentes/" target="_blank">OpenAI, Microsoft y Nvidia: contexto portable entre agentes - El Ecosistema Startup</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Ecosistema Startup </div>
+  <p class="summary"><span class="label">Resumen</span> OpenAI, Microsoft, Nvidia y Notion apoyan una iniciativa para hacer interoperable el contexto de trabajo entre agentes de IA. La propuesta aún no incluye producto, calendario ni estándares operativos concretos.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Podría reducir costes de cambio y afectar la competencia entre plataformas, aunque su impacto financiero inmediato es limitado por su fase preliminar.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(16,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(16,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="17">
+  <div class="card-header">
+    <span class="index">#17</span>
+    <a href="https://diarioneuquino.com.ar/los-suv-concentran-el-46-de-las-ventas-de-autos-0-km-y-los-hibridos-ganan-terreno-en-el-mercado-argentino/" target="_blank">Los SUV concentran el 46% de las ventas de autos 0 km y los híbridos ganan terreno en el mercado argentino - Diario Neuquino</a>
+    <span class="score">17.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Diario Neuquino </div>
+  <p class="summary"><span class="label">Resumen</span> Los SUV ya representan el 46% de las ventas de vehículos nuevos en Argentina y los híbridos ganan cuota pese a una caída prevista del mercado total del 11,5%.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta contexto sectorial sobre tendencias de producto y demanda, pero su impacto directo sobre compañías concretas en cartera es limitado.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(17,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(17,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="stats">
+  <p>138 noticias procesadas (141 brutas)</p>
+  <p>Selección editorial: 17 items en 3 secciones</p>
+  <p>Fetch: 138 intentados · 106 verificados · 32 excluidos por no verificación</p>
+  <p>Duplicados filtrados: 47 por storyline, 2 cross-topic</p>
+  <p>Radar: 12 items en seguimiento</p>
+  <p>Fuentes con fallo: 2</p>
+</div>
+<div class="radar-card"><h2>📡 Radar / pendientes</h2><div class="card radar"><div class="card-header"><a href="https://www.coindesk.com/es/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws" target="_blank">Microsoft advierte de que la IA podría romper el cifrado antes que los ordenadores cuánticos y pide nuevas leyes - CoinDesk</a></div><div class="meta">CoinDesk</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La ciberseguridad y una eventual regulación pueden afectar a la estrategia tecnológica de Microsoft, aunque la información es demasiado limitada para valorar un impacto elevado.</p></div><div class="card radar"><div class="card-header"><a href="https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/" target="_blank">Construction planning picked up in November off healthcare, education</a></div><div class="meta">Construction Dive - Latest News</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es un indicador adelantado de demanda constructora que puede afectar al consumo de materiales, aunque la señal procede del mercado estadounidense.</p></div><div class="card radar"><div class="card-header"><a href="https://www.constructiondive.com/news/flatirondragados-herzog-jv-starts-work-maryland-amtrak-bridge/876664/" target="_blank">FlatironDragados, Herzog JV starts work on $2.7B Maryland Amtrak bridge</a></div><div class="meta">Construction Dive - Latest News</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> El proyecto refleja demanda de construcción e infraestructura, pero su localización y alcance limitan la relevancia directa para la distribución de materiales en España y Europa.</p></div><div class="card radar"><div class="card-header"><a href="https://www.constructiondive.com/news/hyatt-regency-orlando-undergoes-72m-renovation/876654/" target="_blank">Hyatt Regency Orlando undergoes $72M renovation</a></div><div class="meta">Construction Dive - Latest News</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una obra puntual en Estados Unidos con impacto limitado y sin información específica sobre proveedores, materiales o tendencias sectoriales.</p></div><div class="card radar"><div class="card-header"><a href="https://www.constructiondive.com/news/hensel-phelps-tops-out-tampa-airport-terminal/876750/" target="_blank">Hensel Phelps tops out $1.5B Tampa airport terminal</a></div><div class="meta">Construction Dive - Latest News</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una obra relevante, pero no aporta información significativa sobre distribución de materiales, canal profesional o reforma en España y Europa.</p></div><div class="card radar"><div class="card-header"><a href="https://es.investing.com/news/company-news/intuit-y-anthropic-lanzan-plugins-de-quickbooks-en-claude-ai-93CH-3957326" target="_blank">Intuit y Anthropic lanzan plugins de QuickBooks en Claude AI - Investing.com España</a></div><div class="meta">Investing.com España</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Refuerza la adopción empresarial de agentes de IA y la competencia entre plataformas mediante integraciones con software de negocio.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/40617/meta-lanza-muse-en-espana-agente-de-ia-gratis" target="_blank">Meta lanza Muse en España, agente de IA gratis en iPhone y Android - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La expansión de un agente de IA de Meta a un nuevo mercado evidencia la intensificación de la competencia por usuarios y distribución móvil, aunque la información disponible es...</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlRJOUliQUF3UGNwVUEyRmNycFRnSk1MNHNLQlFmU2ZXS3Z3U0ZqZ2ttcGt1cEhYVXRxV010bDhaZWt5ZjNGaFJCS2RLZW0wbVVkRVhxQ19YTzVmVUdqY09QSkgtTTV5V3hZUWI0bUQ1Y2ZKdlA1TkVaX0EtLVp6Z19jNG1lVlFLdUoyR29DYV9ISVlKeV9JYlhvSGR1VHJ5WUwzRUVjNFJiWE9mMVEyZFlTUWs4dDJXLUM4?oc=5" target="_blank">UE: La nube de Amazon y Microsoft, bajo las normas de las &#x27;big tech&#x27; - Euronews.com</a></div><div class="meta">Euronews.com</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La regulación puede elevar costes de cumplimiento, limitar prácticas comerciales y afectar la posición competitiva de AWS y Azure.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/40778/claude-quickbooks-conciliacion-ee-uu" target="_blank">QuickBooks llega a Claude y concilia las cuentas, pero solo en EE. UU. - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La integración muestra adopción empresarial concreta de agentes de IA en software financiero y refuerza la competencia entre plataformas, pese a la limitada información disponible.</p></div><div class="card radar"><div class="card-header"><a href="https://apnews.com/article/microsoft-ia-brad-smith-limites-seguridad-65d6d6977236b4cd6c5371fe8b97a202" target="_blank">Anthropic impone restricciones a Claude mientras aumentan preocupaciones por rápido desarrollo de IA - AP News</a></div><div class="meta">AP News</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es relevante para una posición vinculada a Anthropic o al ecosistema de IA por sus posibles efectos regulatorios, comerciales y competitivos.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XZzdITDFyWTdhdWt2dXFzTHJUUlVxdl9JTTc4MmlUS25RbXE5OVJmTkJqTVltaXN4Y1VfNy1FVVdzTTJDMGtoSElYRHJKZ2po?oc=5" target="_blank">Mistral Large 4 (Le Chonk): pesos abiertos, licencia, precio y benchmarks - Fello AI</a></div><div class="meta">Fello AI</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una referencia superficial sin datos verificables ni análisis que permitan evaluar un cambio relevante en el estado del arte de la IA.</p></div><div class="card radar"><div class="card-header"><a href="https://news.lavx.hu/es/article/demis-hassabis-insta-a-desarrollar-la-ia-de-manera-responsable-en-una-conversacion-del-mit-con-sally-kornbluth" target="_blank">Demis Hassabis insta a desarrollar la IA de manera responsable en una conversación del MIT con Sally Kornbluth - news.lavx.hu</a></div><div class="meta">news.lavx.hu</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La pieza no aporta medidas concretas, cambios regulatorios ni avances tecnológicos verificables y resulta demasiado superficial.</p></div></div>
+<div class="feedback-panel" id="fbPanel" style="display:none">
+  <div class="fb-summary" id="fbSummary"></div>
+  <textarea id="fbText" class="fb-text" readonly placeholder="Aquí aparecerá el feedback listo para pegar en Telegram"></textarea>
+  <button class="fb-copy-btn" onclick="copyAllFb()" id="fbCopyBtn">Copiar feedback para Telegram</button>
+</div>
+</div>
+<script>
+var fbDate = document.querySelector('.subtitle').textContent.match(/\d{4}-\d{2}-\d{2}/);
+fbDate = fbDate ? fbDate[0] : '';
+var fbState = {};
+
+function toggleFb(idx, val) {
+  var card = document.querySelector('[data-idx="'+idx+'"]');
+  var okBtn = card.querySelector('.fb-btn-ok');
+  var noBtn = card.querySelector('.fb-btn-no');
+  if (fbState[idx] === val) {
+    delete fbState[idx];
+    okBtn.classList.remove('active');
+    noBtn.classList.remove('active');
+  } else {
+    fbState[idx] = val;
+    okBtn.classList.toggle('active', val === 'ok');
+    noBtn.classList.toggle('active', val === 'no');
+  }
+  updatePanel();
+}
+
+function updatePanel() {
+  var panel = document.getElementById('fbPanel');
+  var summary = document.getElementById('fbSummary');
+  var fbText = document.getElementById('fbText');
+  var keys = Object.keys(fbState);
+  if (keys.length === 0) {
+    panel.style.display = 'none';
+    if (fbText) fbText.value = '';
+    return;
+  }
+  panel.style.display = 'block';
+  var okList = [], noList = [];
+  keys.forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  okList.sort(function(a,b) { return Number(a) - Number(b); });
+  noList.sort(function(a,b) { return Number(a) - Number(b); });
+  var parts = [];
+  if (okList.length) parts.push(okList.length + ' relevantes');
+  if (noList.length) parts.push(noList.length + ' no relevantes');
+  summary.textContent = parts.join(', ') + ' marcadas';
+  if (fbText) fbText.value = buildFbMessage();
+}
+
+function buildFbMessage() {
+  var okList = [], noList = [];
+  Object.keys(fbState).forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  var lines = ['nw feedback ' + fbDate];
+  if (okList.length) lines.push('ok ' + okList.join(' '));
+  if (noList.length) lines.push('no ' + noList.join(' '));
+  return lines.join('\n');
+}
+
+function copyAllFb() {
+  var text = buildFbMessage();
+  var btn = document.getElementById('fbCopyBtn');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      showCopied(btn);
+    }).catch(function() {
+      fallbackCopy(btn, text);
+    });
+  } else {
+    fallbackCopy(btn, text);
+  }
+}
+
+function fallbackCopy(btn, text) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); showCopied(btn); }
+  catch(e) { alert(text); }
+  document.body.removeChild(ta);
+}
+
+function showCopied(btn) {
+  btn.textContent = '\u2713 Copiado - pega en Telegram';
+  btn.classList.add('copied');
+  setTimeout(function() {
+    btn.textContent = 'Copiar feedback para Telegram';
+    btn.classList.remove('copied');
+  }, 2500);
+}
+</script>
+</body></html>
