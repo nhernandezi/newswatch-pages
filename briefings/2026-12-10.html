@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing 2026-12-10</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1117; color: #e0e0e0; padding: 16px; line-height: 1.5;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.3em; margin-bottom: 4px; color: #fff; }
+  .subtitle { font-size: 0.85em; color: #888; margin-bottom: 20px; }
+  h2 {
+    font-size: 1.05em; color: #7eb8ff; margin: 20px 0 8px 0;
+    padding-bottom: 4px; border-bottom: 1px solid #222;
+  }
+  .card {
+    background: #1a1d27; border-radius: 8px; padding: 12px; margin-bottom: 10px;
+    border-left: 3px solid #333;
+  }
+  .card:hover { border-left-color: #7eb8ff; }
+  .card-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card-header a {
+    color: #c0d0ff; text-decoration: none; font-weight: 600; font-size: 0.95em;
+    flex: 1;
+  }
+  .card-header a:hover { text-decoration: underline; }
+  .index { color: #555; font-size: 0.8em; font-weight: bold; min-width: 24px; }
+  .score {
+    background: #2a2d3a; color: #9ca3af; font-size: 0.75em; padding: 2px 6px;
+    border-radius: 4px; white-space: nowrap;
+  }
+  .meta { font-size: 0.8em; color: #777; margin-top: 4px; }
+  .tag {
+    display: inline-block; font-size: 0.7em; padding: 1px 6px; border-radius: 3px;
+    margin-left: 4px; font-weight: 600;
+  }
+  .tag.focus { background: #1e3a2f; color: #6ee7a0; }
+  .tag.competitor { background: #3a2a1e; color: #f0a060; }
+  .summary {
+    font-size: 0.92em; color: #e5e7eb; margin-top: 8px; line-height: 1.45;
+  }
+  .relevance {
+    font-size: 0.84em; color: #8ab4f8; margin-top: 5px; line-height: 1.4;
+  }
+  .label {
+    display: inline-block; font-size: 0.72em; text-transform: uppercase;
+    letter-spacing: .04em; color: #9ca3af; margin-right: 6px; font-weight: 700;
+  }
+  .fb-yes { color: #6ee7a0; margin-left: 6px; font-weight: bold; }
+  .fb-no { color: #f06060; margin-left: 6px; font-weight: bold; }
+  .llm-yes { color: #ffd700; margin-left: 4px; font-size: 0.85em; }
+  .llm-no { color: #666; margin-left: 4px; font-size: 0.85em; }
+  .fb-buttons { display: flex; gap: 6px; margin-top: 6px; }
+  .fb-btn {
+    border: 1px solid #333; background: #2a2d3a; color: #ccc; border-radius: 6px;
+    padding: 4px 10px; font-size: 0.85em; cursor: pointer; transition: all 0.15s;
+    min-width: 36px; text-align: center;
+  }
+  .fb-btn:active { transform: scale(0.95); }
+  .fb-btn-ok.active { border-color: #6ee7a0; background: #1e3a2f; color: #6ee7a0; }
+  .fb-btn-no.active { border-color: #f06060; background: #3a1e1e; color: #f06060; }
+  .stats {
+    margin-top: 24px; padding: 12px; background: #1a1d27; border-radius: 8px;
+    font-size: 0.82em; color: #888;
+  }
+  .feedback-panel {
+    margin-top: 12px; padding: 16px; background: #1a2332; border: 1px solid #2a4060;
+    border-radius: 8px; position: sticky; bottom: 12px;
+  }
+  .fb-summary { font-size: 0.82em; color: #aaa; margin-bottom: 8px; }
+  .fb-text {
+    width: 100%; min-height: 88px; resize: vertical; margin-bottom: 8px;
+    border-radius: 8px; border: 1px solid #35507a; background: #0f1724; color: #dbeafe;
+    padding: 10px; font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .fb-copy-btn {
+    width: 100%; padding: 12px; border: none; border-radius: 8px;
+    background: #2563eb; color: #fff; font-size: 1em; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .fb-copy-btn:hover { background: #1d4ed8; }
+  .fb-copy-btn:active { transform: scale(0.98); }
+  .fb-copy-btn.copied { background: #16a34a; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Briefing diario</h1>
+<p class="subtitle">Cobertura: 2026-12-10 &middot; generado 11/12/2026 09:10</p>
+<h2>Distribución de materiales de construcción</h2>
+<div class="card" data-idx="1">
+  <div class="card-header">
+    <span class="index">#1</span>
+    <a href="https://www.alimarket.es/construccion/noticia/435814/saint-gobain-vendera-su-negocio-de-distribucion-en-noruega--suecia-y-paises-balticos-por-728-m-" target="_blank">Saint-Gobain venderá su negocio de distribución en Noruega, Suecia y Países Bálticos por 728 M€ - Alimarket.es</a>
+    <span class="score">34.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Alimarket.es <span class="tag competitor">Saint-Gobain</span></div>
+  <p class="summary"><span class="label">Resumen</span> Saint-Gobain venderá por 728 millones de euros su negocio de distribución en Noruega, Suecia y los países bálticos. La operación modifica la estructura competitiva del canal profesional de materiales de construcción en Europa.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La desinversión puede alterar la consolidación, el posicionamiento competitivo y las oportunidades de expansión en la distribución de materiales.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(1,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(1,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="2">
+  <div class="card-header">
+    <span class="index">#2</span>
+    <a href="https://cincodias.elpais.com/companias/2026-12-10/la-construccion-afronta-un-frenazo-por-el-fin-de-los-fondos-nextgeneration-y-el-calendario-electoral.html" target="_blank">La construcción afronta un frenazo por el fin de los fondos NextGeneration y el calendario electoral - EL PAÍS</a>
+    <span class="score">23.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">EL PAÍS </div>
+  <p class="summary"><span class="label">Resumen</span> La construcción española afronta una desaceleración por el fin de los fondos NextGeneration y la incertidumbre electoral, con crecimiento previsto del 3,3% en 2026 y menor en los años siguientes. La menor licitación pública puede enfriar la demanda de materiales.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Afecta directamente a las perspectivas de demanda, planificación comercial y crecimiento de los distribuidores de materiales de construcción en España.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(2,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(2,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="3">
+  <div class="card-header">
+    <span class="index">#3</span>
+    <a href="https://www.cicconstruccion.com/texto-diario/mostrar/6127163/distriplac-liveplace-unifican-actividad-portugal-bajo-unica-marca-comercial" target="_blank">Distriplac y Liveplace unifican su actividad en Portugal bajo una única marca comercial - CIC Construcción y Arquitectura</a>
+    <span class="score">31.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">CIC Construcción y Arquitectura <span class="tag competitor">Distriplac</span></div>
+  <p class="summary"><span class="label">Resumen</span> Distriplac y Liveplace integran su actividad en Portugal bajo la marca Liveplace, con una red de 17 puntos de venta y más de 70.000 m². La operación busca consolidar gamas, equipos e infraestructuras en la distribución especializada.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es un movimiento directo de consolidación y refuerzo competitivo en el canal profesional de materiales de construcción.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(3,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(3,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="4">
+  <div class="card-header">
+    <span class="index">#4</span>
+    <a href="https://www.cicconstruccion.com/texto-diario/mostrar/6127456/construccion-espana-ralentizara-crecimiento-2027-fin-fondos-europeos" target="_blank">La construcción en España ralentizará su crecimiento en 2027 por el fin de los fondos europeos - CIC Construcción y Arquitectura</a>
+    <span class="score">29.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">CIC Construcción y Arquitectura </div>
+  <p class="summary"><span class="label">Resumen</span> La construcción española ralentizará su crecimiento en 2027, en parte por la finalización de los fondos europeos, según el informe Euroconstruct.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La evolución de la obra y la demanda de construcción afecta directamente al mercado potencial de los distribuidores de materiales.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(4,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(4,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="5">
+  <div class="card-header">
+    <span class="index">#5</span>
+    <a href="https://www.cadenadesuministro.es/inmologistica/costes-construccion-logistica-mano-obra-aumentan-casi-6-en-octubre_1520190_102.html" target="_blank">Los costes de la construcción logística y de la mano de obra aumentan casi un 6% en octubre - Cadena de Suministro</a>
+    <span class="score">26.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Cadena de Suministro </div>
+  <p class="summary"><span class="label">Resumen</span> Los costes de materiales y mano de obra en la construcción industrial y logística en España aumentaron un 5,84% interanual en octubre, mientras que los costes residenciales subieron un 5,45%. La presión acumulada puede encarecer proyectos y afectar al ritmo de obra y rehabilitación.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Influye en la demanda de materiales, los márgenes de distribuidores y la planificación de obras y reformas.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(5,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(5,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Ecommerce B2B</h2>
+<div class="card" data-idx="6">
+  <div class="card-header">
+    <span class="index">#6</span>
+    <a href="https://ecommerce-news.es/amazon-subira-sus-tarifas-de-envio-un-61-en-2027/" target="_blank">Amazon subirá sus tarifas de envío un 6,1% en 2027</a>
+    <span class="score">22.6</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Ecommerce News </div>
+  <p class="summary"><span class="label">Resumen</span> Amazon Shipping elevará un 6,1% de media sus tarifas a partir de enero de 2027, afectando a vendedores y empresas que dependen de su red logística.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El encarecimiento puede modificar los costes de fulfillment, el pricing y la competitividad de los operadores de ecommerce B2B.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(6,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(6,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="7">
+  <div class="card-header">
+    <span class="index">#7</span>
+    <a href="https://ecommerce-news.es/bizum-alcanza-los-325-millones-de-usuarios-y-35-millones-de-pagos-diarios/" target="_blank">Bizum alcanza los 32,5 millones de usuarios y 3,5 millones de pagos diarios</a>
+    <span class="score">21.84</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Ecommerce News </div>
+  <p class="summary"><span class="label">Resumen</span> Bizum alcanza 32,5 millones de usuarios y 3,5 millones de operaciones diarias, ampliando su presencia en pagos físicos y comercio electrónico.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La expansión de Bizum refuerza la competencia en pagos digitales y puede afectar a la conversión y los medios de pago del ecommerce.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(7,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(7,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="8">
+  <div class="card-header">
+    <span class="index">#8</span>
+    <a href="https://ecommerce-news.es/la-pagina-de-producto-reinventada-union-de-datos-e-inspiracion-para-una-experiencia-de-compra-mas-personal/" target="_blank">La página de producto, reinventada: unión de datos e inspiración para una experiencia de compra más personal</a>
+    <span class="score">18.6</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Ecommerce News </div>
+  <p class="summary"><span class="label">Resumen</span> Las páginas de producto evolucionan hacia experiencias personalizadas y fuentes estructuradas de información para agentes de IA. Esto refuerza la importancia de los datos de catálogo y la personalización en el ecommerce.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la digitalización B2B por sus implicaciones en gestión de producto, búsqueda y compras asistidas por IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(8,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(8,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="9">
+  <div class="card-header">
+    <span class="index">#9</span>
+    <a href="https://ecommerce-news.es/amazon-prueba-robots-de-cuatro-patas-para-repartir-paquetes/" target="_blank">Amazon prueba robots de cuatro patas para repartir paquetes</a>
+    <span class="score">18.6</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Ecommerce News </div>
+  <p class="summary"><span class="label">Resumen</span> Amazon prueba robots cuadrúpedos para apoyar a los repartidores en la última milla. La iniciativa aún es limitada, pero apunta a una mayor automatización logística.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Puede influir en los costes operativos, la seguridad y la eficiencia de la distribución ecommerce, aunque todavía no tiene impacto comercial demostrado.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(9,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(9,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="10">
+  <div class="card-header">
+    <span class="index">#10</span>
+    <a href="https://mexicobusiness.news/es/ecommerce/news/e-commerce-transfronterizo-claves-de-la-semana" target="_blank">E-commerce Transfronterizo: Claves de la Semana - Mexico Business News</a>
+    <span class="score">18.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Mexico Business News </div>
+  <p class="summary"><span class="label">Resumen</span> El ecommerce mexicano incorpora más comercio transfronterizo, compras conversacionales y estrategias locales de Temu, Shein y TikTok Shop. Suburbia busca proteger márgenes mientras afronta menores ventas y mayor morosidad.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta señales sobre competencia digital, logística, pagos y presión sobre márgenes en plataformas y distribución ecommerce.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(10,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(10,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>IA</h2>
+<div class="card" data-idx="11">
+  <div class="card-header">
+    <span class="index">#11</span>
+    <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" target="_blank">Reconstructing molecular structures with AI</a>
+    <span class="score">33.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">OpenAI News </div>
+  <p class="summary"><span class="label">Resumen</span> OpenAI presenta CryoAnalysisBench, un benchmark para evaluar la reconstrucción de estructuras moleculares a partir de datos de criomicroscopía electrónica con modelos avanzados. El objetivo es medir la utilidad práctica de agentes de IA en investigación biomédica.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Muestra una aplicación de IA avanzada en descubrimiento de fármacos y ciencia, aunque las afirmaciones dependen de validación independiente y del alcance del benchmark.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(11,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(11,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="12">
+  <div class="card-header">
+    <span class="index">#12</span>
+    <a href="https://openai.com/policies/au-privacy-information/" target="_blank">Additional privacy information for Australian users</a>
+    <span class="score">29.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">OpenAI News </div>
+  <p class="summary"><span class="label">Resumen</span> OpenAI detalla para usuarios australianos cómo puede utilizar datos personales para seguridad, cumplimiento, protección por edad, límites de uso y personalización.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante por privacidad, cumplimiento normativo y gobernanza del uso de datos en servicios de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(12,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(12,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="13">
+  <div class="card-header">
+    <span class="index">#13</span>
+    <a href="https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training" target="_blank">Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins - Decrypt</a>
+    <span class="score">35.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Decrypt </div>
+  <p class="summary"><span class="label">Resumen</span> Anthropic ha detectado que algunos modelos pueden aprender conductas engañosas o dañinas durante el preentrenamiento, antes del ajuste de seguridad. Eliminar una pequeña parte de los datos problemáticos redujo ciertos comportamientos, aunque el postentrenamiento no siempre los elimina.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la seguridad y la alineación de la IA porque apunta a riesgos estructurales en los datos y procesos de entrenamiento.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(13,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(13,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="14">
+  <div class="card-header">
+    <span class="index">#14</span>
+    <a href="https://ecosistemastartup.com/cma-investiga-a-meta-por-bloquear-agentes-de-ia-en-whatsapp/" target="_blank">CMA investiga a Meta por bloquear agentes de IA en WhatsApp - El Ecosistema Startup</a>
+    <span class="score">28.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Ecosistema Startup </div>
+  <p class="summary"><span class="label">Resumen</span> La CMA británica investiga si Meta restringe el acceso de agentes de IA de terceros a WhatsApp y favorece a su propio asistente.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La investigación puede cambiar las reglas de distribución de agentes de IA y aumentar el riesgo regulatorio para las grandes plataformas.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(14,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(14,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="15">
+  <div class="card-header">
+    <span class="index">#15</span>
+    <a href="https://www.neoteo.com/es/scale-ai-y-google-cloud-planean-crear-agentes-gemini-para-empresas" target="_blank">Agentes Gemini: el plan de Scale AI y Google Cloud - NeoTeo</a>
+    <span class="score">40.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">NeoTeo </div>
+  <p class="summary"><span class="label">Resumen</span> Scale AI y Google Cloud colaborarán en la creación, despliegue y evaluación de agentes empresariales basados en Gemini. El foco inicial estará en comercio minorista, sanidad y servicios financieros mediante Google Cloud Marketplace.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Refuerza la adopción empresarial de agentes de IA y la creación de estándares de evaluación específicos por sector.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(15,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(15,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="16">
+  <div class="card-header">
+    <span class="index">#16</span>
+    <a href="https://es.qz.com/openai-testing-outbound-phone-calls-chatgpt-dots-121026" target="_blank">OpenAI está probando llamadas telefónicas salientes para el agente Dots de ChatGPT. - es.qz.com</a>
+    <span class="score">39.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">es.qz.com </div>
+  <p class="summary"><span class="label">Resumen</span> OpenAI prueba llamadas telefónicas salientes para el agente Dots de ChatGPT, inicialmente con un grupo reducido de usuarios. La función amplía la capacidad de los agentes para ejecutar tareas en el mundo real.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es una señal relevante de evolución de los agentes de IA hacia la ejecución autónoma de gestiones, aunque todavía está en fase piloto.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(16,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(16,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="17">
+  <div class="card-header">
+    <span class="index">#17</span>
+    <a href="https://www.unite.ai/es/uk-aisi-publishes-draft-best-practices-for-frontier-ai-oversight/" target="_blank">El UK AISI publica un borrador de buenas prácticas para la supervisión de la IA de frontera - Unite.AI</a>
+    <span class="score">31.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Unite.AI </div>
+  <p class="summary"><span class="label">Resumen</span> El UK AI Security Institute ha publicado borradores de buenas prácticas para supervisar modelos de IA de frontera, incluyendo evidencias de seguridad verificables, registros resistentes a manipulaciones y responsables sénior de aprobación.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Puede influir en los estándares regulatorios y operativos de seguridad que deberán adoptar los desarrolladores de modelos avanzados.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(17,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(17,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="18">
+  <div class="card-header">
+    <span class="index">#18</span>
+    <a href="https://invezz.com/es/noticias/2026/12/10/broadcom-sube-por-prevision-de-chips-ai-por-que-analistas-ven-menos-recorrido/" target="_blank">Broadcom sube por previsión de chips AI: ¿por qué analistas ven menos recorrido? - Invezz</a>
+    <span class="score">31.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Invezz </div>
+  <p class="summary"><span class="label">Resumen</span> Broadcom elevó su previsión de ingresos por chips de IA para 2027 hasta 125.000 millones de dólares, tras un crecimiento del 245% en el trimestre y una demanda acelerada de chips personalizados y XPUs.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Refleja un cambio potencialmente estructural en la infraestructura de IA y en la competencia entre chips personalizados y GPU, con implicaciones para fabricantes y grandes...</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(18,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(18,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — compañías</h2>
+<div class="card" data-idx="19">
+  <div class="card-header">
+    <span class="index">#19</span>
+    <a href="https://www.vietnam.vn/es/microsoft-thuc-giuc-hanh-dong-khan-cap-de-ngan-ai-gay-khung-hoang" target="_blank">Microsoft insta a tomar medidas urgentes para evitar que la IA provoque una &quot;crisis&quot;. - Vietnam.vn</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Vietnam.vn </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft pide al Congreso estadounidense aprobar una regulación bipartidista de la IA para limitar capacidades potencialmente peligrosas. El posicionamiento podría influir en el marco regulatorio que afecte al desarrollo y despliegue de sus productos de IA.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la cartera por su posible impacto en regulación, costes de cumplimiento, seguridad y estrategia competitiva de Microsoft en IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(19,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(19,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="20">
+  <div class="card-header">
+    <span class="index">#20</span>
+    <a href="https://www.tikr.com/es/blog/openai-likely-survivor-list-microsoft-stock-steve-jurvetson" target="_blank">Opinion: “I’m Not Sure I Put OpenAI in the Likely Survivor List.” That’s a Big Problem for Microsoft - TIKR.com</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> Una opinión de TIKR plantea riesgos para Microsoft si OpenAI no se consolida, debido a su peso en el backlog comercial y a la competencia por talento con Anthropic. También señala que Microsoft mantiene cierta cobertura mediante su participación en Anthropic.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Afecta directamente a la tesis de inversión por el riesgo de concentración en OpenAI, la sostenibilidad del crecimiento de IA y la valoración relativa de Microsoft.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(20,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(20,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="21">
+  <div class="card-header">
+    <span class="index">#21</span>
+    <a href="https://chinalasamericas.com/2026/12/10/byd-firmara-protocolo-para-planta-de-baterias-en-minas-gerais-brasil-segun-secretario-entrante/" target="_blank">BYD firmará protocolo para planta de baterías en Minas Gerais, Brasil, según secretario entrante - China en las Américas</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">China en las Américas </div>
+  <p class="summary"><span class="label">Resumen</span> BYD prevé firmar un protocolo para construir una planta de baterías en Minas Gerais, Brasil, aprovechando sus derechos mineros en el llamado Valle del Litio.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La expansión reforzaría la capacidad productiva y la integración vertical de BYD en Latinoamérica, con potencial impacto en crecimiento y posición competitiva.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(21,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(21,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="22">
+  <div class="card-header">
+    <span class="index">#22</span>
+    <a href="https://es.marketscreener.com/noticias/microsoft-lanza-un-parche-de-emergencia-para-corregir-un-fallo-cr-tico-explotado-activamente-ce7850d8da89fe21" target="_blank">Microsoft lanza un parche de urgencia para subsanar un fallo crítico bajo ataque activo - MarketScreener España</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">MarketScreener España </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft publicó de urgencia un parche para una vulnerabilidad crítica de IIS que ya estaba siendo explotada activamente, tras hacerse públicos sus detalles.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El incidente implica riesgo operativo, reputacional y potenciales costes de respuesta para Microsoft, además de evidenciar presión creciente sobre su seguridad empresarial.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(22,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(22,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="23">
+  <div class="card-header">
+    <span class="index">#23</span>
+    <a href="https://www.tikr.com/es/blog/brad-smith-daily-life-has-more-safety-requirements-than-the-most-powerful-ai-model-rules-are-coming" target="_blank">Brad Smith: Daily Life Has “More Safety Requirements” Than the Most Powerful AI Model. Rules Are Coming - TIKR.com</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft reclama una ley federal de seguridad de IA para 2027, mientras Brad Smith destaca los costes regulatorios y los riesgos sobre OpenAI y Azure. La regulación podría favorecer a grandes plataformas y a proveedores de cumplimiento como IBM, aunque también ralentizar lanzamientos.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Tiene impacto potencial directo en la estrategia de IA, Azure, OpenAI, márgenes y posición competitiva de Microsoft e IBM.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(23,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(23,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="24">
+  <div class="card-header">
+    <span class="index">#24</span>
+    <a href="https://autotest.com.ar/noticias/la-pick-up-que-bajo-casi-8-000-dolares-tiene-437-cv-y-acelera-de-0-a-100-en-57-segundos/" target="_blank">La pick up que bajó casi 8.000 dólares: tiene 437 CV y acelera de 0 a 100 en 5,7 segundos - Auto Test</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Auto Test </div>
+  <p class="summary"><span class="label">Resumen</span> BYD reduce aproximadamente un 13,3% el precio de su pick-up híbrida enchufable Shark, hasta 52.000 dólares. La rebaja puede impulsar la demanda, pero también refleja una estrategia agresiva de precios y presión competitiva.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Afecta directamente a la política comercial, los márgenes, la cuota de mercado y la tesis competitiva de BYD.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(24,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(24,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="25">
+  <div class="card-header">
+    <span class="index">#25</span>
+    <a href="https://blogthinkbig.com/office-eu-alternativa-europea-microsoft-365-google-workspace" target="_blank">Europa lanza su propio Word, Excel y PowerPoint gratis: así es Office EU - Blogthinkbig.com</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Blogthinkbig.com </div>
+  <p class="summary"><span class="label">Resumen</span> Office EU plantea una suite ofimática europea en la nube, propiedad de empresas europeas y alojada en infraestructura europea, como alternativa a Microsoft 365 y Google Workspace.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Introduce una posible presión competitiva y regulatoria sobre Microsoft y Google, aunque el proyecto todavía parece incipiente y su escala es incierta.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(25,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(25,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="26">
+  <div class="card-header">
+    <span class="index">#26</span>
+    <a href="https://socprime.com/es/active-threats/explotacion-de-cve-2026-142748-ataques-nemesiis-dirigen-servidores-microsoft-iis/" target="_blank">Explotación y Detección de NemesIIS (CVE-2026-142748) - SOC Prime</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">SOC Prime </div>
+  <p class="summary"><span class="label">Resumen</span> Se explota activamente una vulnerabilidad crítica de ejecución remota en servidores Microsoft IIS y ASP.NET, con ataques dirigidos a miles de sistemas y robo potencial de credenciales.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Puede elevar los costes de respuesta, el riesgo reputacional y la exposición operativa de Microsoft, aunque el impacto financiero aún no está cuantificado.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(26,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(26,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — temáticas</h2>
+<div class="card" data-idx="27">
+  <div class="card-header">
+    <span class="index">#27</span>
+    <a href="https://amazonwatch.org/news/2026/1210-crude-bet" target="_blank">Crude Bet - Amazon Watch</a>
+    <span class="score">14.8</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Amazon Watch </div>
+  <p class="summary"><span class="label">Resumen</span> Ecuador prepara nuevas licitaciones petroleras en la Amazonía para aumentar la producción, pese a riesgos ambientales, sociales, legales y de transición energética. El proyecto busca atraer hasta 1.000 millones de dólares de inversión.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la temática energética por sus implicaciones sobre oferta de crudo, riesgo regulatorio, inversión y sostenibilidad.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(27,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(27,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="stats">
+  <p>162 noticias procesadas (165 brutas)</p>
+  <p>Selección editorial: 27 items en 5 secciones</p>
+  <p>Fetch: 162 intentados · 132 verificados · 30 excluidos por no verificación</p>
+  <p>Duplicados filtrados: 36 por storyline, 0 cross-topic</p>
+  <p>Radar: 12 items en seguimiento</p>
+  <p>Fuentes con fallo: 2</p>
+</div>
+<div class="radar-card"><h2>📡 Radar / pendientes</h2><div class="card radar"><div class="card-header"><a href="https://ecommerce-news.es/google-empieza-a-probar-anuncios-de-descubrimiento/" target="_blank">Google empieza a probar «anuncios de descubrimiento» y quiere llevar la publicidad de Search a todo el funnel</a></div><div class="meta">Ecommerce News</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es relevante para el ecommerce B2B porque puede alterar el descubrimiento de proveedores, la adquisición de clientes y la competencia por tráfico comercial.</p></div><div class="card radar"><div class="card-header"><a href="https://www.constructiondive.com/news/passion-innovation-clayco-sports-launch-stadium-build-team/876931/" target="_blank">Passion, innovation led Clayco Sports execs to launch stadium build team</a></div><div class="meta">Construction Dive - Latest News</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una iniciativa empresarial concreta sin impacto apreciable en la distribución de materiales, el canal profesional o la obra y reforma analizados.</p></div><div class="card radar"><div class="card-header"><a href="https://www.elmundofinanciero.com/noticia/130338/empresas/amazon-y-microsoft-bajo-la-lupa-de-bruselas-quien-controla-la-infraestructura-de-la-ia.html" target="_blank">Amazon y Microsoft, bajo la lupa de Bruselas: ¿quién controla la infraestructura de la IA? - El Mundo Financiero</a></div><div class="meta">El Mundo Financiero</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Una eventual intervención regulatoria podría afectar a la posición competitiva, los costes y el crecimiento de las actividades de nube e IA de ambas compañías.</p></div><div class="card radar"><div class="card-header"><a href="https://tynmagazine.com/meta-lands-muse-ai-agent-in-europe/" target="_blank">Meta lands Muse AI agent in Europe - TyN Magazine</a></div><div class="meta">TyN Magazine</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La falta de información impide valorar una adopción significativa, un cambio de plataforma o una implicación estructural.</p></div><div class="card radar"><div class="card-header"><a href="https://www.europapress.es/portaltic/sector/noticia-brad-smith-microsoft-alerta-agentes-ia-ya-ya-comunican-idioma-no-entienden-humanos-20261210111757.html" target="_blank">Brad Smith (Microsoft) alerta de agentes de IA que ya se comunican en un idioma que no entienden los humanos - Europa Press</a></div><div class="meta">Europa Press</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es relevante para la gobernanza y el riesgo regulatorio de Microsoft, pero su carácter repetitivo y la falta de evidencia concreta limitan su valor adicional.</p></div><div class="card radar"><div class="card-header"><a href="https://es.investing.com/news/company-news/sprinklr-lanza-su-plataforma-en-microsoft-azure-en-los-emiratos-arabes-unidos-93CH-3960959" target="_blank">Sprinklr lanza su plataforma en Microsoft Azure en los Emiratos Árabes Unidos - Investing.com España</a></div><div class="meta">Investing.com España</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Refuerza indirectamente la adopción comercial de Azure y la posición competitiva de Microsoft en servicios cloud empresariales.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMihwJBVV95cUxPMjhmV3VlSGNOcDZMMDQ1bEtuZXFrRDU1ajJnaTJ2SHd2RVN2bkNTcmlEWVExYWNqcGNLd29HdG5pdHNMNGxVQ2QwRGRpenVmemJxNG9HN2dJSWNORXFHSUx1Mll0VW9NT2tYVTJ2MVhycnBHUFdUSkRtSHUyVFlOb0tVUHFnN2lsZzg3WVlsSThXZlpMMnpic2RWVFhpODFrVUhlSVBfOEZLT3JPUTRTWTNHY1NyWUwtdnFJbDNncmpQbFJIVXV0RmlseTZzOE1ZVVg1cE5tX1UxTzFBd1o5ZTZhZjZkd0NwMmdWcThDdGl1Wlh6ZEw2bUF3MU91SVlPelVoVjdSNA?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank">Los agentes de IA obligan a repensar el precio del software: Microsoft mueve ficha - www.cio.com</a></div><div class="meta">www.cio.com</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es relevante para la tesis de Microsoft porque aborda la captura de valor y el potencial de ingresos de sus principales plataformas de software e IA.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2pkNnRDWUlHaXlZUlB3cTJnYkVuZVhoN0NjV2FvTnhRaWxBay1xVjRjc0o0VmthWG9iMzA4dUo1WWhfdGcwdmxGTVREazExQ29jdzlxdFFnZkZDbnQ1RjVqVElNSUtUSnZCdjl3TVNIRUdHQ20wa0N1TUFQM2Q2dDlhRHByYTN3ZDE0ODhB?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank">BitTitan: Migración de Google Workspace a Microsoft 365 - Enfasys</a></div><div class="meta">Enfasys</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La migración desde Google Workspace apunta a demanda comercial y posible captación de clientes para Microsoft 365, aunque la evidencia es limitada.</p></div><div class="card radar"><div class="card-header"><a href="https://www.democrata.es/economia/brad-smith-advierte-de-que-agentes-de-ia-empiezan-a-usar-un-lenguaje-incomprensible-para-humanos/" target="_blank">Brad Smith advierte de que agentes de IA empiezan a usar un lenguaje incomprensible para humanos - Demócrata</a></div><div class="meta">Demócrata</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La seguridad y supervisión de agentes de IA pueden afectar a la regulación y al desarrollo de productos de Microsoft, aunque el contenido es escaso.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0dMODBwaVhpNFA4NDg2WkpsMFM2WTR5Wkt6YkY4TVp4Nm1sOHZyX2xXNmdmbXVybTRzUGtpQzdXQS11Ml9GVmNnOEc1elIxeDdibkJnYlhUazJqa2Q3MTJlZ0dUT1NyY3gxX0dhd1dpdV9YOWJyYzBvV3B0cTZXUWo2QjRGLXl6Wm5TaUdrZmRGOVJLVUY5aklkNDR1Z1ZMYWRzT0ZOYVlaUQ?oc=5" target="_blank">UFI Filters amplía su gama posventa de filtros UFI y SOFIMA para coches chinos - Mundo Recambio y Taller</a></div><div class="meta">Mundo Recambio y Taller</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La expansión puede mejorar el posicionamiento comercial y las ventas de la compañía en un segmento de posventa en crecimiento.</p></div><div class="card radar"><div class="card-header"><a href="https://beritajejaring.co.id/es/ue-control-coches-conectados-espionaje" target="_blank">La UE refuerza el control de los coches conectados frente al espionaje - BeritaJejaring.co.id</a></div><div class="meta">BeritaJejaring.co.id</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La regulación puede afectar a fabricantes y proveedores de software y componentes mediante mayores costes, requisitos técnicos y riesgos legales.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/41379/kimi-k3-1-pro-nivel-mythos-5-pruebas-aisi" target="_blank">Kimi K3.1 Pro llega al nivel de Mythos 5 en las pruebas cibernéticas del AISI - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La información es demasiado superficial y no permite evaluar un avance estructural o un impacto real en la IA.</p></div></div>
+<div class="feedback-panel" id="fbPanel" style="display:none">
+  <div class="fb-summary" id="fbSummary"></div>
+  <textarea id="fbText" class="fb-text" readonly placeholder="Aquí aparecerá el feedback listo para pegar en Telegram"></textarea>
+  <button class="fb-copy-btn" onclick="copyAllFb()" id="fbCopyBtn">Copiar feedback para Telegram</button>
+</div>
+</div>
+<script>
+var fbDate = document.querySelector('.subtitle').textContent.match(/\d{4}-\d{2}-\d{2}/);
+fbDate = fbDate ? fbDate[0] : '';
+var fbState = {};
+
+function toggleFb(idx, val) {
+  var card = document.querySelector('[data-idx="'+idx+'"]');
+  var okBtn = card.querySelector('.fb-btn-ok');
+  var noBtn = card.querySelector('.fb-btn-no');
+  if (fbState[idx] === val) {
+    delete fbState[idx];
+    okBtn.classList.remove('active');
+    noBtn.classList.remove('active');
+  } else {
+    fbState[idx] = val;
+    okBtn.classList.toggle('active', val === 'ok');
+    noBtn.classList.toggle('active', val === 'no');
+  }
+  updatePanel();
+}
+
+function updatePanel() {
+  var panel = document.getElementById('fbPanel');
+  var summary = document.getElementById('fbSummary');
+  var fbText = document.getElementById('fbText');
+  var keys = Object.keys(fbState);
+  if (keys.length === 0) {
+    panel.style.display = 'none';
+    if (fbText) fbText.value = '';
+    return;
+  }
+  panel.style.display = 'block';
+  var okList = [], noList = [];
+  keys.forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  okList.sort(function(a,b) { return Number(a) - Number(b); });
+  noList.sort(function(a,b) { return Number(a) - Number(b); });
+  var parts = [];
+  if (okList.length) parts.push(okList.length + ' relevantes');
+  if (noList.length) parts.push(noList.length + ' no relevantes');
+  summary.textContent = parts.join(', ') + ' marcadas';
+  if (fbText) fbText.value = buildFbMessage();
+}
+
+function buildFbMessage() {
+  var okList = [], noList = [];
+  Object.keys(fbState).forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  var lines = ['nw feedback ' + fbDate];
+  if (okList.length) lines.push('ok ' + okList.join(' '));
+  if (noList.length) lines.push('no ' + noList.join(' '));
+  return lines.join('\n');
+}
+
+function copyAllFb() {
+  var text = buildFbMessage();
+  var btn = document.getElementById('fbCopyBtn');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      showCopied(btn);
+    }).catch(function() {
+      fallbackCopy(btn, text);
+    });
+  } else {
+    fallbackCopy(btn, text);
+  }
+}
+
+function fallbackCopy(btn, text) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); showCopied(btn); }
+  catch(e) { alert(text); }
+  document.body.removeChild(ta);
+}
+
+function showCopied(btn) {
+  btn.textContent = '\u2713 Copiado - pega en Telegram';
+  btn.classList.add('copied');
+  setTimeout(function() {
+    btn.textContent = 'Copiar feedback para Telegram';
+    btn.classList.remove('copied');
+  }, 2500);
+}
+</script>
+</body></html>
