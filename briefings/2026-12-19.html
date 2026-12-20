@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing 2026-12-19</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1117; color: #e0e0e0; padding: 16px; line-height: 1.5;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.3em; margin-bottom: 4px; color: #fff; }
+  .subtitle { font-size: 0.85em; color: #888; margin-bottom: 20px; }
+  h2 {
+    font-size: 1.05em; color: #7eb8ff; margin: 20px 0 8px 0;
+    padding-bottom: 4px; border-bottom: 1px solid #222;
+  }
+  .card {
+    background: #1a1d27; border-radius: 8px; padding: 12px; margin-bottom: 10px;
+    border-left: 3px solid #333;
+  }
+  .card:hover { border-left-color: #7eb8ff; }
+  .card-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card-header a {
+    color: #c0d0ff; text-decoration: none; font-weight: 600; font-size: 0.95em;
+    flex: 1;
+  }
+  .card-header a:hover { text-decoration: underline; }
+  .index { color: #555; font-size: 0.8em; font-weight: bold; min-width: 24px; }
+  .score {
+    background: #2a2d3a; color: #9ca3af; font-size: 0.75em; padding: 2px 6px;
+    border-radius: 4px; white-space: nowrap;
+  }
+  .meta { font-size: 0.8em; color: #777; margin-top: 4px; }
+  .tag {
+    display: inline-block; font-size: 0.7em; padding: 1px 6px; border-radius: 3px;
+    margin-left: 4px; font-weight: 600;
+  }
+  .tag.focus { background: #1e3a2f; color: #6ee7a0; }
+  .tag.competitor { background: #3a2a1e; color: #f0a060; }
+  .summary {
+    font-size: 0.92em; color: #e5e7eb; margin-top: 8px; line-height: 1.45;
+  }
+  .relevance {
+    font-size: 0.84em; color: #8ab4f8; margin-top: 5px; line-height: 1.4;
+  }
+  .label {
+    display: inline-block; font-size: 0.72em; text-transform: uppercase;
+    letter-spacing: .04em; color: #9ca3af; margin-right: 6px; font-weight: 700;
+  }
+  .fb-yes { color: #6ee7a0; margin-left: 6px; font-weight: bold; }
+  .fb-no { color: #f06060; margin-left: 6px; font-weight: bold; }
+  .llm-yes { color: #ffd700; margin-left: 4px; font-size: 0.85em; }
+  .llm-no { color: #666; margin-left: 4px; font-size: 0.85em; }
+  .fb-buttons { display: flex; gap: 6px; margin-top: 6px; }
+  .fb-btn {
+    border: 1px solid #333; background: #2a2d3a; color: #ccc; border-radius: 6px;
+    padding: 4px 10px; font-size: 0.85em; cursor: pointer; transition: all 0.15s;
+    min-width: 36px; text-align: center;
+  }
+  .fb-btn:active { transform: scale(0.95); }
+  .fb-btn-ok.active { border-color: #6ee7a0; background: #1e3a2f; color: #6ee7a0; }
+  .fb-btn-no.active { border-color: #f06060; background: #3a1e1e; color: #f06060; }
+  .stats {
+    margin-top: 24px; padding: 12px; background: #1a1d27; border-radius: 8px;
+    font-size: 0.82em; color: #888;
+  }
+  .feedback-panel {
+    margin-top: 12px; padding: 16px; background: #1a2332; border: 1px solid #2a4060;
+    border-radius: 8px; position: sticky; bottom: 12px;
+  }
+  .fb-summary { font-size: 0.82em; color: #aaa; margin-bottom: 8px; }
+  .fb-text {
+    width: 100%; min-height: 88px; resize: vertical; margin-bottom: 8px;
+    border-radius: 8px; border: 1px solid #35507a; background: #0f1724; color: #dbeafe;
+    padding: 10px; font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .fb-copy-btn {
+    width: 100%; padding: 12px; border: none; border-radius: 8px;
+    background: #2563eb; color: #fff; font-size: 1em; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .fb-copy-btn:hover { background: #1d4ed8; }
+  .fb-copy-btn:active { transform: scale(0.98); }
+  .fb-copy-btn.copied { background: #16a34a; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Briefing diario</h1>
+<p class="subtitle">Cobertura: 2026-12-19 &middot; generado 20/12/2026 08:54</p>
+<h2>Ecommerce B2B</h2>
+<div class="card" data-idx="1">
+  <div class="card-header">
+    <span class="index">#1</span>
+    <a href="https://ecommerce-news.es/guias-referencia-ecommerce-espana/" target="_blank">Ecommerce News lanza seis guías de referencia sobre el ecommerce en España</a>
+    <span class="score">21.84</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Ecommerce News </div>
+  <p class="summary"><span class="label">Resumen</span> Ecommerce News lanza guías sobre facturación, retail media, comercio agéntico, marketplaces, regulación y logística en España.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta contexto útil sobre tendencias de digitalización y comercio agéntico, aunque el lanzamiento de las guías no implica un cambio competitivo inmediato en el ecommerce B2B.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(1,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(1,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>IA</h2>
+<div class="card" data-idx="2">
+  <div class="card-header">
+    <span class="index">#2</span>
+    <a href="https://www.tikr.com/es/blog/alphabet-and-anthropic-could-face-a-strict-liability-standard-for-ai-cyberattacks-under-a-senate-bill" target="_blank">Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill - TIKR.com</a>
+    <span class="score">31.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> Un proyecto de ley del Senado estadounidense podría establecer responsabilidad estricta para desarrolladores como Alphabet y Anthropic por ciberataques contra infraestructuras críticas que utilicen sus modelos. La propuesta afronta un recorrido legislativo incierto y podría elevar significativamente los riesgos legales y de seguros del sector.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La posible responsabilidad objetiva tendría un impacto estructural en la regulación, los costes y la gestión de riesgos de los principales desarrolladores de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(2,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(2,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="3">
+  <div class="card-header">
+    <span class="index">#3</span>
+    <a href="https://www.teknofilo.com/gemini-helium-google-app-gratis-planes-pago/" target="_blank">Google estrena Gemini Helium: qué cambia si usas Gemini gratis y qué ventajas tienen los planes de pago - Teknófilo</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Teknófilo </div>
+  <p class="summary"><span class="label">Resumen</span> Google ha incorporado Gemini Helium como modelo predeterminado para tareas de varios pasos en Gemini, priorizando rapidez y coste frente a modelos más grandes. El cambio afecta al despliegue global y a la experiencia de usuarios gratuitos y de pago.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La integración de un modelo más eficiente en un asistente de gran escala evidencia avances relevantes en adopción, eficiencia y estrategia de plataforma.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(3,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(3,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="4">
+  <div class="card-header">
+    <span class="index">#4</span>
+    <a href="https://www.hardwarepremium.com/noticias/99539/meta-muse-glimmer-ai-supera-qwen-4/" target="_blank">Meta destrona a Qwen 4 con Muse Glimmer 1.5, un modelo abierto que corre en una sola GPU gaming - Hardware Premium</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Hardware Premium </div>
+  <p class="summary"><span class="label">Resumen</span> Meta habría lanzado Muse Glimmer 1.5, un modelo abierto de 30.000 millones de parámetros que funcionaría en una sola GPU de consumo y superaría a Qwen4 en varias pruebas. Su licencia Apache 2.0 y sus versiones cuantizadas favorecerían el despliegue local.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Un modelo abierto competitivo y ejecutable con hardware asequible podría alterar la economía de inferencia y la posición competitiva en IA generativa.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(4,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(4,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="5">
+  <div class="card-header">
+    <span class="index">#5</span>
+    <a href="https://ecosistemastartup.com/cuatro-estados-demandan-a-openai-y-anthropic-por-seguridad/" target="_blank">Cuatro estados demandan a OpenAI y Anthropic por seguridad - El Ecosistema Startup</a>
+    <span class="score">28.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Ecosistema Startup </div>
+  <p class="summary"><span class="label">Resumen</span> Cuatro fiscales generales de Estados Unidos demandaron a OpenAI, Anthropic y otras empresas por cuestiones de seguridad, incluyendo presuntos cambios en compromisos de protección antes del lanzamiento de un modelo. El caso puede aumentar el escrutinio sobre las prácticas de seguridad de los proveedores de IA.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la IA general por sus posibles consecuencias regulatorias, legales y operativas sobre el desarrollo y despliegue de modelos.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(5,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(5,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="6">
+  <div class="card-header">
+    <span class="index">#6</span>
+    <a href="https://www.enriquedans.com/2026/12/quien-le-pasa-la-itv-a-la-inteligencia-artificial.html" target="_blank">¿Quién le pasa la ITV a la inteligencia artificial? - Enrique Dans</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Enrique Dans </div>
+  <p class="summary"><span class="label">Resumen</span> Fiscales generales de varios estados de EE. UU. han demandado a empresas de IA y solicitan evaluaciones independientes de seguridad antes de entrenar o lanzar modelos de alto riesgo.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El caso podría elevar la presión regulatoria, limitar lanzamientos y cambiar los requisitos de seguridad para los principales desarrolladores de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(6,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(6,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="7">
+  <div class="card-header">
+    <span class="index">#7</span>
+    <a href="https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro" target="_blank">No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro - Xataka</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Xataka </div>
+  <p class="summary"><span class="label">Resumen</span> Meta está integrando la generación de imágenes y vídeos mediante IA en WhatsApp, Instagram y sus asistentes, reduciendo notablemente la barrera de entrada para el público general. Los nuevos modelos Muse pueden acelerar la creación y difusión masiva de contenido sintético.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante porque refleja una adopción de IA a gran escala impulsada por plataformas clave y puede intensificar tanto el uso empresarial como los riesgos de contenido sintético.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(7,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(7,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="8">
+  <div class="card-header">
+    <span class="index">#8</span>
+    <a href="https://www.montevideo.com.uy/Ciencia-y-Tecnologia/Cuatro-estados-de-EE-UU-demandaron-a-gigantes-de-la-IA-por-una-actividad-ultrapeligrosa--uc986165" target="_blank">Cuatro estados de EE.UU. demandaron a gigantes de la IA por una “actividad ultrapeligrosa” - Montevideo Portal</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Montevideo Portal </div>
+  <p class="summary"><span class="label">Resumen</span> Los fiscales generales de cuatro estados de EE.UU. demandaron a varias empresas de IA y solicitan controles independientes para modelos de alto riesgo.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La demanda puede influir directamente en la regulación, los costes de cumplimiento y el ritmo de desarrollo de los principales actores del sector.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(8,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(8,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="9">
+  <div class="card-header">
+    <span class="index">#9</span>
+    <a href="https://www.unite.ai/es/liquid-ai-details-parattt-for-parallel-test-time-training-layers/" target="_blank">Liquid AI detalla ParaTTT para capas de entrenamiento paralelo en tiempo de prueba - Unite.AI</a>
+    <span class="score">26.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Unite.AI </div>
+  <p class="summary"><span class="label">Resumen</span> Liquid AI ha publicado ParaTTT, un método para paralelizar actualizaciones de memoria durante la inferencia, con hasta 7,3 veces el rendimiento de entrenamiento frente a TTT-MLP en sus pruebas. Los resultados también muestran límites de convergencia con refinamientos adicionales.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es un avance técnico relevante para la eficiencia y las capacidades de memoria de los modelos, aunque todavía se encuentra en fase de investigación.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(9,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(9,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — compañías</h2>
+<div class="card" data-idx="10">
+  <div class="card-header">
+    <span class="index">#10</span>
+    <a href="https://foro3d.com/2026/diciembre/amazon-y-microsoft-firman-el-pacto-voluntario-de-seguridad-en-ia-de-la.html" target="_blank">Amazon y Microsoft firman el pacto voluntario de seguridad en IA de la Casa Blanca - Foro3D</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Foro3D </div>
+  <p class="summary"><span class="label">Resumen</span> Amazon y Microsoft se han adherido al pacto voluntario de seguridad en IA promovido por la Casa Blanca, con compromisos de evaluación de riesgos y transparencia.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Afecta a la gobernanza, reputación y posibles requisitos regulatorios de Microsoft en un área estratégica como la infraestructura de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(10,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(10,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="11">
+  <div class="card-header">
+    <span class="index">#11</span>
+    <a href="https://www.tikr.com/es/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle" target="_blank">The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line - TIKR.com</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> La Administración Trump habría solicitado al Congreso 50.000 millones de dólares adicionales para capacidad de computación de IA del Pentágono, con Amazon, Microsoft y Oracle entre los potenciales beneficiarios. El presupuesto aún no está aprobado.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Podría generar contratos materiales de nube e IA para Microsoft, aunque la incertidumbre presupuestaria y el carácter preliminar limitan la convicción.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(11,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(11,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="12">
+  <div class="card-header">
+    <span class="index">#12</span>
+    <a href="https://www.neoteo.com/es/microsoft-confirma-indicios-de-explotacion-de-iis2bleed-hoy-vence-el-plazo-federal-de-cisa" target="_blank">IIS2Bleed: explotación activa y plazo federal de CISA - NeoTeo</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">NeoTeo </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft confirma explotación activa de una vulnerabilidad de Windows HTTP.sys y CISA exige su corrección a organismos federales antes del 19 de diciembre.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La explotación activa de una vulnerabilidad crítica puede generar riesgos operativos, reputacionales y de costes para Microsoft.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(12,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(12,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="13">
+  <div class="card-header">
+    <span class="index">#13</span>
+    <a href="https://autotest.com.ar/noticias/byd-dolphin-g-40-km-electricos-y-precio-de-dacia-sandero-el-hibrido-que-incomoda-a-los-nafteros-baratos/" target="_blank">BYD Dolphin G: 40 km eléctricos y precio de Dacia Sandero, el híbrido que incomoda a los nafteros baratos - Auto Test</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Auto Test </div>
+  <p class="summary"><span class="label">Resumen</span> BYD amplía su estrategia europea con un híbrido enchufable de precio competitivo y hasta 40 km de autonomía eléctrica. La propuesta puede aumentar la presión sobre fabricantes de vehículos económicos y acelerar la penetración de BYD.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la tesis de BYD por su posicionamiento competitivo y potencial de crecimiento en Europa.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(13,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(13,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="14">
+  <div class="card-header">
+    <span class="index">#14</span>
+    <a href="https://elchapuzasinformatico.com/2026/12/windows-11-actualizacion-bloquea-actualizaciones-reinstalar-sistema-operativo/" target="_blank">Actualización de Windows 11 bloquea updates: hay que reinstalar - El Chapuzas Informático</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Chapuzas Informático </div>
+  <p class="summary"><span class="label">Resumen</span> Una actualización de Windows 11 estaría bloqueando la instalación de futuras actualizaciones, obligando a algunos usuarios a reinstalar el sistema. El incidente refleja problemas de calidad y soporte en el producto de Microsoft.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la tesis de Microsoft por el posible impacto operativo y reputacional, aunque no altera materialmente sus fundamentales.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(14,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(14,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="stats">
+  <p>96 noticias procesadas (97 brutas)</p>
+  <p>Selección editorial: 14 items en 3 secciones</p>
+  <p>Fetch: 96 intentados · 73 verificados · 23 excluidos por no verificación</p>
+  <p>Duplicados filtrados: 26 por storyline, 1 cross-topic</p>
+  <p>Radar: 12 items en seguimiento</p>
+  <p>Fuentes con fallo: 2</p>
+</div>
+<div class="radar-card"><h2>📡 Radar / pendientes</h2><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPUXZWcE9xYU1UU2dkRFk3OHI0djV2a0prelVvWW9xdGFoOGMwYnNiZTl5S1lieWhkamY0a202a2JmRGU3ZVEzOWVMYWE1Tk94OGVuUVZiR04xbjFGdE1tRWljV1FGUTlPSEVLV3d5YmhBNHpjSENHTHF3RDAwYmVQbFBwYTA2TjJTblZZdA?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank">Gemini y Grok ante los tribunales, dos familias demandan a Google y xAI en dos días - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Los litigios contra actores clave pueden generar riesgos legales, regulatorios y reputacionales relevantes para la IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/44107/meta-muse-glimmer-1-5-modelo-abierto-30b" target="_blank">Llega Muse Glimmer 1.5 de Meta, modelo abierto de 30B con 1M de contexto y mejor código - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Un modelo abierto con gran ventana de contexto podría influir en la competencia tecnológica y la adopción empresarial de modelos de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/44262/gpt-live-1-2-chatgpt-camara-video" target="_blank">Llega GPT-Live-1.2, ChatGPT ya ve con la cámara mientras hablas - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La integración de percepción visual en tiempo real puede impulsar la adopción y la competencia entre plataformas de IA conversacional.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/44462/skills-populares-empeoran-claude-code-codex-prueba-relai" target="_blank">Las skills más populares empeoran Claude Code y Codex en 18 de 24 casos - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es relevante para la adopción empresarial de agentes de código porque evidencia problemas de fiabilidad y posibles riesgos de rendimiento.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY1o1MGNsaGVOM1hNY3JLNXVsMkVXTWc2VWt6cFB3czczWlVnb2F6aGlFWDhKVTVwQl9xa1pmeWRLUmNpeEhoa292Z2tJR1lkSVkzS0tucXRicjl0QzdNRDA4OGJxb2ZYa2hBTU42dk56ZHlncEZldHd1cjZod1d3UU9CeXlqMWY2UkktSElCRWZHZ1FXX0NrMjVfYzdNSDVEZGJjT081eU5RWHJ1US03cFJjYzEwM1dQc0k3a29UNFduNDBCSHVhRHkxeG8yajRuazFQZzl3?oc=5" target="_blank">Microsoft recomienda reinstalar Windows 11 tras un fallo con la actualización de diciembre - www.metrolibre.com</a></div><div class="meta">www.metrolibre.com</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Puede afectar temporalmente a la confianza de usuarios y clientes empresariales, pero la información disponible no apunta a un impacto financiero material.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/44142/artificial-analysis-intelligence-index-v5-1" target="_blank">Artificial Analysis publica Intelligence Index v5.1 y la puntuación baja 3 puntos - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Puede aportar una señal sobre la evolución comparativa de los modelos de IA, aunque la información disponible es demasiado superficial para valorar su impacto.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/44436/google-siete-novedades-ia-cinco-dias-helium-lyria-4" target="_blank">Google lanza siete novedades de IA en cinco días, de Helium a Lyria 4 - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La sucesión de lanzamientos refleja una aceleración significativa de la competencia y de la estrategia de plataforma de Google en IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/44416/openai-hugging-face-informe-ataque-declaraciones-juradas" target="_blank">Tres exinvestigadores de OpenAI juran que el informe sobre Hugging Face está incompleto - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La falta de información sustantiva impide identificar un impacto real en seguridad, regulación, adopción o competencia en IA.</p></div><div class="card radar"><div class="card-header"><a href="https://www.imdb.com/es-es/news/ni66150124/" target="_blank">Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ - IMDb</a></div><div class="meta">IMDb</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una controversia reputacional puntual sin indicios de impacto material en resultados, estrategia o posición competitiva.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE04c0lFM1VZSGM4Y0RQNzMwUWtlUnRJcGEyZTdXalpaMndSZFJDQXl3ZFdDQTNyQW51NlNGcjZPLUpOMUdoLWJRcXlmcXpxVHhNa0w2dWlfdUpoNEdwRXNtWUlmck8?oc=5" target="_blank">Mejores modelos de IA open source en 2026 (ranking) - Fello AI</a></div><div class="meta">Fello AI</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Los rankings superficiales no justifican relevancia estratégica sin evidencias de cambios tecnológicos o competitivos significativos.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE90ZWZkTjQwTUVEVElKT0N2dVEyS1o1b2h0WmRsZHJ1RUZxSkwzUG10X2llSU1qODlzS2NhQkV2eW03dWhMRTFVVDFR?oc=5" target="_blank">Nex-N2-Pro: la IA open source gratuita que rivaliza con GPT-5.5 - Fello AI</a></div><div class="meta">Fello AI</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una afirmación promocional y especulativa sin evidencia suficiente de impacto competitivo real.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/44216/neel-nanda-deja-google-deepmind-chernobil-ia" target="_blank">Neel Nanda deja Google DeepMind y advierte de un Chernóbil de la IA - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La salida de un investigador y una advertencia no documentada pueden ser una señal de preocupación en seguridad, pero el titular resulta especulativo y carece de contexto...</p></div></div>
+<div class="feedback-panel" id="fbPanel" style="display:none">
+  <div class="fb-summary" id="fbSummary"></div>
+  <textarea id="fbText" class="fb-text" readonly placeholder="Aquí aparecerá el feedback listo para pegar en Telegram"></textarea>
+  <button class="fb-copy-btn" onclick="copyAllFb()" id="fbCopyBtn">Copiar feedback para Telegram</button>
+</div>
+</div>
+<script>
+var fbDate = document.querySelector('.subtitle').textContent.match(/\d{4}-\d{2}-\d{2}/);
+fbDate = fbDate ? fbDate[0] : '';
+var fbState = {};
+
+function toggleFb(idx, val) {
+  var card = document.querySelector('[data-idx="'+idx+'"]');
+  var okBtn = card.querySelector('.fb-btn-ok');
+  var noBtn = card.querySelector('.fb-btn-no');
+  if (fbState[idx] === val) {
+    delete fbState[idx];
+    okBtn.classList.remove('active');
+    noBtn.classList.remove('active');
+  } else {
+    fbState[idx] = val;
+    okBtn.classList.toggle('active', val === 'ok');
+    noBtn.classList.toggle('active', val === 'no');
+  }
+  updatePanel();
+}
+
+function updatePanel() {
+  var panel = document.getElementById('fbPanel');
+  var summary = document.getElementById('fbSummary');
+  var fbText = document.getElementById('fbText');
+  var keys = Object.keys(fbState);
+  if (keys.length === 0) {
+    panel.style.display = 'none';
+    if (fbText) fbText.value = '';
+    return;
+  }
+  panel.style.display = 'block';
+  var okList = [], noList = [];
+  keys.forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  okList.sort(function(a,b) { return Number(a) - Number(b); });
+  noList.sort(function(a,b) { return Number(a) - Number(b); });
+  var parts = [];
+  if (okList.length) parts.push(okList.length + ' relevantes');
+  if (noList.length) parts.push(noList.length + ' no relevantes');
+  summary.textContent = parts.join(', ') + ' marcadas';
+  if (fbText) fbText.value = buildFbMessage();
+}
+
+function buildFbMessage() {
+  var okList = [], noList = [];
+  Object.keys(fbState).forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  var lines = ['nw feedback ' + fbDate];
+  if (okList.length) lines.push('ok ' + okList.join(' '));
+  if (noList.length) lines.push('no ' + noList.join(' '));
+  return lines.join('\n');
+}
+
+function copyAllFb() {
+  var text = buildFbMessage();
+  var btn = document.getElementById('fbCopyBtn');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      showCopied(btn);
+    }).catch(function() {
+      fallbackCopy(btn, text);
+    });
+  } else {
+    fallbackCopy(btn, text);
+  }
+}
+
+function fallbackCopy(btn, text) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); showCopied(btn); }
+  catch(e) { alert(text); }
+  document.body.removeChild(ta);
+}
+
+function showCopied(btn) {
+  btn.textContent = '\u2713 Copiado - pega en Telegram';
+  btn.classList.add('copied');
+  setTimeout(function() {
+    btn.textContent = 'Copiar feedback para Telegram';
+    btn.classList.remove('copied');
+  }, 2500);
+}
+</script>
+</body></html>
