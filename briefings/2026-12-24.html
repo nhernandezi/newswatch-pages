@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing 2026-12-24</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1117; color: #e0e0e0; padding: 16px; line-height: 1.5;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.3em; margin-bottom: 4px; color: #fff; }
+  .subtitle { font-size: 0.85em; color: #888; margin-bottom: 20px; }
+  h2 {
+    font-size: 1.05em; color: #7eb8ff; margin: 20px 0 8px 0;
+    padding-bottom: 4px; border-bottom: 1px solid #222;
+  }
+  .card {
+    background: #1a1d27; border-radius: 8px; padding: 12px; margin-bottom: 10px;
+    border-left: 3px solid #333;
+  }
+  .card:hover { border-left-color: #7eb8ff; }
+  .card-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card-header a {
+    color: #c0d0ff; text-decoration: none; font-weight: 600; font-size: 0.95em;
+    flex: 1;
+  }
+  .card-header a:hover { text-decoration: underline; }
+  .index { color: #555; font-size: 0.8em; font-weight: bold; min-width: 24px; }
+  .score {
+    background: #2a2d3a; color: #9ca3af; font-size: 0.75em; padding: 2px 6px;
+    border-radius: 4px; white-space: nowrap;
+  }
+  .meta { font-size: 0.8em; color: #777; margin-top: 4px; }
+  .tag {
+    display: inline-block; font-size: 0.7em; padding: 1px 6px; border-radius: 3px;
+    margin-left: 4px; font-weight: 600;
+  }
+  .tag.focus { background: #1e3a2f; color: #6ee7a0; }
+  .tag.competitor { background: #3a2a1e; color: #f0a060; }
+  .summary {
+    font-size: 0.92em; color: #e5e7eb; margin-top: 8px; line-height: 1.45;
+  }
+  .relevance {
+    font-size: 0.84em; color: #8ab4f8; margin-top: 5px; line-height: 1.4;
+  }
+  .label {
+    display: inline-block; font-size: 0.72em; text-transform: uppercase;
+    letter-spacing: .04em; color: #9ca3af; margin-right: 6px; font-weight: 700;
+  }
+  .fb-yes { color: #6ee7a0; margin-left: 6px; font-weight: bold; }
+  .fb-no { color: #f06060; margin-left: 6px; font-weight: bold; }
+  .llm-yes { color: #ffd700; margin-left: 4px; font-size: 0.85em; }
+  .llm-no { color: #666; margin-left: 4px; font-size: 0.85em; }
+  .fb-buttons { display: flex; gap: 6px; margin-top: 6px; }
+  .fb-btn {
+    border: 1px solid #333; background: #2a2d3a; color: #ccc; border-radius: 6px;
+    padding: 4px 10px; font-size: 0.85em; cursor: pointer; transition: all 0.15s;
+    min-width: 36px; text-align: center;
+  }
+  .fb-btn:active { transform: scale(0.95); }
+  .fb-btn-ok.active { border-color: #6ee7a0; background: #1e3a2f; color: #6ee7a0; }
+  .fb-btn-no.active { border-color: #f06060; background: #3a1e1e; color: #f06060; }
+  .stats {
+    margin-top: 24px; padding: 12px; background: #1a1d27; border-radius: 8px;
+    font-size: 0.82em; color: #888;
+  }
+  .feedback-panel {
+    margin-top: 12px; padding: 16px; background: #1a2332; border: 1px solid #2a4060;
+    border-radius: 8px; position: sticky; bottom: 12px;
+  }
+  .fb-summary { font-size: 0.82em; color: #aaa; margin-bottom: 8px; }
+  .fb-text {
+    width: 100%; min-height: 88px; resize: vertical; margin-bottom: 8px;
+    border-radius: 8px; border: 1px solid #35507a; background: #0f1724; color: #dbeafe;
+    padding: 10px; font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .fb-copy-btn {
+    width: 100%; padding: 12px; border: none; border-radius: 8px;
+    background: #2563eb; color: #fff; font-size: 1em; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .fb-copy-btn:hover { background: #1d4ed8; }
+  .fb-copy-btn:active { transform: scale(0.98); }
+  .fb-copy-btn.copied { background: #16a34a; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Briefing diario</h1>
+<p class="subtitle">Cobertura: 2026-12-24 &middot; generado 25/12/2026 08:54</p>
+<h2>Ecommerce B2B</h2>
+<div class="card" data-idx="1">
+  <div class="card-header">
+    <span class="index">#1</span>
+    <a href="https://ecommerce-news.es/cloudera-presenta-la-interfaz-maui/" target="_blank">Cloudera presenta la interfaz Maui para llevar los agentes de IA directamente a los datos empresariales</a>
+    <span class="score">22.6</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Ecommerce News </div>
+  <p class="summary"><span class="label">Resumen</span> Cloudera presenta Maui, una interfaz multiagente que permite consultar y actuar sobre datos empresariales mediante lenguaje natural en entornos cloud, locales y aislados. Incluye controles de gobernanza y aprobación antes de ejecutar cambios.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Refuerza la adopción empresarial de agentes de IA integrados con datos y procesos, una tendencia relevante para la digitalización y el ecommerce B2B.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(1,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(1,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>IA</h2>
+<div class="card" data-idx="2">
+  <div class="card-header">
+    <span class="index">#2</span>
+    <a href="https://fomoera.com/google-supervisor-agentes-antigravity-gemini/" target="_blank">Google empieza a supervisar las acciones de los agentes de IA en Antigravity y Gemini - https://fomoera.com/</a>
+    <span class="score">35.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">https://fomoera.com/ </div>
+  <p class="summary"><span class="label">Resumen</span> Google está desplegando un supervisor de seguridad para revisar o bloquear acciones de agentes en Antigravity y Gemini, incluidos comandos, enlaces web y ejecución de código. La medida busca mitigar riesgos como la inyección indirecta de instrucciones.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Refuerza la seguridad operativa de los agentes y puede acelerar su adopción empresarial al introducir controles sobre acciones autónomas.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(2,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(2,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="3">
+  <div class="card-header">
+    <span class="index">#3</span>
+    <a href="https://www.lanacion.com.ar/usa/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight-nid24122026/" target="_blank">OpenAI&#x27;s Altman warns AI has reached a turning point, urges stronger federal oversight - La Nación</a>
+    <span class="score">31.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">La Nación </div>
+  <p class="summary"><span class="label">Resumen</span> Sam Altman sostiene que la IA ha alcanzado un punto de inflexión y reclama una supervisión federal más sólida ante capacidades que ya superan a los humanos en algunas áreas.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la IA general porque puede acelerar la regulación de modelos avanzados y modificar los costes de cumplimiento y las estrategias de los principales actores.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(3,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(3,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="4">
+  <div class="card-header">
+    <span class="index">#4</span>
+    <a href="https://www.unite.ai/es/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/" target="_blank">El Tribunal de Distrito de Ámsterdam ordena detener de inmediato la venta de las gafas con IA de Meta - Unite.AI</a>
+    <span class="score">31.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Unite.AI </div>
+  <p class="summary"><span class="label">Resumen</span> Un tribunal de Ámsterdam ordena detener la venta de las gafas con IA de Meta por riesgos de grabación inadvertida y deficiencias en el cumplimiento del RGPD.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante porque establece un riesgo regulatorio y de privacidad material para la comercialización de dispositivos de IA y el entrenamiento de modelos.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(4,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(4,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="5">
+  <div class="card-header">
+    <span class="index">#5</span>
+    <a href="https://www.breakingthenews.net/news/details/67836491" target="_blank">Un tribunal prohíbe la venta de las gafas inteligentes de Meta en los Países Bajos - Howl.link</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Howl.link </div>
+  <p class="summary"><span class="label">Resumen</span> Un tribunal neerlandés habría prohibido a Meta vender sus gafas inteligentes y procesar grabaciones de residentes para entrenar modelos de IA, bajo amenaza de multas.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El caso refleja riesgos regulatorios y de privacidad que pueden afectar directamente al entrenamiento de modelos y al despliegue de dispositivos de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(5,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(5,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="6">
+  <div class="card-header">
+    <span class="index">#6</span>
+    <a href="https://es.qz.com/sam-altman-federal-agency-ai-limits-122426" target="_blank">Sam Altman quiere que una agencia federal finalmente limite el nivel de inteligencia que puede alcanzar la IA. - Quartz</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Quartz </div>
+  <p class="summary"><span class="label">Resumen</span> Sam Altman propone que una agencia federal supervise a los desarrolladores de los sistemas de IA más avanzados y limite su nivel de inteligencia.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Afecta directamente a la gobernanza, regulación y desarrollo de modelos de IA de frontera.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(6,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(6,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="7">
+  <div class="card-header">
+    <span class="index">#7</span>
+    <a href="https://news.lavx.hu/es/article/sk-hynix-destina-10-000-millones-de-dolares-a-un-fondo-de-ia-ante-una-escasez-de-memoria-que-se-prolongara-hasta-2030" target="_blank">SK Hynix destina 10.000 millones de dólares a un fondo de IA ante una escasez de memoria que se prolongará hasta 2030 - news.lavx.hu</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">news.lavx.hu </div>
+  <p class="summary"><span class="label">Resumen</span> SK Hynix planea destinar 10.000 millones de dólares a un fondo de IA y semiconductores en 2027, en un contexto de fuerte demanda de memoria HBM.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La iniciativa refuerza la posición de un proveedor crítico de infraestructura de IA y puede influir en la oferta de chips y en la competencia del sector.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(7,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(7,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="8">
+  <div class="card-header">
+    <span class="index">#8</span>
+    <a href="https://news.lavx.hu/es/article/los-chips-de-ia-de-nvidia-se-acumulan-mientras-las-restricciones-de-exportacion-de-ee-uu-reducen-los-compradores" target="_blank">Los chips de IA de Nvidia se acumulan mientras las restricciones de exportación de EE. UU. reducen los compradores - news.lavx.hu</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">news.lavx.hu </div>
+  <p class="summary"><span class="label">Resumen</span> Nuevas restricciones estadounidenses a la exportación de chips de IA de Nvidia y AMD hacia China estarían dejando excedentes de servidores y reduciendo compradores.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Los controles afectan a la cadena de suministro, las ventas de los principales fabricantes y la disponibilidad global de capacidad de cómputo para IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(8,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(8,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="9">
+  <div class="card-header">
+    <span class="index">#9</span>
+    <a href="https://news.lavx.hu/es/article/las-facturas-de-api-de-llm-dependen-de-las-proporciones-de-salida-los-descuentos-de-cache-y-los-recargos-por-contexto-largo" target="_blank">Las facturas de API de LLM dependen de las proporciones de salida, los descuentos de caché y los recargos por contexto largo - news.lavx.hu</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">news.lavx.hu </div>
+  <p class="summary"><span class="label">Resumen</span> Un análisis de precios de 20 APIs de LLM muestra que las proporciones de salida, los descuentos de caché y los recargos por contexto largo determinan gran parte del coste real.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante porque aporta información sobre la economía de uso de los modelos y puede influir en la adopción empresarial, la optimización de cargas y la competencia entre...</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(9,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(9,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — compañías</h2>
+<div class="card" data-idx="10">
+  <div class="card-header">
+    <span class="index">#10</span>
+    <a href="https://www.merca20.com/chatgpt-microsoft-copilot-y-claude-compiten-por-conquistar-las-oficinas-y-el-trabajo-de-millones-de-empleados/" target="_blank">ChatGPT, Microsoft Copilot y Claude compiten por conquistar las oficinas y el trabajo de millones de empleados - Revista Merca2.0</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Revista Merca2.0 </div>
+  <p class="summary"><span class="label">Resumen</span> ChatGPT, Microsoft Copilot y Claude compiten por convertirse en asistentes habituales en las empresas, impulsados por la automatización y la productividad laboral.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La expansión de Copilot y la competencia entre plataformas puede afectar al crecimiento, posicionamiento y monetización de Microsoft en software empresarial.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(10,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(10,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="11">
+  <div class="card-header">
+    <span class="index">#11</span>
+    <a href="https://www.neoteo.com/es/the-hacker-news-informa-de-un-fallo-smb-de-windows-cve-2026-126983" target="_blank">Informe: CVE-2026-126983, fallo SMB en Windows - NeoTeo</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">NeoTeo </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft afronta una vulnerabilidad crítica en la firma SMB de determinadas versiones de Windows, aún sin parche disponible y con mitigaciones temporales. El incidente puede elevar el riesgo operativo y de ciberseguridad de sus clientes empresariales.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es una noticia relevante para Microsoft por el potencial impacto en seguridad, reputación y costes de soporte, aunque no apunta directamente a beneficios o guidance.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(11,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(11,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="12">
+  <div class="card-header">
+    <span class="index">#12</span>
+    <a href="https://elchapuzasinformatico.com/2026/12/galeria-de-fotos-windows-11-inteligencia-artificial/" target="_blank">La nueva galería de Fotos de Windows 11 se ha creado casi en su mayoría mediante Inteligencia Artificial - El Chapuzas Informático</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Chapuzas Informático </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft habría utilizado Claude y GitHub Copilot para acelerar la reconstrucción de la galería de Fotos de Windows 11, aunque el proceso requirió supervisión constante de ingenieros y presentó errores.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta una señal de adopción interna de IA y productividad de desarrollo en Microsoft, pero carece de impacto financiero cuantificado.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(12,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(12,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="13">
+  <div class="card-header">
+    <span class="index">#13</span>
+    <a href="https://meteoraweb.com/es/news/microsoft-fallo-smb-cve-2026-126983-sin-parche-windows-11" target="_blank">CVE-2026-126983, fallo SMB sin parche. Cómo protegerte - Meteora Web</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Meteora Web </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft mantiene sin parchear una vulnerabilidad de firma SMB que afecta a Windows 11 y Windows Server, con riesgo de falsificación de tráfico y varias mitigaciones provisionales.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El riesgo de ciberseguridad para productos empresariales de Microsoft es relevante, aunque esta noticia duplica esencialmente la información del índice 1.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(13,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(13,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="14">
+  <div class="card-header">
+    <span class="index">#14</span>
+    <a href="https://www.abc.es/motor/novedades/funciona-inteligencia-artificial-adapta-forma-conducir-optimizar-20261224121600-nt.html" target="_blank">Así funciona la inteligencia artificial que se adapta a tu forma de conducir para optimizar el vehículo - ABC</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">ABC </div>
+  <p class="summary"><span class="label">Resumen</span> Bosch y Microsoft ampliarán su alianza para integrar IA generativa con funciones físicas del vehículo mediante Ally.Cockpit y la nube de Microsoft. La propuesta se presentará en CES 2027.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Refuerza la posición de Microsoft en IA aplicada al automóvil y puede ampliar sus oportunidades estratégicas en servicios cloud y software embarcado.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(14,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(14,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="15">
+  <div class="card-header">
+    <span class="index">#15</span>
+    <a href="https://fomoera.com/ivanti-itsm-robo-credenciales/" target="_blank">Ivanti suspende su plataforma de soporte técnico en la nube tras el robo de credenciales - https://fomoera.com/</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">https://fomoera.com/ </div>
+  <p class="summary"><span class="label">Resumen</span> Ivanti suspendió sus entornos cloud de soporte tras detectar el acceso de atacantes a una base de datos con credenciales de clientes y la lectura de correos de algunas organizaciones.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Un incidente de ciberseguridad con interrupción operativa y posible impacto reputacional puede afectar materialmente a la compañía y a su valoración.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(15,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(15,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="stats">
+  <p>95 noticias procesadas (97 brutas)</p>
+  <p>Selección editorial: 15 items en 3 secciones</p>
+  <p>Fetch: 95 intentados · 76 verificados · 19 excluidos por no verificación</p>
+  <p>Duplicados filtrados: 20 por storyline, 0 cross-topic</p>
+  <p>Radar: 12 items en seguimiento</p>
+  <p>Fuentes con fallo: 2</p>
+</div>
+<div class="radar-card"><h2>📡 Radar / pendientes</h2><div class="card radar"><div class="card-header"><a href="https://ecommerce-news.es/perfumes-club-convierte-el-influencer-marketing-en-un-talent-show/" target="_blank">Perfume’s Club convierte el influencer marketing en un talent show con Beauty Club Talent</a></div><div class="meta">Ecommerce News</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una iniciativa de marketing B2C sin impacto relevante en plataformas, procurement o ecommerce B2B.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46135/google-presenta-el-supervisor-que-vigila-cada-accion" target="_blank">Google presenta el supervisor que vigila cada acción de los agentes de IA - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La supervisión de agentes aborda directamente la seguridad, control y gobernanza de sistemas autónomos.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46088/whatsapp-cifrado-poscuantico-chats" target="_blank">Llega a WhatsApp el cifrado poscuántico en los chats individuales - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una mejora relevante de seguridad en una plataforma tecnológica de gran escala, aunque su vínculo con la IA es indirecto.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDJmMmE5bGNfM0drQ1JoSlVwSjBEM2JVLWZOOHhiNFduNDM0YklsRUlvajhHYXI2bDFZQ25iSWJjdmRrV0NmM0x1bDZkT3ZrYTEzdU5HLU1wVHowd05EaWpWWFJIdXBuYzZHQ1JMVk9RMkdod3V6T0MydGdqMExuSjVKVGlSWDFMNkJobVhEY0h3Smt1aV8zaFJWR01RQ3VIMU5CZENoR3E1YXhtdmticnBsQQ?oc=5" target="_blank">Un tribunal de Ámsterdam prohíbe las gafas con cámara de Meta en los Países Bajos - news.lavx.hu</a></div><div class="meta">news.lavx.hu</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es relevante para la regulación y adopción de hardware de Meta vinculado a funciones de IA y captura de datos.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46376/tribunal-amsterdam-prohibe-gafas-meta-paises-bajos" target="_blank">Un tribunal de Ámsterdam prohíbe vender las gafas con cámara de Meta en Países Bajos - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La resolución puede establecer restricciones regulatorias relevantes para dispositivos de IA, privacidad y estrategia de hardware de Meta.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVZXcUlTakhCSlBxeTV5R0w1X3gwZXJmZ3I2dFZGeURuY2hkVWVqaUZZcVNvcDRvakc3b0hKc2ZWV2psbjYzSmkwd3NRc1NpT1JKU1NpQWt1Skk1R2x5cWs3VlJFRFcyRmIyQ0JhYU93Sk9WS19DS2xfbHJIcWQ1Mg?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank">Quién es el dueño de OpenAI: accionistas y control - NeoTeo</a></div><div class="meta">NeoTeo</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La estructura de propiedad y control de OpenAI puede afectar a la gobernanza, alianzas estratégicas y exposición indirecta de compañías vinculadas a la inteligencia artificial.</p></div><div class="card radar"><div class="card-header"><a href="https://informat.ro/es/internacional/paises-bajos-bloquea-las-gafas-de-meta-por-riesgos-para-la-privacidad-153609" target="_blank">Un tribunal de los Países Bajos bloquea la venta de las gafas Meta debido a los riesgos para la privacidad - Informat.ro</a></div><div class="meta">Informat.ro</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La resolución puede establecer un precedente regulatorio relevante para dispositivos con cámaras, datos personales y usos de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46631/google-ai-pro-cancelado-reembolsado-usuarios" target="_blank">Google AI Pro cancelado y reembolsado, según denuncian los usuarios - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La información es una incidencia operativa aislada sin impacto estructural demostrado sobre la adopción o la competencia en IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/45990/chatgpt-codex-sonidos-efectos-musica" target="_blank">Llegan los sonidos, efectos y música a ChatGPT y Codex - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una ampliación funcional menor que no evidencia por sí sola un cambio estructural en la adopción, la seguridad o la competencia de la IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46474/skills-claude-escribir-mejor-gratis-github" target="_blank">Skills de Claude para escribir mejor, las 5 que están en GitHub - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es contenido tutorial y superficial, sin un movimiento significativo de plataforma ni impacto estructural en el mercado de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://felloai.com/es/nex-n2-pro/" target="_blank">Nex-N2-Pro: la IA open source gratuita que rivaliza con GPT-5.5 - Fello AI</a></div><div class="meta">Fello AI</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una afirmación promocional y especulativa sin evidencia suficiente de impacto competitivo real.</p></div><div class="card radar"><div class="card-header"><a href="https://energynow.ca/2026/05/top-asian-lng-markets-boost-coal-use-as-iran-war-limits-supply/?ki-cf-botcl=1" target="_blank">Top Asian LNG Markets Boost Coal Use as Iran War Limits Supply - EnergyNow</a></div><div class="meta">EnergyNow</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Afecta al mix energético, la demanda de LNG, los precios y las perspectivas de compañías y temáticas de energía.</p></div></div>
+<div class="feedback-panel" id="fbPanel" style="display:none">
+  <div class="fb-summary" id="fbSummary"></div>
+  <textarea id="fbText" class="fb-text" readonly placeholder="Aquí aparecerá el feedback listo para pegar en Telegram"></textarea>
+  <button class="fb-copy-btn" onclick="copyAllFb()" id="fbCopyBtn">Copiar feedback para Telegram</button>
+</div>
+</div>
+<script>
+var fbDate = document.querySelector('.subtitle').textContent.match(/\d{4}-\d{2}-\d{2}/);
+fbDate = fbDate ? fbDate[0] : '';
+var fbState = {};
+
+function toggleFb(idx, val) {
+  var card = document.querySelector('[data-idx="'+idx+'"]');
+  var okBtn = card.querySelector('.fb-btn-ok');
+  var noBtn = card.querySelector('.fb-btn-no');
+  if (fbState[idx] === val) {
+    delete fbState[idx];
+    okBtn.classList.remove('active');
+    noBtn.classList.remove('active');
+  } else {
+    fbState[idx] = val;
+    okBtn.classList.toggle('active', val === 'ok');
+    noBtn.classList.toggle('active', val === 'no');
+  }
+  updatePanel();
+}
+
+function updatePanel() {
+  var panel = document.getElementById('fbPanel');
+  var summary = document.getElementById('fbSummary');
+  var fbText = document.getElementById('fbText');
+  var keys = Object.keys(fbState);
+  if (keys.length === 0) {
+    panel.style.display = 'none';
+    if (fbText) fbText.value = '';
+    return;
+  }
+  panel.style.display = 'block';
+  var okList = [], noList = [];
+  keys.forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  okList.sort(function(a,b) { return Number(a) - Number(b); });
+  noList.sort(function(a,b) { return Number(a) - Number(b); });
+  var parts = [];
+  if (okList.length) parts.push(okList.length + ' relevantes');
+  if (noList.length) parts.push(noList.length + ' no relevantes');
+  summary.textContent = parts.join(', ') + ' marcadas';
+  if (fbText) fbText.value = buildFbMessage();
+}
+
+function buildFbMessage() {
+  var okList = [], noList = [];
+  Object.keys(fbState).forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  var lines = ['nw feedback ' + fbDate];
+  if (okList.length) lines.push('ok ' + okList.join(' '));
+  if (noList.length) lines.push('no ' + noList.join(' '));
+  return lines.join('\n');
+}
+
+function copyAllFb() {
+  var text = buildFbMessage();
+  var btn = document.getElementById('fbCopyBtn');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      showCopied(btn);
+    }).catch(function() {
+      fallbackCopy(btn, text);
+    });
+  } else {
+    fallbackCopy(btn, text);
+  }
+}
+
+function fallbackCopy(btn, text) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); showCopied(btn); }
+  catch(e) { alert(text); }
+  document.body.removeChild(ta);
+}
+
+function showCopied(btn) {
+  btn.textContent = '\u2713 Copiado - pega en Telegram';
+  btn.classList.add('copied');
+  setTimeout(function() {
+    btn.textContent = 'Copiar feedback para Telegram';
+    btn.classList.remove('copied');
+  }, 2500);
+}
+</script>
+</body></html>
