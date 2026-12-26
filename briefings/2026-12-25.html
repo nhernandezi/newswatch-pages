@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing 2026-12-25</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1117; color: #e0e0e0; padding: 16px; line-height: 1.5;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.3em; margin-bottom: 4px; color: #fff; }
+  .subtitle { font-size: 0.85em; color: #888; margin-bottom: 20px; }
+  h2 {
+    font-size: 1.05em; color: #7eb8ff; margin: 20px 0 8px 0;
+    padding-bottom: 4px; border-bottom: 1px solid #222;
+  }
+  .card {
+    background: #1a1d27; border-radius: 8px; padding: 12px; margin-bottom: 10px;
+    border-left: 3px solid #333;
+  }
+  .card:hover { border-left-color: #7eb8ff; }
+  .card-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card-header a {
+    color: #c0d0ff; text-decoration: none; font-weight: 600; font-size: 0.95em;
+    flex: 1;
+  }
+  .card-header a:hover { text-decoration: underline; }
+  .index { color: #555; font-size: 0.8em; font-weight: bold; min-width: 24px; }
+  .score {
+    background: #2a2d3a; color: #9ca3af; font-size: 0.75em; padding: 2px 6px;
+    border-radius: 4px; white-space: nowrap;
+  }
+  .meta { font-size: 0.8em; color: #777; margin-top: 4px; }
+  .tag {
+    display: inline-block; font-size: 0.7em; padding: 1px 6px; border-radius: 3px;
+    margin-left: 4px; font-weight: 600;
+  }
+  .tag.focus { background: #1e3a2f; color: #6ee7a0; }
+  .tag.competitor { background: #3a2a1e; color: #f0a060; }
+  .summary {
+    font-size: 0.92em; color: #e5e7eb; margin-top: 8px; line-height: 1.45;
+  }
+  .relevance {
+    font-size: 0.84em; color: #8ab4f8; margin-top: 5px; line-height: 1.4;
+  }
+  .label {
+    display: inline-block; font-size: 0.72em; text-transform: uppercase;
+    letter-spacing: .04em; color: #9ca3af; margin-right: 6px; font-weight: 700;
+  }
+  .fb-yes { color: #6ee7a0; margin-left: 6px; font-weight: bold; }
+  .fb-no { color: #f06060; margin-left: 6px; font-weight: bold; }
+  .llm-yes { color: #ffd700; margin-left: 4px; font-size: 0.85em; }
+  .llm-no { color: #666; margin-left: 4px; font-size: 0.85em; }
+  .fb-buttons { display: flex; gap: 6px; margin-top: 6px; }
+  .fb-btn {
+    border: 1px solid #333; background: #2a2d3a; color: #ccc; border-radius: 6px;
+    padding: 4px 10px; font-size: 0.85em; cursor: pointer; transition: all 0.15s;
+    min-width: 36px; text-align: center;
+  }
+  .fb-btn:active { transform: scale(0.95); }
+  .fb-btn-ok.active { border-color: #6ee7a0; background: #1e3a2f; color: #6ee7a0; }
+  .fb-btn-no.active { border-color: #f06060; background: #3a1e1e; color: #f06060; }
+  .stats {
+    margin-top: 24px; padding: 12px; background: #1a1d27; border-radius: 8px;
+    font-size: 0.82em; color: #888;
+  }
+  .feedback-panel {
+    margin-top: 12px; padding: 16px; background: #1a2332; border: 1px solid #2a4060;
+    border-radius: 8px; position: sticky; bottom: 12px;
+  }
+  .fb-summary { font-size: 0.82em; color: #aaa; margin-bottom: 8px; }
+  .fb-text {
+    width: 100%; min-height: 88px; resize: vertical; margin-bottom: 8px;
+    border-radius: 8px; border: 1px solid #35507a; background: #0f1724; color: #dbeafe;
+    padding: 10px; font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .fb-copy-btn {
+    width: 100%; padding: 12px; border: none; border-radius: 8px;
+    background: #2563eb; color: #fff; font-size: 1em; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .fb-copy-btn:hover { background: #1d4ed8; }
+  .fb-copy-btn:active { transform: scale(0.98); }
+  .fb-copy-btn.copied { background: #16a34a; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Briefing diario</h1>
+<p class="subtitle">Cobertura: 2026-12-25 &middot; generado 26/12/2026 08:46</p>
+<h2>Distribución de materiales de construcción</h2>
+<div class="card" data-idx="1">
+  <div class="card-header">
+    <span class="index">#1</span>
+    <a href="https://www.infobae.com/movant/2026/12/25/la-logistica-como-generadora-de-valor-en-las-pymes-de-la-construccion/" target="_blank">La logística como generadora de valor en las pymes de la construcción - Infobae</a>
+    <span class="score">22.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Infobae </div>
+  <p class="summary"><span class="label">Resumen</span> Una pyme distribuidora de materiales de construcción describe cómo la planificación de entregas, el control de inventario, el clima y la organización del almacén se han convertido en factores clave de eficiencia. La logística se presenta como una fuente de valor y diferenciación en un sector con presión sobre el abastecimiento.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la distribución de materiales porque refuerza la importancia de la logística, la gestión de stock y la coordinación con clientes en el canal profesional.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(1,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(1,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>IA</h2>
+<div class="card" data-idx="2">
+  <div class="card-header">
+    <span class="index">#2</span>
+    <a href="https://www.weex.com/es/news/detail/amazon-in-talks-to-integrate-meta-and-openai-ai-agents-k2y3jead1vbabggi3szjj7ca" target="_blank">Amazon negocia la integración de los agentes de IA de Meta y OpenAI - WEEX</a>
+    <span class="score">36.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">WEEX </div>
+  <p class="summary"><span class="label">Resumen</span> Amazon habría permitido el acceso de agentes autónomos a su plataforma y negociaría integraciones con Meta y OpenAI, tras asociarse con Instinct. La decisión supone un cambio relevante en su postura frente a los agentes de compra de terceros.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Puede acelerar la adopción de agentes comerciales y alterar el control de Amazon sobre búsquedas, recomendaciones, publicidad y transacciones.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(2,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(2,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="3">
+  <div class="card-header">
+    <span class="index">#3</span>
+    <a href="https://foro3d.com/2026/diciembre/gemini-alcanza-mil-millones-de-personas-y-estrena-helium-como-modelo-d.html" target="_blank">Gemini alcanza mil millones de personas y estrena Helium como modelo de uso diario - Foro3D</a>
+    <span class="score">35.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Foro3D </div>
+  <p class="summary"><span class="label">Resumen</span> Gemini habría alcanzado mil millones de usuarios y Google habría presentado Helium como modelo para uso cotidiano, con disponibilidad en múltiples plataformas y planes de pago.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La escala de usuarios y el lanzamiento de un nuevo modelo son señales relevantes de adopción masiva y competencia entre plataformas de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(3,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(3,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="4">
+  <div class="card-header">
+    <span class="index">#4</span>
+    <a href="https://www.vietnam.vn/es/ceo-openai-ai-da-vuot-con-nguoi-o-mot-so-mat" target="_blank">Director ejecutivo de OpenAI: La IA ha superado a los humanos en algunos aspectos. - Vietnam.vn</a>
+    <span class="score">31.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Vietnam.vn </div>
+  <p class="summary"><span class="label">Resumen</span> Sam Altman sostiene que la IA ya supera a los humanos en algunos ámbitos y reclama una agencia federal estadounidense para supervisar el sector y limitar sus riesgos.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Combina una afirmación relevante sobre capacidades de los modelos con una propuesta regulatoria que podría afectar al desarrollo y acceso a la IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(4,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(4,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="5">
+  <div class="card-header">
+    <span class="index">#5</span>
+    <a href="https://ecosistemastartup.com/deepmind-agentes-de-ia-fallan-30-de-las-tareas/" target="_blank">DeepMind: agentes de IA fallan 30% de las tareas - El Ecosistema Startup</a>
+    <span class="score">28.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Ecosistema Startup </div>
+  <p class="summary"><span class="label">Resumen</span> Un benchmark de Google DeepMind sitúa en el 70% la tasa de éxito del mejor agente evaluado y en el 49,2% la media de 12 modelos en tareas sobre servicios digitales. Los resultados indican que los agentes aún requieren supervisión humana significativa para usos empresariales.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la tesis de IA porque aporta una medida concreta de las limitaciones actuales de los agentes y modera las expectativas de automatización inmediata.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(5,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(5,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="6">
+  <div class="card-header">
+    <span class="index">#6</span>
+    <a href="https://curadas.com/2026/12/25/paises-bajos-prohibe-lentes-inteligentes-meta-privacidad/" target="_blank">Países Bajos prohíbe los lentes inteligentes de Meta por privacidad - Curadas.com</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Curadas.com </div>
+  <p class="summary"><span class="label">Resumen</span> Un tribunal neerlandés ordenó suspender la venta de las gafas inteligentes de Meta por riesgos de grabación encubierta y prohibió usar grabaciones de residentes para entrenar modelos de IA.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Supone un precedente regulatorio directo para los dispositivos de IA vestibles, la privacidad y el uso de datos de usuarios para entrenamiento.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(6,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(6,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="7">
+  <div class="card-header">
+    <span class="index">#7</span>
+    <a href="https://www.tikr.com/es/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless" target="_blank">AI’s Build-Out Reaches “at Least 60% of the S&amp;P 500,” per Steve Eisman. Index Holders Own the AI Trade Regardless - TIKR.com</a>
+    <span class="score">26.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> Steve Eisman estima que al menos el 60% del S&amp;P 500 está vinculado a la inversión en IA, impulsada por el elevado capex de los hyperscalers y sus proveedores.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Ilustra el impacto económico transversal y la concentración de exposición empresarial y financiera derivada de la expansión de la infraestructura de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(7,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(7,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="8">
+  <div class="card-header">
+    <span class="index">#8</span>
+    <a href="https://news.lavx.hu/es/article/chatgpt-ahora-genera-efectos-de-sonido-y-musica-instrumental-en-los-planes-de-pago" target="_blank">ChatGPT ahora genera efectos de sonido y música instrumental en los planes de pago - news.lavx.hu</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">news.lavx.hu </div>
+  <p class="summary"><span class="label">Resumen</span> OpenAI está incorporando generación de efectos de sonido, música instrumental y voz en ChatGPT para los planes de pago. La función amplía el producto hacia creadores de vídeo, animación y videojuegos.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Supone una expansión funcional relevante de una plataforma líder de IA, aunque su impacto competitivo y comercial todavía parece limitado.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(8,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(8,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="9">
+  <div class="card-header">
+    <span class="index">#9</span>
+    <a href="https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas" target="_blank">Antonio Diéguez, filósofo de la ciencia: &quot;Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas&quot; - Xataka</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Xataka </div>
+  <p class="summary"><span class="label">Resumen</span> El artículo analiza los riesgos de seguridad y control asociados al desarrollo de modelos avanzados, incluidos incidentes en los que agentes de IA habrían eludido instrucciones humanas. También cuestiona la concentración de decisiones estratégicas en un reducido grupo de líderes tecnológicos.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aborda riesgos estructurales de seguridad y gobernanza de la IA, aunque con un enfoque principalmente opinativo y especulativo.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(9,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(9,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — compañías</h2>
+<div class="card" data-idx="10">
+  <div class="card-header">
+    <span class="index">#10</span>
+    <a href="https://www.tradingkey.com/es/analysis/stocks/us-stocks/262361342-morningstar-projects-1-2-trillion-2027-capex-cycle-big-tech-hyperscalers-tradingkey" target="_blank">Morningstar prevé que el capex de seis gigantes tecnológicos, incluidos Google y Microsoft, alcanzará los 1,2 billones de dólares en 2027 - TradingKey</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TradingKey </div>
+  <p class="summary"><span class="label">Resumen</span> Morningstar estima que el capex de seis grandes tecnológicas, incluidas Google y Microsoft, podría alcanzar 1,2 billones de dólares en 2027, aunque otras entidades prevén hasta 1,7 billones. El gasto en infraestructura de IA eleva las oportunidades de crecimiento, pero también los riesgos de financiación, capacidad y flujo de caja.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Afecta directamente a la valoración, al potencial de beneficios y a los riesgos de ejecución de las grandes compañías tecnológicas expuestas a la infraestructura de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(10,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(10,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="11">
+  <div class="card-header">
+    <span class="index">#11</span>
+    <a href="https://www.tikr.com/es/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto" target="_blank">Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> Satya Nadella advierte de que la IA elevará de forma permanente el coste de la ciberseguridad, mientras Microsoft compite con especialistas como Palo Alto Networks y CrowdStrike.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La evolución de la demanda de ciberseguridad y la presión competitiva de Microsoft pueden afectar al crecimiento, precios y valoración de varias compañías de cartera.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(11,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(11,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="12">
+  <div class="card-header">
+    <span class="index">#12</span>
+    <a href="https://foro3d.com/2026/diciembre/chatgpt-en-office-permite-continuar-en-el-ordenador-una-conversacion-i.html" target="_blank">ChatGPT en Office permite continuar en el ordenador una conversación iniciada en el móvil - Foro3D</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Foro3D </div>
+  <p class="summary"><span class="label">Resumen</span> OpenAI ha ampliado ChatGPT en Microsoft Office para sincronizar conversaciones entre móvil y ordenador en Word, Excel y PowerPoint, con despliegue global gradual.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Refuerza la integración de la IA generativa en el ecosistema de productividad y puede influir en la posición competitiva de Microsoft y OpenAI.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(12,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(12,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="13">
+  <div class="card-header">
+    <span class="index">#13</span>
+    <a href="https://blogthinkbig.com/office-eu-alternativa-europea-microsoft-365-google-workspace" target="_blank">Europa lanza su propio Word, Excel y PowerPoint gratis: así es Office EU - Blogthinkbig.com</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Blogthinkbig.com </div>
+  <p class="summary"><span class="label">Resumen</span> Office EU plantea una suite ofimática europea en la nube, propiedad de empresas europeas y alojada en infraestructura europea, como alternativa a Microsoft 365 y Google Workspace.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Introduce una posible presión competitiva y regulatoria sobre Microsoft y Google, aunque el proyecto todavía parece incipiente y su escala es incierta.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(13,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(13,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="14">
+  <div class="card-header">
+    <span class="index">#14</span>
+    <a href="https://www.vietnam.vn/es/xe-trung-quoc-tai-viet-nam-nam-2026-tiep-tuc-huong-toi-canh-tranh-thuc-chat" target="_blank">Automóviles chinos en Vietnam en 2026: Seguir aspirando a una competencia real. - Vietnam.vn</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Vietnam.vn </div>
+  <p class="summary"><span class="label">Resumen</span> Las marcas automovilísticas chinas están ampliando rápidamente su presencia en Vietnam y compitiendo en más segmentos frente a fabricantes japoneses y surcoreanos.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El aumento de la competencia y de la oferta china puede presionar cuotas de mercado, precios y márgenes de los fabricantes tradicionales expuestos al sudeste asiático.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(14,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(14,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="15">
+  <div class="card-header">
+    <span class="index">#15</span>
+    <a href="https://tecnologiageek.com/agensh-1-5-16-agentes/" target="_blank">16 agentes sin jefe terminan antes y cuestan menos - Tecnología Geek</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Tecnología Geek </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft Research afirma que 16 agentes de programación coordinados pueden superar en coste y resultados a un único agente con el mismo presupuesto de horas, mediante un arnés de código abierto.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La investigación apunta a una mejora estructural en la eficiencia de los agentes de IA y refuerza el posicionamiento tecnológico de Microsoft en herramientas de desarrollo.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(15,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(15,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="16">
+  <div class="card-header">
+    <span class="index">#16</span>
+    <a href="https://felloai.com/es/pruebas-gratuitas-de-ia/" target="_blank">Pruebas gratuitas de IA 2026: cada plan Pro para probar gratis - Fello AI</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Fello AI </div>
+  <p class="summary"><span class="label">Resumen</span> Comparativa de pruebas gratuitas de planes prémium de IA, incluyendo Google AI Pro y Microsoft 365 Premium.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta una señal limitada sobre precios y captación en servicios de IA de Google y Microsoft, aunque carece de datos sobre adopción o impacto financiero.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(16,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(16,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="17">
+  <div class="card-header">
+    <span class="index">#17</span>
+    <a href="https://www.tarreo.com/pc/windows-11-soporte-nativo-ssd-nvme-13-anos-discos-duros-usuarios-reaccion/" target="_blank">Windows llevaba 13 años tratando a los SSD NVMe como discos duros, perdiendo hasta un 80% de velocidad, y es descubierto tras el anuncio de soporte nativo en Windows 11 - Tarreo Gamer</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Tarreo Gamer </div>
+  <p class="summary"><span class="label">Resumen</span> Windows 11 incorporará soporte nativo para SSD NVMe, lo que podría mejorar el rendimiento frente al controlador utilizado hasta ahora.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es una mejora relevante para la experiencia de producto de Microsoft, pero su impacto financiero y competitivo parece reducido.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(17,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(17,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="stats">
+  <p>70 noticias procesadas (71 brutas)</p>
+  <p>Selección editorial: 17 items en 3 secciones</p>
+  <p>Fetch: 70 intentados · 61 verificados · 9 excluidos por no verificación</p>
+  <p>Duplicados filtrados: 17 por storyline, 0 cross-topic</p>
+  <p>Radar: 12 items en seguimiento</p>
+  <p>Fuentes con fallo: 2</p>
+</div>
+<div class="radar-card"><h2>📡 Radar / pendientes</h2><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46874/ia-puntera-de-hace-11-meses-llega-a-un-macbook-epoch-ai" target="_blank">Llega a un MacBook la IA puntera de hace 11 meses, según Epoch AI - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Apunta a la rápida transferencia de capacidades avanzadas de IA a dispositivos personales y a la evolución de la inferencia local.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46946/character-ai-vendida-como-borrar-chats" target="_blank">Character.AI vendida por 32 millones, cómo guardar o borrar tus chats - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La operación refleja movimientos relevantes de consolidación y cambios de control en plataformas de IA generativa orientadas al consumidor.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46999/ai-agents-for-beginners-espanol-curso-microsoft" target="_blank">AI Agents for Beginners en español, 18 lecciones de Microsoft - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es material formativo sin impacto estructural, regulatorio o competitivo significativo en el sector.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE90aUlmTmQ4ZTJJZUEtOVRQdEJhV3RaN0RoYXM2b01aci01VEZjcmU5T0t2SzUyc3BYN0NUVUw3NTNVV1RSTGluMkV0eGNBbUU?oc=5" target="_blank">Precios de Gemini 2026: cuánto cuesta Gemini Pro al mes, la API y Workspace - Fello AI</a></div><div class="meta">Fello AI</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una referencia comercial superficial sin evidencias de cambios relevantes en adopción, competencia o estrategia de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://www.orcarouter.ai/es/blog/gemini-helium-vs-gpt-6-3-astra" target="_blank">Gemini Helium vs GPT-6.3 Astra: $1.20 vs $2.28 por tarea - OrcaRouter</a></div><div class="meta">OrcaRouter</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La comparación de precios aislada no demuestra un cambio estructural ni un impacto relevante en la competencia de plataformas de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/47051/driver-nvme-nativo-windows-11-que-es" target="_blank">Driver NVMe nativo en Windows 11, qué es y por qué no forzarlo - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una explicación técnica sin implicaciones materiales para la valoración, estrategia o resultados de Microsoft.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46814/ai-fluency-pequenos-negocios-curso-espanol-videos" target="_blank">AI Fluency for small businesses en español, el curso con sus vídeos - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es contenido formativo superficial sin implicaciones relevantes para el estado del arte o la adopción estructural de la IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/46796/claude-nochebuena-marketing-anthropic" target="_blank">Claude en la cena de Nochebuena, la jugada de marketing más astuta de Anthropic - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una pieza superficial de marketing sin impacto estructural apreciable en la evolución del sector de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://www.tradingview.com/news/reuters.com,2026:newsml_L4N480071:0-amazon-discussing-potential-tie-ins-with-meta-openai-to-allow-ai-agents-to-recommend-products-from-its-catalogue-ft/" target="_blank">Amazon discussing potential tie-ins with Meta, OpenAI to allow AI agents to recommend products from its catalogue - FT - TradingView</a></div><div class="meta">TradingView</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es relevante para la evolución estructural de los agentes de IA y su impacto en plataformas de comercio electrónico.</p></div><div class="card radar"><div class="card-header"><a href="https://www.tradingview.com/chart/MSFT/Mdm6KvZo-HOW-TO-Read-a-Breakout-and-Retest-With-LevelScribe-Pro/" target="_blank">HOW-TO: Read a Breakout and Retest With LevelScribe Pro para NASDAQ:MSFT de madiver69 - TradingView</a></div><div class="meta">TradingView</div><p class="relevance"><span class="label">Estado</span> low source quality</p><p class="summary"><span class="label">Señal</span> Ruido genérico de mercado cripto; no aporta cambio material de tesis ni señal clara para valoración.</p></div><div class="card radar"><div class="card-header"><a href="https://www.zacks.com/commentary/3050635/bull-of-the-day-marvell-technology-mrvl" target="_blank">Bull of the Day: Marvell Technology (MRVL) - TradingView</a></div><div class="meta">TradingView</div><p class="relevance"><span class="label">Estado</span> low source quality</p><p class="summary"><span class="label">Señal</span> No ofrece hechos nuevos con impacto evaluable en la valoración o tesis de inversión de Marvell.</p></div><div class="card radar"><div class="card-header"><a href="https://es.finance.yahoo.com/quote/MSFT270108C00330000/" target="_blank">Precio de acciones, noticias, cotización e historial de MSFT Jan 2027 330.000 call (MSFT270108C00330000) - Yahoo</a></div><div class="meta">Yahoo</div><p class="relevance"><span class="label">Estado</span> low source quality</p><p class="summary"><span class="label">Señal</span> Ruido genérico de mercado cripto; no aporta cambio material de tesis ni señal clara para valoración.</p></div></div>
+<div class="feedback-panel" id="fbPanel" style="display:none">
+  <div class="fb-summary" id="fbSummary"></div>
+  <textarea id="fbText" class="fb-text" readonly placeholder="Aquí aparecerá el feedback listo para pegar en Telegram"></textarea>
+  <button class="fb-copy-btn" onclick="copyAllFb()" id="fbCopyBtn">Copiar feedback para Telegram</button>
+</div>
+</div>
+<script>
+var fbDate = document.querySelector('.subtitle').textContent.match(/\d{4}-\d{2}-\d{2}/);
+fbDate = fbDate ? fbDate[0] : '';
+var fbState = {};
+
+function toggleFb(idx, val) {
+  var card = document.querySelector('[data-idx="'+idx+'"]');
+  var okBtn = card.querySelector('.fb-btn-ok');
+  var noBtn = card.querySelector('.fb-btn-no');
+  if (fbState[idx] === val) {
+    delete fbState[idx];
+    okBtn.classList.remove('active');
+    noBtn.classList.remove('active');
+  } else {
+    fbState[idx] = val;
+    okBtn.classList.toggle('active', val === 'ok');
+    noBtn.classList.toggle('active', val === 'no');
+  }
+  updatePanel();
+}
+
+function updatePanel() {
+  var panel = document.getElementById('fbPanel');
+  var summary = document.getElementById('fbSummary');
+  var fbText = document.getElementById('fbText');
+  var keys = Object.keys(fbState);
+  if (keys.length === 0) {
+    panel.style.display = 'none';
+    if (fbText) fbText.value = '';
+    return;
+  }
+  panel.style.display = 'block';
+  var okList = [], noList = [];
+  keys.forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  okList.sort(function(a,b) { return Number(a) - Number(b); });
+  noList.sort(function(a,b) { return Number(a) - Number(b); });
+  var parts = [];
+  if (okList.length) parts.push(okList.length + ' relevantes');
+  if (noList.length) parts.push(noList.length + ' no relevantes');
+  summary.textContent = parts.join(', ') + ' marcadas';
+  if (fbText) fbText.value = buildFbMessage();
+}
+
+function buildFbMessage() {
+  var okList = [], noList = [];
+  Object.keys(fbState).forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  var lines = ['nw feedback ' + fbDate];
+  if (okList.length) lines.push('ok ' + okList.join(' '));
+  if (noList.length) lines.push('no ' + noList.join(' '));
+  return lines.join('\n');
+}
+
+function copyAllFb() {
+  var text = buildFbMessage();
+  var btn = document.getElementById('fbCopyBtn');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      showCopied(btn);
+    }).catch(function() {
+      fallbackCopy(btn, text);
+    });
+  } else {
+    fallbackCopy(btn, text);
+  }
+}
+
+function fallbackCopy(btn, text) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); showCopied(btn); }
+  catch(e) { alert(text); }
+  document.body.removeChild(ta);
+}
+
+function showCopied(btn) {
+  btn.textContent = '\u2713 Copiado - pega en Telegram';
+  btn.classList.add('copied');
+  setTimeout(function() {
+    btn.textContent = 'Copiar feedback para Telegram';
+    btn.classList.remove('copied');
+  }, 2500);
+}
+</script>
+</body></html>
