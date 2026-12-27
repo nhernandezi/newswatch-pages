@@ -1,8 +1,12 @@
 {
-  "latest": "2026-12-25",
-  "generated_at": "2026-12-26T07:46:40.240047+00:00",
+  "latest": "2026-12-26",
+  "generated_at": "2026-12-27T07:51:17.614427+00:00",
   "latest_url": "https://nhernandezi.github.io/newswatch-pages/latest.html",
   "history": [
+    {
+      "date": "2026-12-26",
+      "path": "briefings/2026-12-26.html"
+    },
     {
       "date": "2026-12-25",
       "path": "briefings/2026-12-25.html"
