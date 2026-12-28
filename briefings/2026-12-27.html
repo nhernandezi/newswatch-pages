@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing 2026-12-27</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1117; color: #e0e0e0; padding: 16px; line-height: 1.5;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.3em; margin-bottom: 4px; color: #fff; }
+  .subtitle { font-size: 0.85em; color: #888; margin-bottom: 20px; }
+  h2 {
+    font-size: 1.05em; color: #7eb8ff; margin: 20px 0 8px 0;
+    padding-bottom: 4px; border-bottom: 1px solid #222;
+  }
+  .card {
+    background: #1a1d27; border-radius: 8px; padding: 12px; margin-bottom: 10px;
+    border-left: 3px solid #333;
+  }
+  .card:hover { border-left-color: #7eb8ff; }
+  .card-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card-header a {
+    color: #c0d0ff; text-decoration: none; font-weight: 600; font-size: 0.95em;
+    flex: 1;
+  }
+  .card-header a:hover { text-decoration: underline; }
+  .index { color: #555; font-size: 0.8em; font-weight: bold; min-width: 24px; }
+  .score {
+    background: #2a2d3a; color: #9ca3af; font-size: 0.75em; padding: 2px 6px;
+    border-radius: 4px; white-space: nowrap;
+  }
+  .meta { font-size: 0.8em; color: #777; margin-top: 4px; }
+  .tag {
+    display: inline-block; font-size: 0.7em; padding: 1px 6px; border-radius: 3px;
+    margin-left: 4px; font-weight: 600;
+  }
+  .tag.focus { background: #1e3a2f; color: #6ee7a0; }
+  .tag.competitor { background: #3a2a1e; color: #f0a060; }
+  .summary {
+    font-size: 0.92em; color: #e5e7eb; margin-top: 8px; line-height: 1.45;
+  }
+  .relevance {
+    font-size: 0.84em; color: #8ab4f8; margin-top: 5px; line-height: 1.4;
+  }
+  .label {
+    display: inline-block; font-size: 0.72em; text-transform: uppercase;
+    letter-spacing: .04em; color: #9ca3af; margin-right: 6px; font-weight: 700;
+  }
+  .fb-yes { color: #6ee7a0; margin-left: 6px; font-weight: bold; }
+  .fb-no { color: #f06060; margin-left: 6px; font-weight: bold; }
+  .llm-yes { color: #ffd700; margin-left: 4px; font-size: 0.85em; }
+  .llm-no { color: #666; margin-left: 4px; font-size: 0.85em; }
+  .fb-buttons { display: flex; gap: 6px; margin-top: 6px; }
+  .fb-btn {
+    border: 1px solid #333; background: #2a2d3a; color: #ccc; border-radius: 6px;
+    padding: 4px 10px; font-size: 0.85em; cursor: pointer; transition: all 0.15s;
+    min-width: 36px; text-align: center;
+  }
+  .fb-btn:active { transform: scale(0.95); }
+  .fb-btn-ok.active { border-color: #6ee7a0; background: #1e3a2f; color: #6ee7a0; }
+  .fb-btn-no.active { border-color: #f06060; background: #3a1e1e; color: #f06060; }
+  .stats {
+    margin-top: 24px; padding: 12px; background: #1a1d27; border-radius: 8px;
+    font-size: 0.82em; color: #888;
+  }
+  .feedback-panel {
+    margin-top: 12px; padding: 16px; background: #1a2332; border: 1px solid #2a4060;
+    border-radius: 8px; position: sticky; bottom: 12px;
+  }
+  .fb-summary { font-size: 0.82em; color: #aaa; margin-bottom: 8px; }
+  .fb-text {
+    width: 100%; min-height: 88px; resize: vertical; margin-bottom: 8px;
+    border-radius: 8px; border: 1px solid #35507a; background: #0f1724; color: #dbeafe;
+    padding: 10px; font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .fb-copy-btn {
+    width: 100%; padding: 12px; border: none; border-radius: 8px;
+    background: #2563eb; color: #fff; font-size: 1em; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .fb-copy-btn:hover { background: #1d4ed8; }
+  .fb-copy-btn:active { transform: scale(0.98); }
+  .fb-copy-btn.copied { background: #16a34a; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Briefing diario</h1>
+<p class="subtitle">Cobertura: 2026-12-27 &middot; generado 28/12/2026 08:48</p>
+<h2>IA</h2>
+<div class="card" data-idx="1">
+  <div class="card-header">
+    <span class="index">#1</span>
+    <a href="https://www.unite.ai/es/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/" target="_blank">Google DeepMind empieza a limitar la ayuda de Gemini para ataques criptográficos - Unite.AI</a>
+    <span class="score">35.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Unite.AI </div>
+  <p class="summary"><span class="label">Resumen</span> Google DeepMind está restringiendo la ayuda de Gemini para ataques criptográficos, manteniendo el soporte para seguridad defensiva y criptografía académica. La medida se alinea con la migración hacia estándares de criptografía poscuántica.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Afecta directamente a la seguridad y gobernanza de modelos avanzados, con implicaciones relevantes para el uso empresarial y la ciberseguridad.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(1,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(1,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="2">
+  <div class="card-header">
+    <span class="index">#2</span>
+    <a href="https://www.tikr.com/es/blog/another-100x-in-ai-compute-over-4-to-5-years-says-amd-ceo-lisa-su-time-to-buy-amd" target="_blank">“Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD? - TIKR.com</a>
+    <span class="score">31.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">TIKR.com </div>
+  <p class="summary"><span class="label">Resumen</span> La CEO de AMD prevé que el cómputo para IA se multiplique por 100 en cuatro o cinco años, reforzando la expectativa de una fuerte expansión de la infraestructura. El artículo relaciona esa oportunidad con la competencia frente a Nvidia y los chips personalizados de los hiperescaladores.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante por sus implicaciones estructurales para la demanda de aceleradores, la competencia entre proveedores y la economía de la IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(2,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(2,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="3">
+  <div class="card-header">
+    <span class="index">#3</span>
+    <a href="https://news.lavx.hu/es/article/nvidia-planea-modelos-de-ia-de-frontera-y-alquileres-de-hardware-bajo-vigilancia-durante-decadas" target="_blank">Nvidia planea modelos de IA de frontera y alquileres de hardware bajo vigilancia durante décadas - news.lavx.hu</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">news.lavx.hu </div>
+  <p class="summary"><span class="label">Resumen</span> Nvidia aspira a desarrollar modelos fundacionales de frontera y contempla alquilar parte de su hardware de IA, ampliando su papel en la cadena de valor más allá de los chips. La estrategia busca cerrar su brecha en modelos lingüísticos y reforzar áreas como robótica, automoción y biología.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la IA general por el posible cambio estratégico de Nvidia hacia plataformas, modelos y servicios de infraestructura.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(3,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(3,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="4">
+  <div class="card-header">
+    <span class="index">#4</span>
+    <a href="https://news.lavx.hu/es/article/los-chips-de-ia-de-nvidia-utilizan-entre-el-6-y-el-9-de-la-capacidad-mundial-de-euv-frente-al-1-en-2023" target="_blank">Los chips de IA de Nvidia utilizan entre el 6 y el 9 % de la capacidad mundial de EUV, frente al 1 % en 2023 - news.lavx.hu</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">news.lavx.hu </div>
+  <p class="summary"><span class="label">Resumen</span> Los chips de IA de Nvidia podrían consumir entre el 6% y el 9% de la capacidad mundial de litografía EUV en 2026, frente al 1% en 2023. El crecimiento refleja la expansión de la demanda de aceleradores y memoria HBM, y puede intensificar las restricciones de suministro.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Evidencia un cuello de botella estratégico en la infraestructura de fabricación que condiciona la expansión de la IA y la posición competitiva de Nvidia y ASML.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(4,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(4,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="5">
+  <div class="card-header">
+    <span class="index">#5</span>
+    <a href="https://www.adn40.mx/es-tendencia/2026-12-27/facebook-tiene-un-modo-ia-como-el-de-google-que-es-y-que-responde-con-lo-que-la-gente-publica/" target="_blank">Facebook tiene un “modo IA” como el de Google: qué es y qué responde con lo que la gente publica - ADN 40</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">ADN 40 </div>
+  <p class="summary"><span class="label">Resumen</span> Meta ha incorporado un Modo IA en Facebook que responde preguntas usando publicaciones públicas de Grupos y Reels mediante Meta AI y su modelo Muse Spark.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es un movimiento relevante de plataforma que amplía la integración de IA generativa en una red social masiva y puede acelerar su adopción y uso como buscador.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(5,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(5,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="6">
+  <div class="card-header">
+    <span class="index">#6</span>
+    <a href="https://www.jujuyaldia.com.ar/2026/12/27/whatsapp-suma-nuevo-truco-de-meta-ai-para-recibir-alertas-automaticas-de-futbol-conciertos-y-mas/" target="_blank">WhatsApp suma nuevo truco de Meta AI para recibir alertas automáticas de fútbol, conciertos y más - Jujuy al día</a>
+    <span class="score">26.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Jujuy al día </div>
+  <p class="summary"><span class="label">Resumen</span> Meta AI en WhatsApp permite programar alertas y actualizaciones periódicas sobre eventos, conciertos y otros temas. La función amplía el uso recurrente de asistentes integrados en aplicaciones de mensajería.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante por evidenciar la incorporación de agentes y automatizaciones de IA en productos de consumo de gran escala.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(6,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(6,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="7">
+  <div class="card-header">
+    <span class="index">#7</span>
+    <a href="https://www.elvocero.com/actualidad/sam-altman-advierte-que-la-inteligencia-artificial-lleg-a-un-punto-cr-tico-y-pide/article_7f19513f-7ce3-4343-b4e8-e9657dd7ce45.html" target="_blank">Sam Altman advierte que la inteligencia artificial llegó a un punto crítico y pide mayor regulación - El Vocero de Puerto Rico</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Vocero de Puerto Rico </div>
+  <p class="summary"><span class="label">Resumen</span> Sam Altman sostiene que la IA ha alcanzado un punto crítico y reclama una mayor regulación. La información disponible no concreta medidas, riesgos ni cambios regulatorios específicos.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La regulación de la IA es estructuralmente relevante, aunque el contenido resulta genérico y poco accionable.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(7,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(7,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="8">
+  <div class="card-header">
+    <span class="index">#8</span>
+    <a href="https://www.diariodemallorca.es/mallorca/2026/12/27/61-internautas-baleares-usado-inteligencia-137861951.html" target="_blank">El 61% de internautas de Baleares ha usado inteligencia artificial en los tres últimos meses - Diario de Mallorca</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Diario de Mallorca </div>
+  <p class="summary"><span class="label">Resumen</span> El 61% de los internautas de Baleares afirmó haber usado IA en los últimos tres meses, frente al 43,9% anterior. El aumento refleja una aceleración significativa de la adopción, aunque se limita a una región.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta evidencia cuantitativa de la penetración creciente de la IA entre consumidores, profesionales y educación.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(8,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(8,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — compañías</h2>
+<div class="card" data-idx="9">
+  <div class="card-header">
+    <span class="index">#9</span>
+    <a href="https://bitfinanzas.com/analistas-apuestan-por-amazon-y-alphabet-entre-los-gigantes-de-ia/" target="_blank">Analistas apuestan por Amazon y Alphabet entre los gigantes de IA - BitFinanzas</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">BitFinanzas </div>
+  <p class="summary"><span class="label">Resumen</span> Amazon, Alphabet y Oracle vuelven a liderar las expectativas de inversión en IA, aunque el aumento del gasto y las dudas sobre los flujos de caja elevan el riesgo financiero.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Afecta directamente a compañías de cartera al influir en sus inversiones, beneficios futuros, posición competitiva y valoración.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(9,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(9,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="10">
+  <div class="card-header">
+    <span class="index">#10</span>
+    <a href="https://www.muycomputerpro.com/2026/12/27/microsoft-adelanta-finales-2027-paso-criptografia-poscuantica" target="_blank">Microsoft adelanta a 2027 su paso al cifrado poscuántico - MuyComputerPRO</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">MuyComputerPRO </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft adelanta a finales de 2027 su objetivo para que los productos y servicios críticos utilicen cifrado híbrido poscuántico, frente al calendario de 2029. La decisión responde a la creciente preocupación por nuevos ataques asistidos por IA contra la criptografía actual.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Refuerza la posición de Microsoft en seguridad empresarial y puede acelerar la demanda de servicios de transición criptográfica en Azure y su ecosistema.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(10,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(10,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="11">
+  <div class="card-header">
+    <span class="index">#11</span>
+    <a href="https://es.motor1.com/news/801596/ventas-mundiales-geely-supera-byd/" target="_blank">Geely supera a BYD: cambia la clasificación mundial de ventas - Motor1.com España</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Motor1.com España </div>
+  <p class="summary"><span class="label">Resumen</span> Geely habría superado a BYD en ventas mundiales durante el primer trimestre de 2026, según un análisis de 56 grupos automovilísticos y 129 marcas.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El cambio de liderazgo refleja una presión competitiva relevante para BYD y puede afectar a sus expectativas de crecimiento y posición en el mercado global.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(11,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(11,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="12">
+  <div class="card-header">
+    <span class="index">#12</span>
+    <a href="https://www.vietnam.vn/es/bill-gates-canh-bao-ai-co-the-dam-nhan-phan-lon-viec-van-phong-trong-4-nam-toi-nhom-lao-dong-tre-chiu-ap-luc-som" target="_blank">Bill Gates advierte que la IA podría hacerse con la mayoría de los puestos de trabajo de oficina en los próximos cuatro años, lo que supondría una presión prematura para los trabajadores jóvenes. - Vietnam.vn</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Vietnam.vn </div>
+  <p class="summary"><span class="label">Resumen</span> Bill Gates estima que la IA podría automatizar gran parte del trabajo de oficina en cuatro años, especialmente en contabilidad, atención al cliente y desarrollo de software, reduciendo costes laborales.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La previsión apunta a un impacto potencial sobre la productividad y la demanda de software de IA, pero es especulativa y no constituye guidance corporativo de Microsoft.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(12,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(12,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="13">
+  <div class="card-header">
+    <span class="index">#13</span>
+    <a href="https://www.actualapp.com/inteligencia-artificial/conservar-chats-copilot" target="_blank">Copilot: guarda tus chats antes del 31 de diciembre - ActualApp</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">ActualApp </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft está migrando Copilot para cuentas personales a una nueva aplicación y advierte de posibles problemas para conservar los chats si no se completa el proceso antes de la fecha indicada. El cambio refleja una reorganización relevante de su producto de IA de consumo.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La evolución de Copilot puede influir en la adopción, experiencia de usuario y estrategia de monetización de Microsoft en IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(13,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(13,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="14">
+  <div class="card-header">
+    <span class="index">#14</span>
+    <a href="https://computerhoy.20minutos.es/software/windows-12-exigira-algo-mas-que-tener-activado-arranque-seguro-muchos-pc-podrian-quedarse-fuera_7074328_0.html" target="_blank">Windows 12 exigirá algo más que tener activado el Arranque seguro: muchos PC podrían quedarse fuera - Computer Hoy</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Computer Hoy </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft podría endurecer los requisitos de seguridad de futuras versiones de Windows, exigiendo UEFI y certificados actualizados y dejando fuera a equipos antiguos. La medida podría acelerar la renovación de hardware, aunque el calendario y el nombre del producto siguen siendo inciertos.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El cambio potencial afecta al ciclo de actualización del ecosistema Windows y podría beneficiar indirectamente la demanda de nuevos PC.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(14,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(14,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="15">
+  <div class="card-header">
+    <span class="index">#15</span>
+    <a href="https://www.vietnam.vn/es/ceo-jensen-huang-99-viec-chong-tin-tac-co-the-dung-ai-mien-phi" target="_blank">El director ejecutivo Jensen Huang afirma: El 99% de los problemas relacionados con la lucha contra el pirateo informático se pueden solucionar utilizando inteligencia artificial gratuita. - Vietnam.vn</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Vietnam.vn </div>
+  <p class="summary"><span class="label">Resumen</span> Jensen Huang y directivos de Microsoft defienden el uso de IA accesible para reforzar la ciberseguridad ante el aumento de ataques asistidos por IA. La tendencia apunta a una mayor demanda de herramientas y capacidad de cómputo para defensa empresarial.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El avance de la IA aplicada a seguridad puede reforzar la tesis de inversión en Nvidia y Microsoft mediante nuevas oportunidades de infraestructura y software.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(15,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(15,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="16">
+  <div class="card-header">
+    <span class="index">#16</span>
+    <a href="https://antigua.news/2026/12/27/bono-oracle-2050-rentabilidad-microsoft-pagos-openai" target="_blank">El bono de Oracle se acerca a la mitad de su precio de emisión - Antigua News</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Antigua News </div>
+  <p class="summary"><span class="label">Resumen</span> La deuda de Oracle se ha depreciado con fuerza, mientras sus grandes compromisos de infraestructura de IA elevan las dudas sobre su apalancamiento y refinanciación.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la tesis de Oracle porque el coste de financiación y el riesgo crediticio pueden afectar a su valoración y rentabilidad futura.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(16,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(16,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="stats">
+  <p>70 noticias procesadas (71 brutas)</p>
+  <p>Selección editorial: 16 items en 2 secciones</p>
+  <p>Fetch: 70 intentados · 51 verificados · 19 excluidos por no verificación</p>
+  <p>Duplicados filtrados: 8 por storyline, 0 cross-topic</p>
+  <p>Radar: 12 items en seguimiento</p>
+  <p>Fuentes con fallo: 2</p>
+</div>
+<div class="radar-card"><h2>📡 Radar / pendientes</h2><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQczlvYWg4Yjl3N1NDY0YzRDd2dExhTXhLUWFmVXhHT3laQ1RpNXlXbEdGZHVfTHVSV1Z4VWs1TkVkdGtUZ1N1OElfTEd0WFVCN0tPRkxXNDU1Zm9wX3YyYzVCWFZQQ2F1WG0tM2t5RjZuZnFNTk1mVjFpY2JCQkFCbFVaQkEyMXNITmhwYVV5UUMxamNvb0l4Z1hSRkJGLUxXU2tCUGVHcUlxeExkbGxVQVA4LVJid053TlZV?oc=5" target="_blank">Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays - TIKR.com</a></div><div class="meta">TIKR.com</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es directamente relevante para la valoración y la tesis de inversión porque pone el foco en la rentabilidad del gasto en infraestructura de IA y en la evolución de Azure.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVhRZ0FnSi0xVHh4Y0U0SnFCNFFkNThDNV9hX1RLRzRva2hoV3Fnc0NKdUpVUTFmQU5sdkRSLThvUnVNdE95ZGx0Z1ByTXNxdWJKMWZqVHA0c3FBYnFSSEwzNmx3Um1vVTNwUXZmZGRzSkFVVHg4RWh5eTlOSWlzSmZ5RFhpZERBOWJYQw?oc=5" target="_blank">Agentes de IA en España: Muse y ChatGPT Work ya actúan - El Ecosistema Startup</a></div><div class="meta">El Ecosistema Startup</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Apunta a la adopción local de agentes empresariales, pero la información disponible es demasiado superficial para medir su impacto.</p></div><div class="card radar"><div class="card-header"><a href="https://www.orcarouter.ai/es/blog/gemini-4-carbon-neon-cryptanalysis-safeguards" target="_blank">Gemini 4 Carbon y Neon reciben salvaguardas de criptoanálisis: qué cambia - OrcaRouter</a></div><div class="meta">OrcaRouter</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> El refuerzo de controles frente a capacidades potencialmente dañinas es un movimiento significativo de seguridad y gobernanza de la IA.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMikgJBVV95cUxNbGhydm84TzlHVzR3SGNFTE5CSkJKcE9jTXpkb3h2QkpQTkdFUG43dEJSdHV0MXJFSlpTeU53NlctWTFwNlVROXZrUXJBQmlaWDhCbDNKd2h2RHdrY3lqTlNSNmdwaktGU1k5LURBaTNMc3U0ZHVSa1Z2UFo3RjFKU0tQVkcwblltamNoeThwc3ViUTdBUmdlVnloeXVyUzNKOElmdUtydGdXbFBXNTFZMnJTUnpsamNWWmJ2VWRLekNxemZWR0pkbm05aGJNN1VKNldwcmhiTXozdGpab29PSTlKVy1BV0VjeFhVdm5vRTRUYzhFd3EwVUhQVU9CVUJIcHdvWmd4Z3Fjem93NGdyU3N3?oc=5" target="_blank">Confirman una peligrosa vulnerabilidad en Windows 11 que permite acceder, modificar o borrar archivos y todavía no tiene solución - Computer Hoy</a></div><div class="meta">Computer Hoy</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Una vulnerabilidad relevante sin parche puede afectar a la percepción de seguridad y a la posición competitiva de Microsoft.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/48532/huang-anuncia-nvidia-de-frontera-nemotron-cosmos-groot" target="_blank">Huang anuncia la Nvidia de frontera con Nemotron, Cosmos y GR00T - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La expansión de Nvidia hacia modelos, robótica y simulación es estratégica, pero la pieza es demasiado superficial para valorar su importancia.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/48294/gemini-4-neon-2-benchmarks-estimaciones" target="_blank">Gemini 4 Neon 2, los benchmarks que circulan son solo estimaciones - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una pieza especulativa sobre rendimiento de modelos sin evidencia confirmada, por lo que aporta poco al seguimiento de la IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/48468/hackeo-ia-empresas-pagos-chinas" target="_blank">Hackeo con IA afecta a más de 50 empresas de pagos chinas - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> El posible incidente podría tener relevancia para ciberseguridad, pero la falta de contexto impide vincularlo con una tesis de inversión concreta.</p></div><div class="card radar"><div class="card-header"><a href="https://www.mipuntodevista.com.mx/especialistas-de-ia-que-salieron-de-laboratorios-ahora-promueven-nuevas-reglas/" target="_blank">Especialistas de IA que salieron de laboratorios ahora promueven nuevas reglas - Mi Punto de Vista</a></div><div class="meta">Mi Punto de Vista</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> El posible vínculo con la gobernanza de IA es relevante, pero la falta de contenido sustantivo impide valorar su impacto.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/48264/openai-anuncia-formula-completa-birch-swinnerton-dyer" target="_blank">OpenAI anuncia la fórmula completa de Birch y Swinnerton-Dyer - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una pieza superficial y aparentemente inconsistente, sin impacto identificable sobre el estado de la IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/48254/claude-opus-borra-datos-sin-avisar-anthropic" target="_blank">Claude Opus borra datos sin avisar, también dentro de Anthropic - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> El posible incidente de seguridad sería relevante para la IA, pero la falta de información y respaldo convierte la pieza en ruido especulativo.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/48406/claude-precios-2027-planes-free-pro-max-y-coste-de-api" target="_blank">Claude precios 2027, planes Free, Pro, Max y coste de API - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Las especulaciones sobre precios futuros, sin datos verificados, no justifican una valoración relevante del mercado de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/48567/google-bloquea-criptoanalisis-gemini-4-carbon-neon" target="_blank">Google bloquea el criptoanálisis en Gemini 4 Carbon y Neon - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La falta de información sustantiva impide evaluar un impacto real en seguridad, regulación o adopción de IA.</p></div></div>
+<div class="feedback-panel" id="fbPanel" style="display:none">
+  <div class="fb-summary" id="fbSummary"></div>
+  <textarea id="fbText" class="fb-text" readonly placeholder="Aquí aparecerá el feedback listo para pegar en Telegram"></textarea>
+  <button class="fb-copy-btn" onclick="copyAllFb()" id="fbCopyBtn">Copiar feedback para Telegram</button>
+</div>
+</div>
+<script>
+var fbDate = document.querySelector('.subtitle').textContent.match(/\d{4}-\d{2}-\d{2}/);
+fbDate = fbDate ? fbDate[0] : '';
+var fbState = {};
+
+function toggleFb(idx, val) {
+  var card = document.querySelector('[data-idx="'+idx+'"]');
+  var okBtn = card.querySelector('.fb-btn-ok');
+  var noBtn = card.querySelector('.fb-btn-no');
+  if (fbState[idx] === val) {
+    delete fbState[idx];
+    okBtn.classList.remove('active');
+    noBtn.classList.remove('active');
+  } else {
+    fbState[idx] = val;
+    okBtn.classList.toggle('active', val === 'ok');
+    noBtn.classList.toggle('active', val === 'no');
+  }
+  updatePanel();
+}
+
+function updatePanel() {
+  var panel = document.getElementById('fbPanel');
+  var summary = document.getElementById('fbSummary');
+  var fbText = document.getElementById('fbText');
+  var keys = Object.keys(fbState);
+  if (keys.length === 0) {
+    panel.style.display = 'none';
+    if (fbText) fbText.value = '';
+    return;
+  }
+  panel.style.display = 'block';
+  var okList = [], noList = [];
+  keys.forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  okList.sort(function(a,b) { return Number(a) - Number(b); });
+  noList.sort(function(a,b) { return Number(a) - Number(b); });
+  var parts = [];
+  if (okList.length) parts.push(okList.length + ' relevantes');
+  if (noList.length) parts.push(noList.length + ' no relevantes');
+  summary.textContent = parts.join(', ') + ' marcadas';
+  if (fbText) fbText.value = buildFbMessage();
+}
+
+function buildFbMessage() {
+  var okList = [], noList = [];
+  Object.keys(fbState).forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  var lines = ['nw feedback ' + fbDate];
+  if (okList.length) lines.push('ok ' + okList.join(' '));
+  if (noList.length) lines.push('no ' + noList.join(' '));
+  return lines.join('\n');
+}
+
+function copyAllFb() {
+  var text = buildFbMessage();
+  var btn = document.getElementById('fbCopyBtn');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      showCopied(btn);
+    }).catch(function() {
+      fallbackCopy(btn, text);
+    });
+  } else {
+    fallbackCopy(btn, text);
+  }
+}
+
+function fallbackCopy(btn, text) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); showCopied(btn); }
+  catch(e) { alert(text); }
+  document.body.removeChild(ta);
+}
+
+function showCopied(btn) {
+  btn.textContent = '\u2713 Copiado - pega en Telegram';
+  btn.classList.add('copied');
+  setTimeout(function() {
+    btn.textContent = 'Copiar feedback para Telegram';
+    btn.classList.remove('copied');
+  }, 2500);
+}
+</script>
+</body></html>
