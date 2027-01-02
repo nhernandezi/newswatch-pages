@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing 2027-01-01</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1117; color: #e0e0e0; padding: 16px; line-height: 1.5;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.3em; margin-bottom: 4px; color: #fff; }
+  .subtitle { font-size: 0.85em; color: #888; margin-bottom: 20px; }
+  h2 {
+    font-size: 1.05em; color: #7eb8ff; margin: 20px 0 8px 0;
+    padding-bottom: 4px; border-bottom: 1px solid #222;
+  }
+  .card {
+    background: #1a1d27; border-radius: 8px; padding: 12px; margin-bottom: 10px;
+    border-left: 3px solid #333;
+  }
+  .card:hover { border-left-color: #7eb8ff; }
+  .card-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .card-header a {
+    color: #c0d0ff; text-decoration: none; font-weight: 600; font-size: 0.95em;
+    flex: 1;
+  }
+  .card-header a:hover { text-decoration: underline; }
+  .index { color: #555; font-size: 0.8em; font-weight: bold; min-width: 24px; }
+  .score {
+    background: #2a2d3a; color: #9ca3af; font-size: 0.75em; padding: 2px 6px;
+    border-radius: 4px; white-space: nowrap;
+  }
+  .meta { font-size: 0.8em; color: #777; margin-top: 4px; }
+  .tag {
+    display: inline-block; font-size: 0.7em; padding: 1px 6px; border-radius: 3px;
+    margin-left: 4px; font-weight: 600;
+  }
+  .tag.focus { background: #1e3a2f; color: #6ee7a0; }
+  .tag.competitor { background: #3a2a1e; color: #f0a060; }
+  .summary {
+    font-size: 0.92em; color: #e5e7eb; margin-top: 8px; line-height: 1.45;
+  }
+  .relevance {
+    font-size: 0.84em; color: #8ab4f8; margin-top: 5px; line-height: 1.4;
+  }
+  .label {
+    display: inline-block; font-size: 0.72em; text-transform: uppercase;
+    letter-spacing: .04em; color: #9ca3af; margin-right: 6px; font-weight: 700;
+  }
+  .fb-yes { color: #6ee7a0; margin-left: 6px; font-weight: bold; }
+  .fb-no { color: #f06060; margin-left: 6px; font-weight: bold; }
+  .llm-yes { color: #ffd700; margin-left: 4px; font-size: 0.85em; }
+  .llm-no { color: #666; margin-left: 4px; font-size: 0.85em; }
+  .fb-buttons { display: flex; gap: 6px; margin-top: 6px; }
+  .fb-btn {
+    border: 1px solid #333; background: #2a2d3a; color: #ccc; border-radius: 6px;
+    padding: 4px 10px; font-size: 0.85em; cursor: pointer; transition: all 0.15s;
+    min-width: 36px; text-align: center;
+  }
+  .fb-btn:active { transform: scale(0.95); }
+  .fb-btn-ok.active { border-color: #6ee7a0; background: #1e3a2f; color: #6ee7a0; }
+  .fb-btn-no.active { border-color: #f06060; background: #3a1e1e; color: #f06060; }
+  .stats {
+    margin-top: 24px; padding: 12px; background: #1a1d27; border-radius: 8px;
+    font-size: 0.82em; color: #888;
+  }
+  .feedback-panel {
+    margin-top: 12px; padding: 16px; background: #1a2332; border: 1px solid #2a4060;
+    border-radius: 8px; position: sticky; bottom: 12px;
+  }
+  .fb-summary { font-size: 0.82em; color: #aaa; margin-bottom: 8px; }
+  .fb-text {
+    width: 100%; min-height: 88px; resize: vertical; margin-bottom: 8px;
+    border-radius: 8px; border: 1px solid #35507a; background: #0f1724; color: #dbeafe;
+    padding: 10px; font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .fb-copy-btn {
+    width: 100%; padding: 12px; border: none; border-radius: 8px;
+    background: #2563eb; color: #fff; font-size: 1em; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .fb-copy-btn:hover { background: #1d4ed8; }
+  .fb-copy-btn:active { transform: scale(0.98); }
+  .fb-copy-btn.copied { background: #16a34a; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Briefing diario</h1>
+<p class="subtitle">Cobertura: 2027-01-01 &middot; generado 02/01/2027 08:48</p>
+<h2>Distribución de materiales de construcción</h2>
+<div class="card" data-idx="1">
+  <div class="card-header">
+    <span class="index">#1</span>
+    <a href="https://www.elespanol.com/ciencia/20270101/confirmado-boe-propietarios-viviendas-obras-deben-entregar-etiqueta-energetica-proyecto-venderlas/1003744512258_0.html" target="_blank">Confirmado por el BOE: los propietarios de viviendas en obras deben entregar la etiqueta energética del proyecto al venderlas - El Español</a>
+    <span class="score">18.5</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Español </div>
+  <p class="summary"><span class="label">Resumen</span> La normativa exige entregar la etiqueta energética del proyecto al vender una vivienda en obras y el certificado definitivo al terminarla. También requiere indicar en los anuncios la calificación energética correspondiente.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Puede influir en los requisitos y costes de cumplimiento de obras y reformas, aunque no aborda directamente la distribución de materiales.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(1,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(1,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>IA</h2>
+<div class="card" data-idx="2">
+  <div class="card-header">
+    <span class="index">#2</span>
+    <a href="https://felloai.com/es/glm-vs-otras-ia/" target="_blank">GLM vs Claude, GPT, Gemini, Grok y DeepSeek: cómo se compara GLM-5.4 - Fello AI</a>
+    <span class="score">38.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Fello AI </div>
+  <p class="summary"><span class="label">Resumen</span> Compara GLM-5.4 con modelos líderes en puntuación y precio, y destaca su menor coste frente a Claude Opus, a cambio de un rendimiento inferior.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta una comparación relevante sobre competencia entre modelos y costes, factores clave para adopción y posicionamiento empresarial.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(2,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(2,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="3">
+  <div class="card-header">
+    <span class="index">#3</span>
+    <a href="https://www.enter.co/especiales/dev/auditores-externos-ia-openai-anthropic-acuerdo-casa-blanca/" target="_blank">Auditores de IA: quién revisa a OpenAI y Anthropic - Enter.co</a>
+    <span class="score">31.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Enter.co </div>
+  <p class="summary"><span class="label">Resumen</span> La nota examina el cumplimiento de compromisos de evaluación externa de seguridad de IA y señala que solo OpenAI y Anthropic detallaron sus revisores.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La supervisión independiente y la falta de transparencia de varios actores clave son relevantes para seguridad y gobernanza de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(3,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(3,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="4">
+  <div class="card-header">
+    <span class="index">#4</span>
+    <a href="https://felloai.com/es/certificacion-claude/" target="_blank">Certificación Claude 2027: los 5 exámenes, precios y requisitos - Fello AI</a>
+    <span class="score">30.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Fello AI </div>
+  <p class="summary"><span class="label">Resumen</span> Describe la expansión de las certificaciones de Claude, sus precios y el requisito de pertenecer a una organización de la red de socios.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La ampliación de certificaciones y formación puede impulsar la adopción empresarial y el ecosistema de socios de Anthropic.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(4,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(4,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="5">
+  <div class="card-header">
+    <span class="index">#5</span>
+    <a href="https://news.lavx.hu/es/article/china-publica-el-borrador-completo-de-la-ley-sobre-ia-que-permite-represalias-contra-restricciones-extranjeras" target="_blank">China publica el borrador completo de la ley sobre IA que permite represalias contra restricciones extranjeras - news.lavx.hu</a>
+    <span class="score">27.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">news.lavx.hu </div>
+  <p class="summary"><span class="label">Resumen</span> China publicó el borrador completo de una ley de IA que podría aplicarse también a proveedores extranjeros y permitir represalias frente a restricciones tecnológicas de otros países. El texto amplía el alcance regulatorio y añade riesgo geopolítico para el sector.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> El borrador podría afectar al acceso al mercado chino y a las operaciones internacionales de empresas de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(5,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(5,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="6">
+  <div class="card-header">
+    <span class="index">#6</span>
+    <a href="https://felloai.com/es/canva-precio/" target="_blank">¿Cuánto cuesta Canva Pro? $18 al mes o $144 al año (2027) - Fello AI</a>
+    <span class="score">26.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Fello AI </div>
+  <p class="summary"><span class="label">Resumen</span> Guía de precios y funciones de Canva Pro y Business, con atención al peso de los créditos de IA en el valor de cada plan.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta contexto comercial sobre monetización y empaquetado de funciones de IA, aunque su alcance es principalmente de consumo.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(6,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(6,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="7">
+  <div class="card-header">
+    <span class="index">#7</span>
+    <a href="https://felloai.com/es/que-es-grok-ai/" target="_blank">¿Qué es Grok AI? Plan gratis, Grok 4.7 y precios (2027) - Fello AI</a>
+    <span class="score">26.75</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Fello AI </div>
+  <p class="summary"><span class="label">Resumen</span> Guía sobre Grok que repasa sus funciones, modelos, distribución y cifras de uso, además de cambios corporativos en torno a xAI y SpaceX.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La escala de adopción y la integración del producto en una plataforma de gran alcance son relevantes para la competencia entre actores de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(7,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(7,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="8">
+  <div class="card-header">
+    <span class="index">#8</span>
+    <a href="https://www.merca2.es/2027/01/01/anthropic-ciberataque-frena-desarrollo-ia-2597097/" target="_blank">Anthropic ciberataque: la compañía frena su IA y refuerza la seguridad de sus modelos - Merca2.es</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Merca2.es </div>
+  <p class="summary"><span class="label">Resumen</span> La noticia afirma que Anthropic frenó su IA y reforzó la seguridad de sus modelos tras un ciberataque, pero el extracto no ofrece detalles verificables.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Un incidente de ciberseguridad y la respuesta de una empresa líder podrían afectar la confianza y las prácticas de seguridad, aunque la información disponible es escasa.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(8,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(8,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="9">
+  <div class="card-header">
+    <span class="index">#9</span>
+    <a href="https://es.euronews.com/2027/01/01/river-ai-desafia-a-los-gigantes-con-river-1-base-modelo-de-ia-creado-por-4-personas-en-60" target="_blank">¿Podrá este nuevo modelo de IA desafiar a las grandes tecnológicas? - Euronews.com</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Euronews.com </div>
+  <p class="summary"><span class="label">Resumen</span> River AI afirma haber desarrollado River-1-Base en unos 60 días, con un coste computacional estimado de 7,5 millones de dólares. Su propuesta podría abaratar el desarrollo de modelos avanzados, aunque el artículo no aporta resultados comparativos suficientes.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es relevante para la competencia y los costes de la IA, pero el posible desafío a los grandes actores aún no está demostrado.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(9,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(9,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — compañías</h2>
+<div class="card" data-idx="10">
+  <div class="card-header">
+    <span class="index">#10</span>
+    <a href="https://www.upday.com/es/anthropic-supera-a-microsoft-y-openai-como-socio-de-ia-para-lideres-tecnologicos/03fp0cs" target="_blank">Anthropic supera a Microsoft y OpenAI como socio de IA para líderes tecnológicos - upday News</a>
+    <span class="score">31.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">upday News </div>
+  <p class="summary"><span class="label">Resumen</span> Una encuesta de Evercore sitúa a Anthropic por delante de Microsoft y OpenAI como socio de IA empresarial más citado; también anticipa un aumento del gasto corporativo en IA.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es una señal competitiva relevante para Microsoft y del crecimiento de un mercado clave para su tesis de IA.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(10,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(10,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="11">
+  <div class="card-header">
+    <span class="index">#11</span>
+    <a href="https://foro3d.com/2027/enero/bosch-y-microsoft-muestran-en-el-ces-la-interaccion-entre-voz-e-ia-en-el-coche.html" target="_blank">Bosch y Microsoft muestran en el CES la interacción entre voz e IA en el coche - Foro3D</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Foro3D </div>
+  <p class="summary"><span class="label">Resumen</span> Bosch y Microsoft presentarán en CES una interacción por voz con IA que conecta órdenes del conductor con el entorno y funciones del vehículo. La noticia apunta a aplicaciones de IA en automoción, pero no detalla despliegue comercial ni impacto económico.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es una señal concreta de adopción empresarial de IA, aunque su relevancia estratégica todavía es limitada.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(11,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(11,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="12">
+  <div class="card-header">
+    <span class="index">#12</span>
+    <a href="https://www.larepublica.co/globoeconomia/tesla-resiste-el-empuje-de-byd-y-retiene-el-trono-del-coche-electrico-en-espana-4557619" target="_blank">Tesla resiste el empuje de BYD y retiene el trono del coche eléctrico en España - LaRepublica.co</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">LaRepublica.co </div>
+  <p class="summary"><span class="label">Resumen</span> Tesla habría superado las 22.000 ventas en España en 2026, con un crecimiento superior al 30%, y mantendría el liderazgo frente a BYD.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Las ventas y la competencia con BYD ofrecen una señal comercial relevante para la posición de Tesla.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(12,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(12,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="13">
+  <div class="card-header">
+    <span class="index">#13</span>
+    <a href="https://ecosistemastartup.com/trellis-3-el-modelo-3d-de-microsoft-para-agentes/" target="_blank">TRELLIS.3: el modelo 3D de Microsoft para agentes - El Ecosistema Startup</a>
+    <span class="score">26.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">El Ecosistema Startup </div>
+  <p class="summary"><span class="label">Resumen</span> Microsoft publicó TRELLIS.3, un modelo de generación y edición 3D diseñado para integrarse con agentes y modificar geometrías por regiones.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Es un avance de producto con posible relevancia estratégica para la oferta de IA de Microsoft, aunque se presenta como investigación.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(13,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(13,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="14">
+  <div class="card-header">
+    <span class="index">#14</span>
+    <a href="https://es.motor1.com/news/815597/subaru-uncharted-mas-barato-toyota/" target="_blank">El C-HR+ de Subaru es más barato que su &#x27;primo&#x27; de Toyota: apunta este etiqueta 0 con 169 CV - Motor1.com España</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">Motor1.com España </div>
+  <p class="summary"><span class="label">Resumen</span> El Subaru Uncharted, modelo eléctrico emparentado con el Toyota C-HR+, se ofrecería a menor precio y podría competir por clientes en el mercado de eléctricos.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La diferencia de precio puede alterar la presión competitiva y las expectativas comerciales de los fabricantes implicados.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(14,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(14,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="card" data-idx="15">
+  <div class="card-header">
+    <span class="index">#15</span>
+    <a href="https://www.larazon.es/tecnologia-consumo/inteligencia-artificial/bill-gates-cofundador-microsoft-ia-miras-datos-empleo-no-veras-esto-es-se-avecina-garantizo-tengo-razon_202701016b340459a7447d0a78ce2587.html" target="_blank">Bill Gates, cofundador de Microsoft, sobre la IA: «Si miras los datos de empleo no lo verás. Esto es lo que se avecina. Y garantizo que tengo razón» - La Razón</a>
+    <span class="score">21.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">La Razón </div>
+  <p class="summary"><span class="label">Resumen</span> Bill Gates anticipa que la IA transformará pronto tareas de oficina y, más adelante, trabajos manuales, aunque todavía no se refleje en las estadísticas de empleo. La pieza presenta una previsión, no evidencia de cambios laborales ya materializados.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> Aporta contexto sobre adopción e impacto estructural de la IA, pero su enfoque es principalmente especulativo.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(15,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(15,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<h2>Cartera — ETFs e índices</h2>
+<div class="card" data-idx="16">
+  <div class="card-header">
+    <span class="index">#16</span>
+    <a href="https://www.iprofesional.com/finanzas/473240-11-cedears-elegidos-por-un-reconocido-broker-para-invertir-en-2027" target="_blank">11 CEDEARs elegidos por un reconocido bróker para invertir en 2027 - iProfesional</a>
+    <span class="score">22.0</span>
+    <span class="llm-yes" title="LLM: relevante">&#9733;</span>
+    
+  </div>
+  <div class="meta">iProfesional </div>
+  <p class="summary"><span class="label">Resumen</span> Allaria actualizó su selección de CEDEARs para 2027, manteniendo exposición a tecnología y sumando un ETF de empresas estadounidenses de valor para diversificar. La lista incluye Nvidia, Tesla, Meta, Mercado Libre, Vista Energy y AstraZeneca.</p>
+  <p class="relevance"><span class="label">Por qué importa</span> La recomendación y el cambio de asignación pueden influir en flujos y sentimiento hacia acciones y sectores relevantes para la cartera.</p>
+  <div class="fb-buttons">
+    <button class="fb-btn fb-btn-ok" onclick="toggleFb(16,'ok')" title="Relevante">&#128077;</button>
+    <button class="fb-btn fb-btn-no" onclick="toggleFb(16,'no')" title="No relevante">&#128078;</button>
+  </div>
+</div>
+<div class="stats">
+  <p>76 noticias procesadas (81 brutas)</p>
+  <p>Selección editorial: 16 items en 4 secciones</p>
+  <p>Fetch: 76 intentados · 66 verificados · 10 excluidos por no verificación</p>
+  <p>Duplicados filtrados: 10 por storyline, 0 cross-topic</p>
+  <p>Radar: 12 items en seguimiento</p>
+  <p>Fuentes con fallo: 2</p>
+</div>
+<div class="radar-card"><h2>📡 Radar / pendientes</h2><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/51396/hackean-foxit-claves-robadas-microsoft-365" target="_blank">Hackean Foxit y usan claves robadas para entrar en Microsoft 365 - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Un posible incidente de seguridad en Microsoft 365 podría afectar la confianza, el riesgo operativo y la posición competitiva de Microsoft.</p></div><div class="card radar"><div class="card-header"><a href="https://www.reforma.com/envia-byd-al-extranjero-1-8-millones-de-ves/ar3341519" target="_blank">Envía BYD al extranjero 1.8 millones de VEs - Reforma</a></div><div class="meta">Reforma</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La escala de exportaciones aporta una señal relevante sobre expansión internacional y posición competitiva de BYD.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wQjhMLWtUdmpCb093VS1BSlBVTEtHWmVQSGJ0UHNTdWhnUjZCeVk0TUpZQmxYeTdmeHZQSEpONS1HZFBoUHdqM2JOazdUZlBpbUE?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank">Lumo IA de Proton: análisis, modelos y precio (2027) - Fello AI</a></div><div class="meta">Fello AI</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La ficha descriptiva carece de información suficiente sobre adopción, capacidades o impacto competitivo para justificar relevancia.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RRHhGak1oUmtnSlZNbTFBWmYzc0dvX1A1TmJRWU1HRkhhRFNSTklOaFB1QUJhUktzdloyS280VWtRc1EteTRHRDhzbnh5N2V5YWc?oc=5" target="_blank">¿ChatGPT va lento? Por qué va tan lento y cómo solucionarlo (2027) - Fello AI</a></div><div class="meta">Fello AI</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una pieza de soporte y consejos de uso, sin relevancia estructural o impacto significativo para el tema de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://felloai.com/es/gemini-precios/" target="_blank">Precios de Gemini 2027: cuánto cuesta Gemini Pro al mes, la API y Workspace - Fello AI</a></div><div class="meta">Fello AI</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Una ficha de precios sin datos ni implicaciones concretas tiene escaso impacto estructural o estratégico en IA.</p></div><div class="card radar"><div class="card-header"><a href="https://pasqualepillitteri.it/es/news/51536/ia-agentica-b2b-2027" target="_blank">IA agéntica en B2B, cómo prepararse para clientes que compran con un agente - Pasquale Pillitteri</a></div><div class="meta">Pasquale Pillitteri</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> El tema conecta directamente con la evolución de plataformas y procesos de compra B2B, aunque el contenido disponible es superficial.</p></div><div class="card radar"><div class="card-header"><a href="https://expert.com.ua/es/243769-windows-server-2028-updates-2027.html" target="_blank">Windows Server 2028: Microsoft anuncia importantes actualizaciones para 2027. - HiTech.Expert</a></div><div class="meta">HiTech.Expert</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Sin información concreta sobre el producto o su impacto empresarial, no permite valorar cambios relevantes para Microsoft.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbFNPZFZSU0RTY3JRUVhTdk03M2w0QXRWdEMzbUhFNVRpcTNVT0JJRllXZUE5VWhhS0NrbmtoSVg2M3NhRkVYblBsX2djdWtqSlF6eE5UaUdwcnhzSVNRb0Jxa3BmRDRLaVBfYUl6ckdQTFZZUmNWZW1LeVg4Sm9NQkpSM0Zlekh0V0x0dm9iN3BoNUtxT1FIangxRUR0aHFkX1I2NGx0Rm5icHk1SXBHMjFITDFzd2dSRU1kdkdBWFQ1Y0JJOFJQc0k1U203cWg0dHRJRW1ORmc1SmY2WHJVLWdQMzRFTFJoQVlSQXMyS0JxcEtRb2JxRHppYUg1RTTSAZMCQVVfeXFMUDN5YVRPLTNwNm9Vc1p4Y3Mzc2YzQ1d4d2g4V3FpeGx6Yk5aUGRXSVI0TmFoejBDUTAxVXdRTDFBUkpvVTl1UVFPUDFCaEU4VEdqTzVHUVliMXVuTjhNQjhvMWNES2VHQmJjTlZfOHZHSlBtQnhITmNTVTg1UDRrS1NTaER0YndqVFFCQW1EX1Rocmc4bmoyMkQtMWRTRDI4cTNTdTV4cTN6aFl6cHRPekxlTWpJRzRvSk1OUk1EWUpvOUwwMnRvbmd1bTdxdkFvUnVvbDhRV1pqVW8zLS15dlhoTGZXdFlaV051Z21LdWZha0RUSW1abTJ0cTNRU1Nzdjd3RVJZNVozMVF3YnZjOVNuT2s?oc=5" target="_blank">Satya Nadella, CEO de Microsoft, recurre a la Mona Lisa para cuestionar el rumbo de la IA: “No podemos delegar - Diario AS</a></div><div class="meta">Diario AS</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> La referencia superficial no permite evaluar un impacto concreto en la estrategia o los resultados de Microsoft.</p></div><div class="card radar"><div class="card-header"><a href="https://energynow.com/2026/03/oil-falls-after-iraq-resumes-oil-exports-via-turkeys-ceyhan-port/?ki-cf-botcl=1" target="_blank">Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com</a></div><div class="meta">EnergyNow.com</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Ruido genérico de mercado cripto; no aporta cambio material de tesis ni señal clara para valoración.</p></div><div class="card radar"><div class="card-header"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlg0ekJzUkRQSlNySTI5SVl1c092c0djRjJZNTN2SHYyaENjcXJyUGg4OXFjSGIxSmlaRG1mYjAzTkd3TmV1bXJGU0U2c2Uxd0lVWDg3Tl9XeVhaSWFBM3l0R1YydmJBQlZLTnRhWWU2cXVSZEhRTHZrbEM4cFpZMThlOWkteFJ3ME04NnloNDNVbDNtUUpYOFg0RDJZdDZsLWc?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank">How often does Microsoft beat the S&amp;P 500 in a month para NASDAQ:MSFT de chanceuponatrade - TradingView</a></div><div class="meta">TradingView</div><p class="relevance"><span class="label">Estado</span> unverified content</p><p class="summary"><span class="label">Señal</span> Es una observación de rendimiento bursátil sin información corporativa que altere la tesis o valoración de Microsoft.</p></div><div class="card radar"><div class="card-header"><a href="https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/" target="_blank">What Is a Distillation Attack? How It Works and Defenses</a></div><div class="meta">MarkTechPost</div><p class="relevance"><span class="label">Estado</span> low source quality</p><p class="summary"><span class="label">Señal</span> La extracción de capacidades y la eficacia de las defensas son cuestiones relevantes para la seguridad y la protección de modelos de IA.</p></div><div class="card radar"><div class="card-header"><a href="https://es.finance.yahoo.com/quote/MSFT270104C00427500/chart/" target="_blank">Gráfico de acciones interactivo de MSFT Jan 2027 427.500 call(MSFT270104C00427500) - Yahoo</a></div><div class="meta">Yahoo</div><p class="relevance"><span class="label">Estado</span> low source quality</p><p class="summary"><span class="label">Señal</span> Una ficha de instrumento financiero no aporta cambios relevantes a la tesis de inversión de Microsoft.</p></div></div>
+<div class="feedback-panel" id="fbPanel" style="display:none">
+  <div class="fb-summary" id="fbSummary"></div>
+  <textarea id="fbText" class="fb-text" readonly placeholder="Aquí aparecerá el feedback listo para pegar en Telegram"></textarea>
+  <button class="fb-copy-btn" onclick="copyAllFb()" id="fbCopyBtn">Copiar feedback para Telegram</button>
+</div>
+</div>
+<script>
+var fbDate = document.querySelector('.subtitle').textContent.match(/\d{4}-\d{2}-\d{2}/);
+fbDate = fbDate ? fbDate[0] : '';
+var fbState = {};
+
+function toggleFb(idx, val) {
+  var card = document.querySelector('[data-idx="'+idx+'"]');
+  var okBtn = card.querySelector('.fb-btn-ok');
+  var noBtn = card.querySelector('.fb-btn-no');
+  if (fbState[idx] === val) {
+    delete fbState[idx];
+    okBtn.classList.remove('active');
+    noBtn.classList.remove('active');
+  } else {
+    fbState[idx] = val;
+    okBtn.classList.toggle('active', val === 'ok');
+    noBtn.classList.toggle('active', val === 'no');
+  }
+  updatePanel();
+}
+
+function updatePanel() {
+  var panel = document.getElementById('fbPanel');
+  var summary = document.getElementById('fbSummary');
+  var fbText = document.getElementById('fbText');
+  var keys = Object.keys(fbState);
+  if (keys.length === 0) {
+    panel.style.display = 'none';
+    if (fbText) fbText.value = '';
+    return;
+  }
+  panel.style.display = 'block';
+  var okList = [], noList = [];
+  keys.forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  okList.sort(function(a,b) { return Number(a) - Number(b); });
+  noList.sort(function(a,b) { return Number(a) - Number(b); });
+  var parts = [];
+  if (okList.length) parts.push(okList.length + ' relevantes');
+  if (noList.length) parts.push(noList.length + ' no relevantes');
+  summary.textContent = parts.join(', ') + ' marcadas';
+  if (fbText) fbText.value = buildFbMessage();
+}
+
+function buildFbMessage() {
+  var okList = [], noList = [];
+  Object.keys(fbState).forEach(function(k) {
+    if (fbState[k] === 'ok') okList.push(k);
+    else noList.push(k);
+  });
+  var lines = ['nw feedback ' + fbDate];
+  if (okList.length) lines.push('ok ' + okList.join(' '));
+  if (noList.length) lines.push('no ' + noList.join(' '));
+  return lines.join('\n');
+}
+
+function copyAllFb() {
+  var text = buildFbMessage();
+  var btn = document.getElementById('fbCopyBtn');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      showCopied(btn);
+    }).catch(function() {
+      fallbackCopy(btn, text);
+    });
+  } else {
+    fallbackCopy(btn, text);
+  }
+}
+
+function fallbackCopy(btn, text) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); showCopied(btn); }
+  catch(e) { alert(text); }
+  document.body.removeChild(ta);
+}
+
+function showCopied(btn) {
+  btn.textContent = '\u2713 Copiado - pega en Telegram';
+  btn.classList.add('copied');
+  setTimeout(function() {
+    btn.textContent = 'Copiar feedback para Telegram';
+    btn.classList.remove('copied');
+  }, 2500);
+}
+</script>
+</body></html>
